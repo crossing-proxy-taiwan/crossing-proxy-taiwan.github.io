@@ -2,7 +2,7 @@
 .guide-wrap, .guide-hero, .guide-foot { width: min(var(--max), calc(100% - 2rem)); margin-inline: auto; }
 .guide-hero { padding: 1.4rem 0 0.4rem; }
 .guide-hero h1 { margin-bottom: 0.5rem; }
-.notice, .disclosure, .official-note, .empty-hub {
+.notice, .official-note, .empty-hub {
   background: white;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -48,8 +48,8 @@
 .guide-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.8rem; }
 .guide-foot { padding: 1.4rem 0 1rem; color: var(--muted); }
 .guide-foot a { font-weight: 700; }
-.price-table { width: 100%; border-collapse: collapse; margin-top: 0.6rem; }
-.price-table th, .price-table td { border: 1px solid var(--line); padding: 0.55rem 0.7rem; text-align: left; }
+.price-table { width: 100%; border-collapse: collapse; margin-top: 0.6rem; table-layout: fixed; }
+.price-table th, .price-table td { border: 1px solid var(--line); padding: 0.55rem 0.7rem; text-align: left; overflow-wrap: anywhere; }
 .socials-guide { display: flex; flex-wrap: wrap; gap: 0.45rem 0.9rem; padding: 0; margin: 0.8rem 0; list-style: none; }
 .go-wrap { width: min(40rem, calc(100% - 2rem)); margin: 8vh auto; }
 .copy-box { width: 100%; min-height: 4.5rem; margin-top: 0.6rem; font: inherit; padding: 0.7rem; border: 1px solid var(--line); border-radius: 12px; }

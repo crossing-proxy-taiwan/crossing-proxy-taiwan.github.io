@@ -1,8 +1,8 @@
 {
   "zh": {
-    "title": "隱私、聯盟揭露與非官方聲明｜越境代辦",
-    "description": "越境代辦網站如何處理瀏覽資料、聯盟連結與官方身分說明。本頁只寫目前已確認的事實。",
-    "h1": "隱私、聯盟揭露與非官方聲明",
+    "title": "隱私與非官方聲明｜越境代辦",
+    "description": "越境代辦網站如何處理瀏覽資料，以及本站不是政府機關的說明。本頁只寫目前已確認的事實。",
+    "h1": "隱私與非官方聲明",
     "updated": "2026-12-29",
     "sections": [
       {
@@ -18,23 +18,15 @@
         "p": "既有語言頁在 GoatCounter 網站代碼有效時會載入該工具。代碼留空時不會載入。本站目前沒有 Google Analytics 評估 ID，因此不會載入 GA4。知識庫頁的事件追蹤也只在日後填入評估 ID 後才會送出。"
       },
       {
-        "h2": "聯盟行銷",
-        "p": "聯盟功能已開啟。商品狀態不是 active 時，文章裡的商品區塊不會出現。社群貼文若標示為蝦皮連結，會先打開本站的轉址頁，頁面上有揭露文字與手動按鈕，之後才前往蝦皮。文章頁本身不會自動跳轉。"
-      },
-      {
-        "h2": "聯盟揭露文字",
-        "p": "本網站部分商品連結為聯盟行銷連結，若您透過連結完成符合條件的購買，我們可能獲得佣金。"
-      },
-      {
         "h2": "服務費用與地區",
         "p": "到府協助目前公告的事實是：1 人每人 NT$500，2 人每人 NT$450，3 人每人 NT$400，4 人每人 NT$350，5 人每人 NT$300。服務地區為雙北、新竹、台中。雙北以外交通費請洽客服。時間為預約制。認證失敗不收費。付款方式為現金、銀行轉帳、LINE Pay、USDT。顧客自行輸入密碼與 OTP。我們不收取身分證或健保卡照片。"
       }
     ]
   },
   "vi": {
-    "title": "Quyền riêng tư, tiết lộ liên kết và tuyên bố không thuộc nhà nước｜CROSSING PROXY",
-    "description": "Cách trang CROSSING PROXY xử lý dữ liệu xem trang, liên kết tiếp thị và tư cách không thuộc nhà nước. Trang này chỉ ghi sự việc đã xác nhận.",
-    "h1": "Quyền riêng tư, tiết lộ liên kết và tuyên bố không thuộc nhà nước",
+    "title": "Quyền riêng tư và tuyên bố không thuộc nhà nước｜CROSSING PROXY",
+    "description": "Cách trang CROSSING PROXY xử lý dữ liệu xem trang và tư cách không thuộc nhà nước. Trang này chỉ ghi sự việc đã xác nhận.",
+    "h1": "Quyền riêng tư và tuyên bố không thuộc nhà nước",
     "updated": "2026-12-29",
     "sections": [
       {
@@ -50,23 +42,15 @@
         "p": "Các trang ngôn ngữ hiện có sẽ tải GoatCounter khi mã trang hợp lệ. Nếu để trống thì không tải. Hiện chưa có mã Google Analytics nên không tải GA4. Sự kiện trên cẩm nang cũng chỉ gửi khi sau này có mã đo lường."
       },
       {
-        "h2": "Tiếp thị liên kết",
-        "p": "Chức năng liên kết đã bật. Nếu sản phẩm chưa ở trạng thái active, khối sản phẩm trên bài viết sẽ không hiện. Liên kết Shopee trên mạng xã hội mở trang chuyển của site này trước, có dòng tiết lộ và nút thủ công, rồi mới sang Shopee. Trang bài viết không tự chuyển."
-      },
-      {
-        "h2": "Câu tiết lộ",
-        "p": "Một số liên kết sản phẩm trên trang web này là liên kết tiếp thị liên kết. Chúng tôi có thể nhận được hoa hồng nếu bạn mua hàng đủ điều kiện thông qua các liên kết này."
-      },
-      {
         "h2": "Phí và khu vực dịch vụ",
         "p": "Các sự việc đã công bố: 1 người NT$500 mỗi người, 2 người NT$450 mỗi người, 3 người NT$400 mỗi người, 4 người NT$350 mỗi người, 5 người NT$300 mỗi người. Khu vực: Đài Bắc và Tân Bắc, Tân Trúc, Đài Trung. Phí đi lại ngoài Đài Bắc và Tân Bắc: hỏi bộ phận hỗ trợ. Thời gian theo lịch hẹn. Xác thực không thành công thì không thu phí. Thanh toán: tiền mặt, chuyển khoản, LINE Pay, USDT. Khách tự nhập mật khẩu và OTP. Chúng tôi không lấy ảnh căn cước hoặc thẻ bảo hiểm y tế."
       }
     ]
   },
   "en": {
-    "title": "Privacy, affiliate disclosure, and non-government notice｜CROSSING PROXY",
-    "description": "How the CROSSING PROXY site handles visit data, affiliate links, and its non-government status. This page only states confirmed facts.",
-    "h1": "Privacy, affiliate disclosure, and non-government notice",
+    "title": "Privacy and non-government notice｜CROSSING PROXY",
+    "description": "How the CROSSING PROXY site handles visit data and its non-government status. This page only states confirmed facts.",
+    "h1": "Privacy and non-government notice",
     "updated": "2026-12-29",
     "sections": [
       {
@@ -82,23 +66,15 @@
         "p": "Existing language pages load GoatCounter when the site code is valid. An empty code loads nothing. There is no Google Analytics measurement ID, so GA4 is not loaded. Guide events are sent only if a measurement ID is added later."
       },
       {
-        "h2": "Affiliate links",
-        "p": "Affiliate features are on. A product block does not appear on an article unless the product status is active. A social link labeled as a Shopee link opens this site’s redirect page first, with disclosure text and a manual button, then continues to Shopee. Article pages do not redirect on their own."
-      },
-      {
-        "h2": "Disclosure text",
-        "p": "Some product links on this site are affiliate links. We may earn a commission if you complete a qualifying purchase through those links."
-      },
-      {
         "h2": "Fees and service areas",
         "p": "Published facts: NT$500 per person for 1 person, NT$450 per person for 2, NT$400 per person for 3, NT$350 per person for 4, NT$300 per person for 5. Areas: Taipei and New Taipei, Hsinchu, Taichung. Travel fee outside Taipei and New Taipei: ask customer service. Hours are by appointment. No charge if verification fails. Payment: cash, bank transfer, LINE Pay, USDT. The customer types their own password and OTP. We never take ID or NHI card photos."
       }
     ]
   },
   "id": {
-    "title": "Privasi, pengungkapan afiliasi, dan pernyataan non-pemerintah｜CROSSING PROXY",
-    "description": "Cara situs CROSSING PROXY menangani data kunjungan, tautan afiliasi, dan status non-pemerintah. Halaman ini hanya menulis fakta yang sudah dikonfirmasi.",
-    "h1": "Privasi, pengungkapan afiliasi, dan pernyataan non-pemerintah",
+    "title": "Privasi dan pernyataan non-pemerintah｜CROSSING PROXY",
+    "description": "Cara situs CROSSING PROXY menangani data kunjungan dan status non-pemerintah. Halaman ini hanya menulis fakta yang sudah dikonfirmasi.",
+    "h1": "Privasi dan pernyataan non-pemerintah",
     "updated": "2026-12-29",
     "sections": [
       {
@@ -114,23 +90,15 @@
         "p": "Halaman bahasa yang ada memuat GoatCounter jika kode situs valid. Kode kosong tidak memuat apa pun. Belum ada ID pengukuran Google Analytics, jadi GA4 tidak dimuat. Peristiwa panduan hanya dikirim jika ID itu ditambahkan nanti."
       },
       {
-        "h2": "Tautan afiliasi",
-        "p": "Fitur afiliasi sudah aktif. Blok produk tidak muncul di artikel kecuali status produk active. Tautan Shopee di media sosial membuka halaman pengalih situs ini dulu, dengan teks pengungkapan dan tombol manual, lalu lanjut ke Shopee. Halaman artikel tidak mengalihkan sendiri."
-      },
-      {
-        "h2": "Teks pengungkapan",
-        "p": "Beberapa tautan produk di situs ini adalah tautan afiliasi. Kami mungkin mendapat komisi jika Anda menyelesaikan pembelian yang memenuhi syarat melalui tautan itu."
-      },
-      {
         "h2": "Biaya dan wilayah layanan",
         "p": "Fakta yang diumumkan: 1 orang NT$500 per orang, 2 orang NT$450 per orang, 3 orang NT$400 per orang, 4 orang NT$350 per orang, 5 orang NT$300 per orang. Wilayah: Taipei dan New Taipei, Hsinchu, Taichung. Biaya perjalanan di luar Taipei dan New Taipei: tanya layanan pelanggan. Waktu sesuai janji. Jika verifikasi gagal, tidak dikenai biaya. Pembayaran: tunai, transfer bank, LINE Pay, USDT. Pelanggan mengetik sendiri kata sandi dan OTP. Kami tidak mengambil foto KTP atau kartu asuransi kesehatan."
       }
     ]
   },
   "th": {
-    "title": "ความเป็นส่วนตัว การเปิดเผยลิงก์ และการแจ้งว่าไม่ใช่หน่วยงานรัฐ｜CROSSING PROXY",
-    "description": "เว็บ CROSSING PROXY จัดการข้อมูลการเข้าชม ลิงก์พันธมิตร และสถานะที่ไม่ใช่หน่วยงานรัฐอย่างไร หน้านี้เขียนเฉพาะข้อเท็จจริงที่ยืนยันแล้ว",
-    "h1": "ความเป็นส่วนตัว การเปิดเผยลิงก์ และการแจ้งว่าไม่ใช่หน่วยงานรัฐ",
+    "title": "ความเป็นส่วนตัวและการแจ้งว่าไม่ใช่หน่วยงานรัฐ｜CROSSING PROXY",
+    "description": "เว็บ CROSSING PROXY จัดการข้อมูลการเข้าชม และสถานะที่ไม่ใช่หน่วยงานรัฐอย่างไร หน้านี้เขียนเฉพาะข้อเท็จจริงที่ยืนยันแล้ว",
+    "h1": "ความเป็นส่วนตัวและการแจ้งว่าไม่ใช่หน่วยงานรัฐ",
     "updated": "2026-12-29",
     "sections": [
       {
@@ -146,23 +114,15 @@
         "p": "หน้าภาษาที่มีอยู่จะโหลด GoatCounter เมื่อรหัสเว็บใช้ได้ หากรหัสว่างจะไม่โหลด ขณะนี้ยังไม่มีรหัส Google Analytics จึงไม่โหลด GA4 เหตุการณ์ในคู่มือจะส่งก็ต่อเมื่อใส่รหัสวัดผลในภายหลัง"
       },
       {
-        "h2": "ลิงก์พันธมิตร",
-        "p": "เปิดใช้ลิงก์พันธมิตรแล้ว บล็อกสินค้าจะไม่แสดงในบทความหากสถานะไม่ใช่ active ลิงก์ Shopee บนโซเชียลจะเปิดหน้าเปลี่ยนเส้นทางของเว็บนี้ก่อน มีข้อความเปิดเผยและปุ่มด้วยตนเอง แล้วจึงไป Shopee หน้าบทความจะไม่เปลี่ยนเส้นทางเอง"
-      },
-      {
-        "h2": "ข้อความเปิดเผย",
-        "p": "ลิงก์สินค้าบางรายการบนเว็บนี้เป็นลิงก์พันธมิตร เราอาจได้รับค่าคอมมิชชันหากคุณซื้อผ่านลิงก์ตามเงื่อนไข"
-      },
-      {
         "h2": "ค่าบริการและพื้นที่",
         "p": "ข้อเท็จจริงที่ประกาศ: 1 คน คนละ NT$500, 2 คน คนละ NT$450, 3 คน คนละ NT$400, 4 คน คนละ NT$350, 5 คน คนละ NT$300 พื้นที่: ไทเปและนิวไทเป ซินจู๋ ไถจง ค่าเดินทางนอกไทเปและนิวไทเป ให้สอบถามฝ่ายบริการ เวลาเป็นแบบนัดหมาย หากยืนยันไม่สำเร็จไม่คิดค่าบริการ ชำระด้วยเงินสด โอนธนาคาร LINE Pay และ USDT ลูกค้ากรอกรหัสผ่านและ OTP เอง เราไม่รับรูปบัตรประชาชนหรือบัตรประกันสุขภาพ"
       }
     ]
   },
   "fil": {
-    "title": "Privacy, affiliate disclosure, at pahayag na hindi gobyerno｜CROSSING PROXY",
-    "description": "Paano hinahawakan ng site ng CROSSING PROXY ang datos ng pagbisita, affiliate link, at katayuang hindi gobyerno. Mga kumpirmadong katotohanan lang ang nakasulat dito.",
-    "h1": "Privacy, affiliate disclosure, at pahayag na hindi gobyerno",
+    "title": "Privacy at pahayag na hindi gobyerno｜CROSSING PROXY",
+    "description": "Paano hinahawakan ng site ng CROSSING PROXY ang datos ng pagbisita at katayuang hindi gobyerno. Mga kumpirmadong katotohanan lang ang nakasulat dito.",
+    "h1": "Privacy at pahayag na hindi gobyerno",
     "updated": "2026-12-29",
     "sections": [
       {
@@ -176,14 +136,6 @@
       {
         "h2": "Estadistika ng pagbisita",
         "p": "Ilo-load ng umiiral na language page ang GoatCounter kapag valid ang site code. Kapag blangko, walang ilo-load. Walang Google Analytics measurement ID, kaya hindi ilo-load ang GA4. Ipapadala lang ang guide event kung may ID sa hinaharap."
-      },
-      {
-        "h2": "Affiliate link",
-        "p": "Naka-on ang affiliate. Hindi lalabas ang product block sa artikulo kung hindi active ang status. Ang Shopee link sa social ay bubukas muna sa redirect page ng site na ito, may disclosure at manual button, saka tutuloy sa Shopee. Hindi kusang nagre-redirect ang article page."
-      },
-      {
-        "h2": "Teksto ng disclosure",
-        "p": "Ang ilang link ng produkto sa site na ito ay affiliate link. Maaari kaming makatanggap ng komisyon kung makukumpleto mo ang kwalipikadong pagbili sa mga link na iyon."
       },
       {
         "h2": "Bayad at lugar ng serbisyo",

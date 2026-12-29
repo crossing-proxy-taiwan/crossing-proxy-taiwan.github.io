@@ -9,7 +9,7 @@
 - 知識庫語言選擇：`/guide/`
 - 各語言知識庫：`/guide/zh/`、`/guide/vi/` 等
 - 文章語言選擇：`/guide/<slug>/`
-- 文章正文：`/guide/<slug>/zh/`、`/guide/<slug>/vi/`
+- 文章正文：`/guide/<slug>/zh/`、`/guide/<slug>/vi/`、`/guide/<slug>/th/`、`/guide/<slug>/en/`、`/guide/<slug>/id/`
 
 `data/site-config.json` 的 `supported_languages` 寫 `zh-tw` 時，建置會對到既有的 `zh` 頁。不要改全站預設語言，首頁仍是 `/` 的語言選擇頁。
 
@@ -28,7 +28,8 @@
 ## 商品與服務
 
 - `data/products.json`：只有 `status` 為 `active` 且 `affiliate_url` 不是空值，並且 `affiliate_enabled` 為 `true` 時，商品區塊才會出現。
-- 聯盟連結使用 `rel="sponsored nofollow noopener"`，只在使用者點擊後開啟。
+- 每篇文章只在常見問題之後、到府服務之前放一個推薦商品區塊。連結使用 `rel="sponsored nofollow noopener"`，只在使用者點擊後開啟。頁面不顯示分潤或佣金說明。
+- 泰文、英文、印尼文譯稿在 `data/articles.json` 以 `native_review: "待人工母語校稿"` 標註。建置後只寫進頁面 meta，不顯示給讀者。
 - `data/services.json` 與 `ezway_service_enabled`：旗標為 `false` 時，只顯示 LINE 詢問，不顯示價格或縣市。
 - 知識庫與文章的 LINE 按鈕使用經營者指定的 `https://lin.ee/Z81XgjRe`。首頁仍保留原本的 `https://lin.ee/SQbAREU`。lin.ee 不支援預填文字，所以頁面提供複製詢問文字，不使用 oaMessage。
 - 社群貼文直接連到文章頁，例如 `/guide/ezway/zh/`。文章裡的讀卡機按鈕只在訪客點擊後打開 `https://s.shopee.tw/5LEcXtMqcL`，不改這個短網址，也不做自動跳轉。

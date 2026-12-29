@@ -208,7 +208,7 @@ function footer(langId, ui) {
 <a class="mobile-line button button-line" href="${esc(hubLineUrl())}" data-line-click="mobile-float" target="_blank" rel="noopener noreferrer">LINE</a>`;
 }
 
-function head({ lang, title, description, canonical, hreflang, robots, jsonLd, ogType }) {
+function head({ lang, title, description, canonical, hreflang, robots, jsonLd, ogType, nativeReview }) {
   const meta = langMeta(lang);
   return `<!DOCTYPE html>
 <html lang="${esc(meta.html)}" data-lang="${esc(lang)}">
@@ -217,6 +217,7 @@ function head({ lang, title, description, canonical, hreflang, robots, jsonLd, o
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="cp-translation-review" content="not-yet-native-reviewed">
+${nativeReview ? `<meta name="cp-native-review" content="${esc(nativeReview)}">` : ""}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 ${robots ? `<meta name="robots" content="${esc(robots)}">` : ""}
@@ -308,18 +309,16 @@ function productBlocks(lang, article, products, placement) {
       const title = productCopy(product, lang, "title");
       const description = productCopy(product, lang, "description");
       const button = ui.productButton || uiAll.zh.productButton;
+      const label = ui.productsTitle || uiAll.zh.productsTitle;
       return `<article class="product-card" data-product="${esc(product.product_id)}" data-placement="${esc(placement)}">
         ${product.image_url ? `<img src="${esc(product.image_url)}" alt="${esc(title)}">` : ""}
-        <h3>${esc(title)}</h3>
+        <h3>${esc(label)}：${esc(title)}</h3>
         <p>${esc(description)}</p>
         <p><a class="button" href="${esc(product.affiliate_url)}" data-affiliate="${esc(product.product_id)}" data-placement="${esc(placement)}" target="_blank" rel="sponsored nofollow noopener">${esc(button)}</a></p>
       </article>`;
     })
     .join("");
-  const disclosure = site.affiliate_disclosure_enabled
-    ? `<p class="disclosure">${esc(ui.disclosure || uiAll.zh.disclosure)}</p>`
-    : "";
-  return `<aside class="product-slot" data-product-placement="${esc(placement)}">${disclosure}${cards}</aside>`;
+  return `<aside class="product-slot" data-product-placement="${esc(placement)}">${cards}</aside>`;
 }
 
 function serviceBlock(lang, article) {
@@ -507,6 +506,7 @@ function articlePage(article, siblings, products, robots) {
     robots,
     jsonLd,
     ogType: "article",
+    nativeReview: article.native_review || "",
   })}
 <body class="guide-body" data-guide-page="article" data-article-id="${esc(article.article_id)}">
 ${header(lang, ui, hrefFor)}
@@ -525,19 +525,15 @@ ${header(lang, ui, hrefFor)}
   <p><button type="button" class="button button-quiet" id="share-page">${esc(ui.share)}</button></p>
   <nav class="guide-section" id="toc"><h2>${esc(ui.toc)}</h2><ol class="toc-list">${toc}</ol></nav>
   <section class="guide-section" id="audience"><h2>${esc(ui.audience)}</h2><p>${esc(article.audience || "")}</p></section>
-  ${article.sections && article.sections.length ? article.sections.map((section) => {
-    const slot = section.id === "prepare" ? productBlocks(lang, article, products, "preparation") : section.id === "reader" ? productBlocks(lang, article, products, "reader") : "";
-    return `${renderSection(section)}\n${slot}`;
-  }).join("\n") : `
+  ${article.sections && article.sections.length ? article.sections.map((section) => renderSection(section)).join("\n") : `
   <section class="guide-section" id="preparation"><h2>${esc(ui.preparation)}</h2><ul>${(article.preparation || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
-  ${productBlocks(lang, article, products, "preparation")}
   <section class="guide-section" id="steps"><h2>${esc(ui.steps)}</h2>${steps}</section>`}
   <section class="guide-section" id="free-help"><h2>${esc(ui.freeHelp)}</h2><p>${esc(article.free_help || "")}</p></section>
   <section class="guide-section" id="faq"><h2>${esc(ui.faq)}</h2>${faq}</section>
+  ${productBlocks(lang, article, products, "article-bottom")}
   ${serviceBlock(lang, article)}
   ${related ? `<section class="guide-section" id="related"><h2>${esc(ui.related)}</h2><ul>${related}</ul></section>` : ""}
   <section class="guide-section" id="sources"><h2>${esc(ui.sources)}</h2><ul class="source-list">${sources}</ul></section>
-  ${productBlocks(lang, article, products, "article-bottom")}
   <div id="article-end"></div>
 </main>
 ${footer(lang, ui)}
@@ -631,7 +627,7 @@ ${header(langId, ui, (item) => `/guide/${item.id}/`)}
     <h2>${esc(ui.popularTitle)}</h2>
     <p class="empty-hub">${esc(ui.popularEmpty)}</p>
   </section>
-  ${productHtml ? `<section class="guide-section"><h2>${esc(ui.productsTitle)}</h2>${site.affiliate_disclosure_enabled ? `<p class="disclosure">${esc(langId === "vi" ? uiAll.vi.disclosure : langId === "zh" ? uiAll.zh.disclosure : ui.disclosure)}</p>` : ""}${productHtml}</section>` : ""}
+  ${productHtml ? `<section class="guide-section"><h2>${esc(ui.productsTitle)}</h2>${productHtml}</section>` : ""}
   ${serviceBlock(langId, null)}
   <section class="guide-section">
     <h2>${esc(ui.lineTitle)}</h2>

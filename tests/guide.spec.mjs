@@ -78,24 +78,41 @@ test("review EZ WAY articles render verified content and stay out of the public 
   await expect(page.getByText("一般型晶片讀卡機").first()).toBeVisible();
   await expect(page.getByText("請洽官方客服").first()).toBeVisible();
   await expect(page.getByText("NT$500")).toBeVisible();
-  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(3);
-  await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]').first()).toHaveAttribute("rel", "sponsored nofollow noopener");
-  await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]').first()).toHaveAttribute("target", "_blank");
-  await expect(page.getByText("本網站部分商品連結為聯盟行銷連結").first()).toBeVisible();
+  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
+  await expect(page.getByText("推薦商品：健保卡讀卡機（一般型晶片讀卡機）")).toBeVisible();
+  await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]')).toHaveAttribute("rel", "sponsored nofollow noopener");
+  await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]')).toHaveAttribute("target", "_blank");
+  await expect(page.getByText("本網站部分商品連結為聯盟行銷連結")).toHaveCount(0);
   await page.goto("/guide/ezway/vi/");
   await expect(page.locator("h1")).toContainText("EZ WAY");
   await expect(page.getByText("vui lòng liên hệ tổng đài chính thức").first()).toBeVisible();
-  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(3);
-  await expect(page.getByText("Một số liên kết sản phẩm trên trang web này là liên kết tiếp thị liên kết").first()).toBeVisible();
+  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
+  await expect(page.getByText("Một số liên kết sản phẩm trên trang web này là liên kết tiếp thị liên kết")).toHaveCount(0);
   await expect(page.locator('link[rel="alternate"][hreflang="zh-Hant"]')).toHaveAttribute("href", /\/guide\/ezway\/zh\/$/);
+  await expect(page.locator('link[rel="alternate"][hreflang="th"]')).toHaveAttribute("href", /\/guide\/ezway\/th\/$/);
 });
 
-test("removed go page is gone and pending translations stay noindex", async ({ page }) => {
+test("removed go page is gone and translated review articles stay noindex", async ({ page }) => {
   const missing = await page.goto("/go/card-reader/");
   expect(missing?.status()).toBe(404);
-  await page.goto("/guide/ezway/en/");
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
-  await expect(page.getByRole("link", { name: "繁體中文" })).toBeVisible();
+  for (const [path, help] of [
+    ["/guide/ezway/en/", "please contact official customer service"],
+    ["/guide/ezway/th/", "กรุณาสอบถามศูนย์บริการลูกค้าอย่างเป็นทางการ"],
+    ["/guide/ezway/id/", "silakan hubungi layanan pelanggan resmi"],
+  ]) {
+    await page.goto(path);
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
+    await expect(page.locator('meta[name="cp-native-review"]')).toHaveAttribute("content", "待人工母語校稿");
+    await expect(page.getByText("待人工母語校稿")).toHaveCount(0);
+    await expect(page.locator("h1")).toContainText("EZ WAY");
+    await expect(page.getByText(help).first()).toBeVisible();
+    await expect(page.getByText("會員註冊").first()).toBeVisible();
+    await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
+    await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]')).toHaveAttribute("rel", "sponsored nofollow noopener");
+    await expect(page.locator('a[href="https://lin.ee/Z81XgjRe"]').first()).toBeVisible();
+    await expect(page.getByText("NT$500")).toBeVisible();
+    await expect(page.locator("#sources a").first()).toBeVisible();
+  }
 });
 
 test("homepage keeps the original LINE link", async ({ page }) => {
@@ -118,7 +135,7 @@ test("privacy page states non-government status and does not load GA4", async ({
 for (const width of [375, 390, 768, 1280]) {
   test(`no horizontal overflow at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 844 });
-    for (const path of ["/zh/?country=TW", "/guide/zh/", "/guide/ezway/zh/", "/guide/ezway/vi/", "/guide/_preview/preview-template/zh/"]) {
+    for (const path of ["/zh/?country=TW", "/guide/zh/", "/guide/ezway/zh/", "/guide/ezway/vi/", "/guide/ezway/en/", "/guide/ezway/th/", "/guide/ezway/id/", "/guide/_preview/preview-template/zh/"]) {
       await page.goto(path);
       const overflow = await page.evaluate(
         () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,

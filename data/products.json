@@ -16,7 +16,13 @@
       "image_url": "",
       "affiliate_url": "https://s.shopee.tw/5LEcXtMqcL",
       "compatibility": "一般型晶片讀卡機",
-      "related_articles": ["ezway-zh", "ezway-vi"],
+      "related_articles": [
+        "ezway-zh",
+        "ezway-vi",
+        "ezway-th",
+        "ezway-en",
+        "ezway-id"
+      ],
       "status": "active",
       "last_verified": null
     }

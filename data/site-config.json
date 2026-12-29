@@ -10,7 +10,6 @@
   "customer_service_phone": "0923870421",
   "ga4_measurement_id": "",
   "affiliate_enabled": true,
-  "affiliate_disclosure_enabled": true,
   "ezway_service_enabled": true,
   "service_areas": ["雙北", "新竹", "台中"],
   "service_price": {

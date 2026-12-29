@@ -96,7 +96,7 @@
       "category": "ezway",
       "title_zh": "預覽用讀卡機欄位",
       "title_vi": "Trường đầu đọc xem trước",
-      "description_zh": "這是商品欄位預覽，沒有售價，也沒有有效聯盟連結。",
+      "description_zh": "這是商品欄位預覽，沒有售價，也沒有可開啟的商品連結。",
       "description_vi": "Đây là xem trước trường sản phẩm, không có giá và không có liên kết tiếp thị hợp lệ.",
       "image_url": "/favicon.svg",
       "affiliate_url": "",
