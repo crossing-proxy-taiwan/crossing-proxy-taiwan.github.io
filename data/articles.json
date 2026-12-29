@@ -4,43 +4,997 @@
       "article_id": "ezway-zh",
       "category": "ezway",
       "language": "zh",
-      "title": "",
+      "title": "在台外籍人士 EZ WAY 註冊與實名認證教學",
       "slug": "ezway",
-      "description": "",
-      "keywords": [],
+      "description": "依 2026-12-29 官方資料整理：持居留證外籍人士如何註冊 EZ WAY、完成健保卡插卡驗證，以及沒有讀卡機時的免費協助管道。本站不是政府網站。",
+      "keywords": [
+        "EZ WAY 外籍人士實名認證",
+        "外籍人士 EZ WAY 註冊",
+        "EZ WAY 健保卡驗證",
+        "EZ WAY 讀卡機",
+        "EZ WAY 健保卡認證 沒有讀卡機"
+      ],
       "published_at": null,
-      "updated_at": null,
-      "official_sources": [],
-      "related_products": [],
-      "related_services": ["ezway-home"],
-      "related_articles": ["ezway-vi"],
-      "review_status": "awaiting-content",
-      "audience": "",
+      "updated_at": "2026-12-29",
+      "queried_at": "2026-12-29",
+      "review_status": "review",
+      "audience": "在台灣持有居留證的外籍人士，第一階段以越南籍移工、學生、白領為主。",
+      "disclaimer": "本網站為越境代辦經營的非政府網站，與財政部關務署、健保署無關。內容依 2026-12-29 官方資料整理，若官方規定變更，以官方最新公告為準。",
+      "lead": "關務署公告，自 2026 年 12 月 3 日起，持晶片居留證、以簡訊認證註冊的外籍新註冊者，須完成健保卡插卡驗證才能使用 EZ WAY APP。原本以簡訊認證的舊用戶會分批收到 APP 推播，依指示補驗證後可繼續使用。",
+      "dated_notice": "健保署公告：健保卡網路服務註冊於 2026-12-31（週四）19:00 至 2027-01-04（週一）06:00（台北時間）設備維護，系統暫停服務。",
+      "related_products": [
+        "ezway-card-reader-001"
+      ],
+      "related_services": [
+        "ezway-home"
+      ],
+      "related_articles": [
+        "ezway-vi"
+      ],
+      "official_sources": [
+        {
+          "name": "關務署新聞稿：EZ WAY APP 12月3日起擴大實施健保卡實體驗證措施",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=ffcdaf1ecc6141d280a9308a30d18998",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署英文 FAQ：SMS Verification",
+          "url": "https://web.customs.gov.tw/en/singlehtml/1865?cntId=2361043fe07b407c8c490df7a2e8f368",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署新聞稿：114年10月28日起增加實體健保卡驗證",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f5a49b30c5414ee28072cc53df4ce66b",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署：開放持有居留證外籍人士使用",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f8e93dfe1a2d4c9386af48a6975bc211",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "移民署 FAQ：新式統號",
+          "url": "https://www.immigration.gov.tw/5385/12162/238449/240434/",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署常見問題",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署簡介與操作說明",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1471",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署民眾應注意事項",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1149",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署下載連結",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Google Play EZ WAY",
+          "url": "https://play.google.com/store/apps/details?id=com.tradevan.android.forms",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "App Store EZ WAY",
+          "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "實名認證APP版使用手冊 114.10.21",
+          "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "居留證實名認證操作手冊（中文版）",
+          "url": "https://web.customs.gov.tw/download/45461384fba646728446967a13ab71e5",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "MI52 健保卡驗證",
+          "url": "https://portal.sw.nat.gov.tw/APGW/MI52",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "健保卡網路服務註冊",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/mlogin.aspx",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "健保卡網路服務註冊使用說明",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/System/SMC/Document/健保卡網路服務註冊使用說明.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "健保卡網路註冊問答集",
+          "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "讀取健保卡錯誤說明",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/SMC/nhicardDesc.htm",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署全面實施預先委任",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=e507d33802614cc18a49c9a6d73b10b2",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "外籍人士參加健保宣導單張",
+          "url": "https://www.nhi.gov.tw/ch/dl-72723-0ccb796ac8204cb8adb08afe40d99f22-1.pdf",
+          "accessed": "2026-12-29"
+        }
+      ],
       "preparation": [],
       "steps": [],
-      "faq": [],
-      "free_help": ""
+      "free_help": "沒有讀卡機時，可先向親友借用、利用公立圖書館等提供設備的場所，或至關務署 1 樓服務中心（臺北市大同區塔城街 13 號）操作。健保卡網路服務註冊也可至健保署聯合服務中心或聯絡辦公室臨櫃辦理。",
+      "sections": [
+        {
+          "id": "what",
+          "title": "EZ WAY 是什麼？",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "「EZ WAY 易利委」是關貿網路股份有限公司建置及營運的實名認證 APP。"
+            },
+            {
+              "type": "p",
+              "text": "進口快遞貨物要委託報關。完成 EZ WAY 實名認證後，可用經實名認證的手機門號作為申報識別，不必再把身分證件交給物流或報關業者。"
+            },
+            {
+              "type": "p",
+              "text": "適用範圍是進口快遞貨物簡易申報單：不涉輸入規定、完稅價格未逾新臺幣 5 萬元。適用對象包括中華民國國民及持居留證外籍人士。"
+            },
+            {
+              "type": "p",
+              "text": "自 2021 年 3 月 30 日起，持有居留證的外籍人士可以註冊，居留證號新式或舊式皆可。"
+            },
+            {
+              "type": "ul",
+              "items": [
+                "公司行號不適用實名認證，須採紙本委任。",
+                "民眾仍可出具紙本委任書及證件影本辦理通關。",
+                "沒有居留證的外籍人士能否註冊：請洽官方客服。EZ WAY 客服 02-7735-2812。"
+              ]
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/flow-zh.webp",
+              "alt": "示意圖：外籍新註冊 EZ WAY 的四個主要步驟",
+              "caption": "示意圖，不是官方 APP 畫面。"
+            }
+          ]
+        },
+        {
+          "id": "rules",
+          "title": "最新實名認證規定",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "生效日期是 2026 年 12 月 3 日。持晶片居留證、辦理簡訊認證的外籍新註冊者，須完成健保卡插卡驗證才能使用 APP。"
+            },
+            {
+              "type": "p",
+              "text": "原有簡訊認證用戶，含國人及外籍人士，會分批收到 APP 推播，依指示完成補驗證後即可繼續使用。採電信認證或自然人憑證註冊者不受這次措施影響。"
+            },
+            {
+              "type": "p",
+              "text": "關務署 2026-12-17 英文 FAQ 說明：電信認證限中華民國國民本人名下的月租型 4G/5G 門號；外籍居留證持有人屬須使用簡訊認證的對象。"
+            },
+            {
+              "type": "p",
+              "text": "官方說明新式或舊式居留證號皆可註冊。12 月 3 日新制是否因新舊統號而不同：請洽官方客服。"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "項目",
+                "2026-12-03 前",
+                "2026-12-03 起"
+              ],
+              "rows": [
+                [
+                  "外籍新註冊（簡訊認證）",
+                  "當時說明為免插卡註冊",
+                  "須完成健保卡插卡驗證"
+                ],
+                [
+                  "原有簡訊認證用戶",
+                  "繼續使用",
+                  "收到推播後依指示補驗證"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "截至 2026-12-29，未找到關務署在 12 月 3 日之後修正此措施的公告。舊用戶補驗證的官方期限：請洽官方客服。"
+            }
+          ]
+        },
+        {
+          "id": "prepare",
+          "title": "認證前需要準備什麼？",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "晶片居留證，註冊時拍攝正反面。",
+                "可接收簡訊的手機門號與智慧型手機。",
+                "本人實體健保卡。沒有健保卡時的替代方式：請洽官方客服。",
+                "電腦與讀卡機。",
+                "健保卡網路服務註冊密碼。首次註冊時，外籍人士需輸入晶片居留證的核發日期、居留期限及背面流水號。永久居留證的居留期限欄，官方說明填申請當日日期。",
+                "可收信的電子郵件信箱。郵件驗證碼須在 5 分鐘內輸入。"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "沒有讀卡機時，先看後面的免費協助管道，不一定要購買。"
+            }
+          ]
+        },
+        {
+          "id": "download",
+          "title": "下載 EZ WAY APP",
+          "blocks": [
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Android：關務署下載頁所列 Google Play",
+                  "url": "https://play.google.com/store/apps/details?id=com.tradevan.android.forms"
+                },
+                {
+                  "label": "iPhone：關務署下載頁所列 App Store",
+                  "url": "https://itunes.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971?mt=8"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Google Play 顯示開發者為「關貿網路股份有限公司」；App Store 顯示「Trade-Van Information Services Co.」。系統需求：Android 5.0 以上；iOS 13.0 以上，僅適用 iPhone。"
+            },
+            {
+              "type": "p",
+              "text": "不要把個人證件、註冊資料或手機門號交給他人使用。"
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/arc-home.webp",
+              "alt": "關務署居留證操作手冊中的 EZ WAY 首頁，可見會員註冊按鈕",
+              "caption": "來源：關務署〈居留證實名認證操作手冊（中文版）〉，2021-04-12。此手冊早於 2026-12-03 插卡新制。"
+            }
+          ]
+        },
+        {
+          "id": "register",
+          "title": "註冊 EZ WAY 帳號",
+          "blocks": [
+            {
+              "type": "note",
+              "text": "以下步驟依關務署 2021 年居留證操作手冊。新制下，外籍新註冊者完成簡訊驗證後，還須完成健保卡插卡驗證才能使用 APP。新制下的外籍 APP 畫面流程未在本次查到更新手冊，因此不另繪 APP 畫面。"
+            },
+            {
+              "type": "ol",
+              "items": [
+                "開啟 EZ WAY APP。",
+                "點選「會員註冊」。",
+                "國籍選「非中華民國」，持有證件選「居留證」。",
+                "其他國家居留證選「其他國家」。中文姓名非必填。",
+                "拍攝居留證正反面。",
+                "輸入姓名、證件號碼、居留證有效日期、出生年月日、手機門號。官方 FAQ 寫永久居留請填 2099-12-31。",
+                "勾選同意事項。",
+                "輸入手機收到的簡訊驗證碼，點「驗證」。",
+                "等待審核。"
+              ]
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/arc-nationality.webp",
+              "alt": "手冊畫面：國籍選非中華民國，證件選居留證",
+              "caption": "來源：關務署〈居留證實名認證操作手冊（中文版）〉，2021-04-12。"
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/arc-photo.webp",
+              "alt": "手冊畫面：拍攝居留證正反面，畫面中沒有證件影像",
+              "caption": "來源：關務署〈居留證實名認證操作手冊（中文版）〉，2021-04-12。"
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/arc-verify.webp",
+              "alt": "手冊畫面：輸入簡訊驗證碼，並可重新發送或修改手機號碼",
+              "caption": "來源：關務署〈居留證實名認證操作手冊（中文版）〉，2021-04-12。手冊中的門號已遮罩。"
+            },
+            {
+              "type": "p",
+              "text": "收不到簡訊：確認門號正確、未阻擋廣告簡訊，再點「重新發送驗證碼」。門號輸錯：點「修改手機號碼」。"
+            }
+          ]
+        },
+        {
+          "id": "nhi",
+          "title": "健保卡插卡驗證",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "需要辦理的人，包括持晶片居留證的外籍新註冊者，以及收到補驗證通知的原有簡訊認證用戶。"
+            },
+            {
+              "type": "p",
+              "text": "步驟一：用電腦開啟健保署「健保卡網路服務註冊」。"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "健保卡網路服務註冊",
+                  "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/mlogin.aspx"
+                },
+                {
+                  "label": "短網址 https://gov.tw/Zr7",
+                  "url": "https://gov.tw/Zr7"
+                }
+              ]
+            },
+            {
+              "type": "ol",
+              "items": [
+                "依電腦系統安裝健保卡元件，並可使用檢測功能確認。",
+                "辦理註冊，插入健保卡。外籍人士輸入晶片居留證的核發日期、居留期限及背面流水號。",
+                "輸入聯絡資料與 Email，收取郵件驗證碼，設定註冊密碼。",
+                "已註冊過的人可省略此步驟。申請健保卡註冊不需手續費。"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "支援 Windows、Mac、Linux。登入頁公告已停止支援 Windows XP、Vista、Mac OSX 12 以下及 IE。服務時間為每日 06:00–24:00。"
+            },
+            {
+              "type": "note",
+              "text": "健保署公告 2026-12-31 19:00 至 2027-01-04 06:00 系統維護暫停服務。"
+            },
+            {
+              "type": "p",
+              "text": "步驟二：到關港貿單一窗口完成插卡驗證。先確認 EZ WAY APP 已顯示待插卡驗證，再輸入 EZ WAY 註冊的手機號碼及證件號碼，插入健保卡，輸入健保卡註冊密碼。"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "MI52 實名認證平臺健保卡驗證",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "短網址 https://gov.tw/999",
+                  "url": "https://gov.tw/999"
+                }
+              ]
+            },
+            {
+              "type": "ul",
+              "items": [
+                "7004：未插入健保卡。",
+                "8013、7001、7002：讀卡異常時，可重新插卡、改插電腦後端 USB、確認驅動程式，必要時更換讀卡機或健保卡。",
+                "元件問題：以管理者權限安裝、安裝後重新開機、移除舊版元件。"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "done",
+          "title": "完成 EZ WAY 實名認證",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "完成插卡驗證後，關務署進行審查。本國人版手冊寫作業時間約 3 個工作天。外籍人士是否相同：請洽官方客服。"
+            },
+            {
+              "type": "p",
+              "text": "登入後若顯示「實名認證 認證成功」或「實名認證 已認證」，即為官方 FAQ 所列的完成狀態。也可在 APP 首頁查看審查狀態。"
+            },
+            {
+              "type": "p",
+              "text": "APP 註冊或操作問題洽關貿網路客服 02-7735-2812；插卡驗證問題洽關港貿單一窗口 0800-299-889。"
+            }
+          ]
+        },
+        {
+          "id": "reader",
+          "title": "沒有讀卡機時先看免費方式",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "向親友借用讀卡機。",
+                "利用公立圖書館等提供相關設備的場所。哪些圖書館有設備、是否免費：請洽官方客服。",
+                "至關務署 1 樓服務中心操作，地址為臺北市大同區塔城街 13 號。",
+                "健保卡網路服務註冊可至健保署各地聯合服務中心或聯絡辦公室臨櫃辦理。"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "若自行準備讀卡機，官方條件是：使用一般型晶片讀卡機即可。本文不推薦特定商品，也不在相容性確認前放置購買連結。"
+            },
+            {
+              "type": "p",
+              "text": "可帶回家的免費借用服務：請洽官方客服。"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "沒有健保卡怎麼辦？",
+          "a": "請洽官方客服：EZ WAY 客服 02-7735-2812；關港貿單一窗口 0800-299-889；健保署市話 0800-030-598 或 02-4128-678。 插卡驗證需要本人實體健保卡。沒有健保卡時的替代方式，本次未查到官方說明。",
+          "verified": false
+        },
+        {
+          "q": "沒有讀卡機怎麼辦？",
+          "a": "可向親友借用、利用公立圖書館等提供相關設備的場所，或至關務署 1 樓服務中心（臺北市大同區塔城街 13 號）操作。",
+          "verified": true
+        },
+        {
+          "q": "手機號碼不是本人申請怎麼辦？",
+          "a": "外籍人士本來就屬簡訊認證對象；門號非本人名下者也屬簡訊認證對象。",
+          "verified": true
+        },
+        {
+          "q": "居留證號碼輸入錯誤怎麼辦？",
+          "a": "請洽官方客服：EZ WAY 客服 02-7735-2812；關港貿單一窗口 0800-299-889；健保署市話 0800-030-598 或 02-4128-678。",
+          "verified": false
+        },
+        {
+          "q": "健保卡無法讀取怎麼辦？",
+          "a": "可重新插卡、改插後端 USB、確認驅動程式，必要時更換讀卡機或健保卡。",
+          "verified": true
+        },
+        {
+          "q": "電腦無法安裝驗證元件怎麼辦？",
+          "a": "以管理者權限安裝，安裝後重新開機；元件過舊時移除舊版再安裝；瀏覽器不支援時改用其他瀏覽器。",
+          "verified": true
+        },
+        {
+          "q": "手機收不到簡訊怎麼辦？",
+          "a": "確認門號正確且未阻擋廣告簡訊，再重新發送驗證碼。",
+          "verified": true
+        },
+        {
+          "q": "更換手機號碼怎麼辦？",
+          "a": "請洽官方客服：EZ WAY 客服 02-7735-2812；關港貿單一窗口 0800-299-889；健保署市話 0800-030-598 或 02-4128-678。",
+          "verified": false
+        },
+        {
+          "q": "更換居留證或換成新統一證號怎麼辦？",
+          "a": "官方說明新舊式統號皆可註冊。換證後是否需重新認證：請洽官方客服。",
+          "verified": false
+        },
+        {
+          "q": "已經認證過是否需要重新認證？",
+          "a": "原有簡訊認證用戶會分批收到 APP 推播，依指示補驗證後即可繼續使用。",
+          "verified": true
+        },
+        {
+          "q": "是否有免費借用讀卡機的管道？",
+          "a": "官方提到可向親友借用或到提供設備的場所辦理。可帶回家的免費借用服務：請洽官方客服。",
+          "verified": false
+        },
+        {
+          "q": "是否可以到政府服務據點辦理？",
+          "a": "插卡驗證可至關務署 1 樓服務中心操作；健保卡網路服務註冊可至健保署各地聯合服務中心或聯絡辦公室臨櫃辦理。",
+          "verified": true
+        },
+        {
+          "q": "認證失敗是否影響海外包裹？",
+          "a": "外籍新註冊者須完成驗證才能使用 APP。未經實名認證且沒有委任文件時，海關不受理報關，至補正為止。2026 年 3 月 1 日起全面實施預先委任。仍可依規定使用紙本委任。個別包裹仍以報關業者與海關為準。",
+          "verified": true
+        }
+      ]
     },
     {
       "article_id": "ezway-vi",
       "category": "ezway",
       "language": "vi",
-      "title": "",
+      "title": "Hướng dẫn đăng ký và xác thực EZ WAY cho người nước ngoài tại Đài Loan",
       "slug": "ezway",
-      "description": "",
-      "keywords": [],
+      "description": "Tổng hợp theo nguồn chính thức ngày 29/12/2026: người có thẻ cư trú đăng ký EZ WAY, xác minh cắm thẻ BHYT, và các cách miễn phí khi chưa có đầu đọc thẻ. Đây không phải trang của cơ quan nhà nước.",
+      "keywords": [
+        "Cách đăng ký EZ WAY tại Đài Loan",
+        "Xác thực EZ WAY cho người nước ngoài",
+        "Cách xác thực EZ WAY bằng thẻ BHYT",
+        "Không có đầu đọc thẻ EZ WAY",
+        "ez way là gì"
+      ],
       "published_at": null,
-      "updated_at": null,
-      "official_sources": [],
-      "related_products": [],
-      "related_services": ["ezway-home"],
-      "related_articles": ["ezway-zh"],
-      "review_status": "awaiting-content",
-      "audience": "",
+      "updated_at": "2026-12-29",
+      "queried_at": "2026-12-29",
+      "review_status": "review",
+      "audience": "Người nước ngoài có thẻ cư trú（居留證）tại Đài Loan, trước hết là người Việt đang làm việc hoặc du học.",
+      "disclaimer": "Đây là trang của Crossing Proxy（越境代辦）, không phải trang của cơ quan nhà nước, không liên quan đến Cơ quan Quản lý Hải quan（關務署）hay Cục Bảo hiểm Y tế（健保署）. Nội dung theo thông tin chính thức ngày 29/12/2026; nếu quy định thay đổi, hãy theo thông báo mới nhất.",
+      "lead": "Hải quan thông báo từ 3/12/2026, người nước ngoài dùng thẻ cư trú gắn chip và đăng ký mới bằng xác thực SMS phải hoàn tất xác minh cắm thẻ bảo hiểm y tế（健保卡）mới dùng được ứng dụng EZ WAY. Người dùng cũ xác thực bằng SMS sẽ lần lượt nhận thông báo đẩy và tiếp tục dùng sau khi xác minh bổ sung.",
+      "dated_notice": "Cục Bảo hiểm Y tế thông báo bảo trì hệ thống đăng ký dịch vụ trực tuyến thẻ BHYT từ 19:00 ngày 31/12/2026 đến 06:00 ngày 4/1/2027, giờ Đài Loan.",
+      "related_products": [
+        "ezway-card-reader-001"
+      ],
+      "related_services": [
+        "ezway-home"
+      ],
+      "related_articles": [
+        "ezway-zh"
+      ],
+      "official_sources": [
+        {
+          "name": "Thông báo Hải quan: từ 3/12 mở rộng xác minh cắm thẻ BHYT",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=ffcdaf1ecc6141d280a9308a30d18998",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "FAQ tiếng Anh của Hải quan: SMS Verification",
+          "url": "https://web.customs.gov.tw/en/singlehtml/1865?cntId=2361043fe07b407c8c490df7a2e8f368",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Thông báo Hải quan: từ 28/10/2025 thêm xác minh thẻ BHYT",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f5a49b30c5414ee28072cc53df4ce66b",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: mở cho người nước ngoài có thẻ cư trú",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f8e93dfe1a2d4c9386af48a6975bc211",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "FAQ Sở Di dân: số thống nhất kiểu mới",
+          "url": "https://www.immigration.gov.tw/5385/12162/238449/240434/",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "FAQ Hải quan",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: giới thiệu và hướng dẫn",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1471",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: lưu ý cho người dân",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1149",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: liên kết tải ứng dụng",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Google Play EZ WAY",
+          "url": "https://play.google.com/store/apps/details?id=com.tradevan.android.forms",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "App Store EZ WAY",
+          "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Sổ tay ứng dụng xác thực danh tính 114.10.21",
+          "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Sổ tay thẻ cư trú (tiếng Trung)",
+          "url": "https://web.customs.gov.tw/download/45461384fba646728446967a13ab71e5",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "MI52 xác minh thẻ BHYT",
+          "url": "https://portal.sw.nat.gov.tw/APGW/MI52",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Đăng ký dịch vụ trực tuyến thẻ BHYT",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/mlogin.aspx",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hướng dẫn đăng ký dịch vụ trực tuyến thẻ BHYT",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/System/SMC/Document/健保卡網路服務註冊使用說明.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hỏi đáp đăng ký trực tuyến thẻ BHYT",
+          "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Giải thích lỗi đọc thẻ BHYT",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/SMC/nhicardDesc.htm",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: áp dụng toàn diện ủy quyền trước",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=e507d33802614cc18a49c9a6d73b10b2",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Tờ rơi tham gia bảo hiểm y tế cho người nước ngoài",
+          "url": "https://www.nhi.gov.tw/ch/dl-72723-0ccb796ac8204cb8adb08afe40d99f22-1.pdf",
+          "accessed": "2026-12-29"
+        }
+      ],
       "preparation": [],
       "steps": [],
-      "faq": [],
-      "free_help": ""
+      "free_help": "Nếu chưa có đầu đọc thẻ, hãy mượn người thân bạn bè, dùng thư viện công lập hoặc nơi có thiết bị, hoặc đến trung tâm dịch vụ tầng 1 của Hải quan tại số 13 đường Tacheng（塔城街）, quận Datong（大同區）, Đài Bắc. Đăng ký dịch vụ trực tuyến thẻ BHYT cũng có thể làm trực tiếp tại Cục Bảo hiểm Y tế.",
+      "sections": [
+        {
+          "id": "what",
+          "title": "EZ WAY là gì?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "EZ WAY（易利委）là ứng dụng xác thực danh tính do Công ty Trade-Van（關貿網路）xây dựng và vận hành."
+            },
+            {
+              "type": "p",
+              "text": "Hàng chuyển phát nhanh nhập khẩu phải khai báo hải quan. Sau khi xác thực trên EZ WAY, số điện thoại đã xác thực được dùng khi khai báo, nên không cần đưa giấy tờ cho đơn vị logistics hay đại lý."
+            },
+            {
+              "type": "p",
+              "text": "Phạm vi áp dụng là tờ khai đơn giản hàng chuyển phát nhanh nhập khẩu: không thuộc quy định kiểm soát nhập khẩu, trị giá tính thuế không quá 50.000 Đài tệ. Đối tượng gồm công dân Đài Loan và người nước ngoài có thẻ cư trú."
+            },
+            {
+              "type": "p",
+              "text": "Từ 30/3/2021, người nước ngoài có thẻ cư trú được đăng ký; số thẻ kiểu mới hay kiểu cũ đều được."
+            },
+            {
+              "type": "ul",
+              "items": [
+                "Công ty, tổ chức không áp dụng xác thực danh tính, phải dùng giấy ủy quyền bản giấy.",
+                "Người dân vẫn có thể dùng giấy ủy quyền bản giấy kèm bản sao giấy tờ.",
+                "Người không có thẻ cư trú có đăng ký được hay không: vui lòng liên hệ tổng đài chính thức EZ WAY 02-7735-2812."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/flow-vi.webp",
+              "alt": "Hình minh họa bốn bước chính khi người nước ngoài đăng ký EZ WAY",
+              "caption": "Hình minh họa, không phải giao diện ứng dụng chính thức."
+            }
+          ]
+        },
+        {
+          "id": "rules",
+          "title": "Quy định xác thực mới nhất",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Ngày hiệu lực là 3/12/2026. Người nước ngoài dùng thẻ cư trú gắn chip, đăng ký mới bằng SMS, phải hoàn tất xác minh cắm thẻ BHYT mới dùng được ứng dụng."
+            },
+            {
+              "type": "p",
+              "text": "Người dùng cũ xác thực bằng SMS, gồm công dân Đài Loan và người nước ngoài, sẽ nhận thông báo đẩy theo từng đợt và làm theo hướng dẫn. Người đăng ký bằng xác thực viễn thông hoặc chứng thư số công dân（自然人憑證）không bị ảnh hưởng bởi biện pháp này."
+            },
+            {
+              "type": "p",
+              "text": "FAQ tiếng Anh của Hải quan ngày 17/12/2026: xác thực viễn thông chỉ dành cho công dân Đài Loan có số trả sau 4G/5G đứng tên mình; người có thẻ cư trú thuộc nhóm phải dùng xác thực SMS."
+            },
+            {
+              "type": "p",
+              "text": "Nguồn chính thức cho biết số thẻ cư trú kiểu mới hoặc kiểu cũ đều đăng ký được. Quy định từ 3/12 có khác nhau giữa hai loại số hay không: vui lòng liên hệ tổng đài chính thức."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Nội dung",
+                "Trước 3/12/2026",
+                "Từ 3/12/2026"
+              ],
+              "rows": [
+                [
+                  "Người nước ngoài đăng ký mới bằng SMS",
+                  "Hướng dẫn lúc đó không cần cắm thẻ",
+                  "Phải xác minh bằng cắm thẻ BHYT"
+                ],
+                [
+                  "Người dùng cũ xác thực SMS",
+                  "Tiếp tục sử dụng",
+                  "Xác minh bổ sung khi nhận thông báo"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Tính đến 29/12/2026, chưa tìm thấy thông báo của Hải quan sửa biện pháp này sau ngày 3/12. Thời hạn chính thức để người dùng cũ xác minh bổ sung: vui lòng liên hệ tổng đài chính thức."
+            }
+          ]
+        },
+        {
+          "id": "prepare",
+          "title": "Cần chuẩn bị gì?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "Thẻ cư trú gắn chip, chụp mặt trước và mặt sau khi đăng ký.",
+                "Điện thoại thông minh và số nhận được tin nhắn.",
+                "Thẻ BHYT bản vật lý của chính bạn. Cách thay thế khi không có thẻ: vui lòng liên hệ tổng đài chính thức.",
+                "Máy tính và đầu đọc thẻ.",
+                "Mật khẩu đăng ký dịch vụ trực tuyến thẻ BHYT. Lần đầu, người nước ngoài nhập ngày cấp, thời hạn cư trú và số sê-ri mặt sau của thẻ cư trú gắn chip. Với thẻ cư trú vĩnh viễn, hướng dẫn chính thức ghi điền ngày nộp đơn.",
+                "Email nhận được thư. Mã xác minh qua email phải nhập trong 5 phút."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Nếu chưa có đầu đọc thẻ, hãy xem các cách miễn phí phía dưới trước; không nhất thiết phải mua."
+            }
+          ]
+        },
+        {
+          "id": "download",
+          "title": "Tải ứng dụng EZ WAY chính thức",
+          "blocks": [
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Android: liên kết Google Play trên trang tải của Hải quan",
+                  "url": "https://play.google.com/store/apps/details?id=com.tradevan.android.forms"
+                },
+                {
+                  "label": "iPhone: liên kết App Store trên trang tải của Hải quan",
+                  "url": "https://itunes.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971?mt=8"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Google Play ghi nhà phát triển「關貿網路股份有限公司」; App Store ghi「Trade-Van Information Services Co.」. Yêu cầu: Android 5.0 trở lên; iOS 13.0 trở lên, chỉ dành cho iPhone."
+            },
+            {
+              "type": "p",
+              "text": "Không giao giấy tờ cá nhân, thông tin đăng ký hoặc số điện thoại cho người khác sử dụng."
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/arc-home.webp",
+              "alt": "Màn hình trang chủ EZ WAY trong sổ tay thẻ cư trú của Hải quan, có nút đăng ký thành viên",
+              "caption": "Nguồn: sổ tay thao tác thẻ cư trú của Hải quan（居留證實名認證操作手冊）, bản tiếng Trung, 12/4/2021. Sổ tay này có trước quy định cắm thẻ ngày 3/12/2026."
+            }
+          ]
+        },
+        {
+          "id": "register",
+          "title": "Đăng ký tài khoản EZ WAY",
+          "blocks": [
+            {
+              "type": "note",
+              "text": "Các bước dưới đây theo sổ tay thẻ cư trú năm 2021. Theo quy định mới, người nước ngoài đăng ký mới còn phải xác minh cắm thẻ BHYT. Giao diện ứng dụng theo quy định mới chưa có sổ tay cập nhật trong lần tra cứu này, nên bài không vẽ lại màn hình ứng dụng."
+            },
+            {
+              "type": "ol",
+              "items": [
+                "Mở ứng dụng EZ WAY.",
+                "Chọn「會員註冊」(đăng ký thành viên).",
+                "Quốc tịch chọn「非中華民國」, loại giấy tờ chọn「居留證」.",
+                "Thẻ cư trú của các nước khác chọn「其他國家」. Họ tên tiếng Trung không bắt buộc.",
+                "Chụp mặt trước và mặt sau thẻ cư trú.",
+                "Nhập họ tên, số giấy tờ, ngày hết hạn thẻ cư trú, ngày sinh, số điện thoại. FAQ chính thức ghi thẻ cư trú vĩnh viễn điền 2099-12-31.",
+                "Đánh dấu đồng ý điều khoản.",
+                "Nhập mã trong tin nhắn và bấm「驗證」.",
+                "Chờ xét duyệt."
+              ]
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/arc-nationality.webp",
+              "alt": "Màn hình sổ tay: chọn quốc tịch không phải Đài Loan và giấy tờ là thẻ cư trú",
+              "caption": "Nguồn: sổ tay thao tác thẻ cư trú của Hải quan, bản tiếng Trung, 12/4/2021."
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/arc-photo.webp",
+              "alt": "Màn hình sổ tay: chụp mặt trước và mặt sau thẻ cư trú, không có ảnh giấy tờ thật",
+              "caption": "Nguồn: sổ tay thao tác thẻ cư trú của Hải quan, bản tiếng Trung, 12/4/2021."
+            },
+            {
+              "type": "image",
+              "src": "/assets/images/ezway/arc-verify.webp",
+              "alt": "Màn hình sổ tay: nhập mã tin nhắn, có thể gửi lại mã hoặc sửa số điện thoại",
+              "caption": "Nguồn: sổ tay thao tác thẻ cư trú của Hải quan, bản tiếng Trung, 12/4/2021. Số điện thoại trong sổ tay đã được che."
+            },
+            {
+              "type": "p",
+              "text": "Không nhận được tin nhắn: kiểm tra số đúng và không chặn tin quảng cáo, rồi bấm「重新發送驗證碼」. Nhập sai số: bấm「修改手機號碼」."
+            }
+          ]
+        },
+        {
+          "id": "nhi",
+          "title": "Xác minh bằng thẻ BHYT",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Người cần làm gồm người nước ngoài dùng thẻ cư trú gắn chip đăng ký mới, và người dùng cũ nhận thông báo xác minh bổ sung."
+            },
+            {
+              "type": "p",
+              "text": "Bước 1: dùng máy tính mở trang「健保卡網路服務註冊」của Cục Bảo hiểm Y tế."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Đăng ký dịch vụ trực tuyến thẻ BHYT",
+                  "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/mlogin.aspx"
+                },
+                {
+                  "label": "Liên kết rút gọn https://gov.tw/Zr7",
+                  "url": "https://gov.tw/Zr7"
+                }
+              ]
+            },
+            {
+              "type": "ol",
+              "items": [
+                "Cài thành phần đọc thẻ phù hợp hệ điều hành và có thể dùng chức năng kiểm tra.",
+                "Đăng ký, cắm thẻ BHYT. Người nước ngoài nhập ngày cấp, thời hạn cư trú và số sê-ri mặt sau của thẻ cư trú gắn chip.",
+                "Nhập thông tin liên lạc và email, nhận mã qua email, đặt mật khẩu.",
+                "Nếu đã đăng ký trước đó thì bỏ qua bước này. Đăng ký không mất phí."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Hỗ trợ Windows, Mac, Linux. Trang đăng nhập thông báo đã ngừng hỗ trợ Windows XP, Vista, Mac OSX dưới bản 12 và trình duyệt IE. Giờ phục vụ mỗi ngày 06:00–24:00."
+            },
+            {
+              "type": "note",
+              "text": "Cục Bảo hiểm Y tế thông báo bảo trì từ 19:00 ngày 31/12/2026 đến 06:00 ngày 4/1/2027."
+            },
+            {
+              "type": "p",
+              "text": "Bước 2: hoàn tất xác minh cắm thẻ trên Cửa sổ duy nhất（關港貿單一窗口）. Kiểm tra ứng dụng đã hiện trạng thái chờ xác minh cắm thẻ, rồi nhập số điện thoại và số giấy tờ đã dùng khi đăng ký EZ WAY, cắm thẻ BHYT, nhập mật khẩu đăng ký thẻ BHYT."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "MI52 xác minh thẻ BHYT",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "Liên kết rút gọn https://gov.tw/999",
+                  "url": "https://gov.tw/999"
+                }
+              ]
+            },
+            {
+              "type": "ul",
+              "items": [
+                "7004: chưa cắm thẻ BHYT.",
+                "8013, 7001, 7002: đọc thẻ không ổn định; hãy cắm lại, đổi sang cổng USB phía sau máy, kiểm tra driver, hoặc đổi đầu đọc thẻ hay thẻ BHYT.",
+                "Lỗi thành phần: cài bằng quyền quản trị, khởi động lại máy, gỡ bản cũ."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "done",
+          "title": "Hoàn tất xác thực và kiểm tra trạng thái",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Sau khi xác minh cắm thẻ, Hải quan xét duyệt. Sổ tay dành cho công dân Đài Loan ghi khoảng 3 ngày làm việc. Người nước ngoài có giống vậy không: vui lòng liên hệ tổng đài chính thức."
+            },
+            {
+              "type": "p",
+              "text": "Sau khi đăng nhập, nếu hiện「實名認證 認證成功」hoặc「實名認證 已認證」thì đó là trạng thái hoàn tất theo FAQ chính thức. Cũng có thể xem trạng thái ở trang chủ ứng dụng."
+            },
+            {
+              "type": "p",
+              "text": "Lỗi đăng ký hoặc thao tác ứng dụng: gọi Trade-Van 02-7735-2812. Lỗi xác minh cắm thẻ: gọi Cửa sổ duy nhất 0800-299-889."
+            }
+          ]
+        },
+        {
+          "id": "reader",
+          "title": "Chưa có đầu đọc thẻ thì xem cách miễn phí trước",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "Mượn đầu đọc thẻ của người thân, bạn bè.",
+                "Dùng thư viện công lập hoặc nơi có thiết bị. Thư viện nào có thiết bị và có miễn phí hay không: vui lòng liên hệ tổng đài chính thức.",
+                "Đến trung tâm dịch vụ tầng 1 của Hải quan, số 13 đường Tacheng（塔城街）, quận Datong, Đài Bắc.",
+                "Đăng ký dịch vụ trực tuyến thẻ BHYT trực tiếp tại các trung tâm dịch vụ hoặc văn phòng liên lạc của Cục Bảo hiểm Y tế."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Nếu tự chuẩn bị đầu đọc thẻ, điều kiện chính thức là dùng đầu đọc thẻ chip loại thông thường（一般型晶片讀卡機）là được. Bài này không đề xuất sản phẩm cụ thể và chưa đặt liên kết mua khi chưa xác nhận tương thích."
+            },
+            {
+              "type": "p",
+              "text": "Dịch vụ cho mượn mang về nhà miễn phí: vui lòng liên hệ tổng đài chính thức."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Không có thẻ BHYT thì làm sao?",
+          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cục Bảo hiểm Y tế 0800-030-598 hoặc 02-4128-678. Xác minh cắm thẻ cần thẻ BHYT bản vật lý của chính bạn. Cách thay thế khi không có thẻ chưa được nguồn chính thức nêu trong lần tra cứu này.",
+          "verified": false
+        },
+        {
+          "q": "Không có đầu đọc thẻ thì làm sao?",
+          "a": "Có thể mượn người thân bạn bè, dùng thư viện công lập hoặc nơi có thiết bị, hoặc đến trung tâm dịch vụ tầng 1 của Hải quan tại số 13 đường Tacheng, quận Datong, Đài Bắc.",
+          "verified": true
+        },
+        {
+          "q": "Số điện thoại không đứng tên tôi thì sao?",
+          "a": "Người nước ngoài vốn thuộc nhóm xác thực SMS; người dùng số không đứng tên mình cũng thuộc nhóm này.",
+          "verified": true
+        },
+        {
+          "q": "Nhập sai số thẻ cư trú thì sao?",
+          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cục Bảo hiểm Y tế 0800-030-598 hoặc 02-4128-678.",
+          "verified": false
+        },
+        {
+          "q": "Không đọc được thẻ BHYT thì sao?",
+          "a": "Cắm lại thẻ, đổi sang cổng USB phía sau, kiểm tra driver, khi cần thì đổi đầu đọc thẻ hoặc thẻ BHYT.",
+          "verified": true
+        },
+        {
+          "q": "Không cài được thành phần xác minh trên máy tính?",
+          "a": "Cài bằng quyền quản trị, khởi động lại máy; nếu thành phần quá cũ thì gỡ bản cũ rồi cài lại; nếu trình duyệt không hỗ trợ thì đổi trình duyệt.",
+          "verified": true
+        },
+        {
+          "q": "Không nhận được tin nhắn?",
+          "a": "Kiểm tra số điện thoại đúng và không chặn tin nhắn quảng cáo, rồi gửi lại mã.",
+          "verified": true
+        },
+        {
+          "q": "Đổi số điện thoại thì sao?",
+          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cục Bảo hiểm Y tế 0800-030-598 hoặc 02-4128-678.",
+          "verified": false
+        },
+        {
+          "q": "Đổi thẻ cư trú hoặc đổi sang số thống nhất kiểu mới?",
+          "a": "Nguồn chính thức cho biết số kiểu mới và kiểu cũ đều đăng ký được. Đổi thẻ có phải xác thực lại hay không: vui lòng liên hệ tổng đài chính thức.",
+          "verified": false
+        },
+        {
+          "q": "Đã xác thực rồi có phải xác thực lại không?",
+          "a": "Người dùng cũ xác thực SMS sẽ lần lượt nhận thông báo đẩy, làm theo hướng dẫn xác minh bổ sung là tiếp tục sử dụng được.",
+          "verified": true
+        },
+        {
+          "q": "Có nơi nào cho mượn đầu đọc thẻ miễn phí không?",
+          "a": "Thông báo chính thức nêu có thể mượn người thân bạn bè hoặc đến nơi có thiết bị. Dịch vụ cho mượn mang về nhà miễn phí: vui lòng liên hệ tổng đài chính thức.",
+          "verified": false
+        },
+        {
+          "q": "Có thể làm trực tiếp tại cơ quan nhà nước không?",
+          "a": "Có thể thao tác xác minh cắm thẻ tại trung tâm dịch vụ tầng 1 của Hải quan; đăng ký dịch vụ trực tuyến thẻ BHYT có thể làm trực tiếp tại Cục Bảo hiểm Y tế.",
+          "verified": true
+        },
+        {
+          "q": "Xác thực thất bại có ảnh hưởng đến bưu kiện từ nước ngoài không?",
+          "a": "Người nước ngoài đăng ký mới phải hoàn tất xác minh mới dùng được ứng dụng. Nếu chưa xác thực và không có giấy ủy quyền, hải quan không thụ lý khai báo cho đến khi bổ sung. Từ 1/3/2026 áp dụng ủy quyền trước. Vẫn có thể dùng giấy ủy quyền bản giấy theo quy định. Từng bưu kiện vẫn theo đại lý khai báo và hải quan.",
+          "verified": true
+        }
+      ]
     }
   ]
 }

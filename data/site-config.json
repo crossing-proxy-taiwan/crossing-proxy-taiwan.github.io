@@ -30,6 +30,7 @@
   "service_payment_methods": ["現金", "銀行轉帳", "LINE Pay", "USDT"],
   "supported_languages": ["zh-tw", "vi", "th", "en", "id"],
   "hub_nav_enabled": false,
+  "hub_review_enabled": false,
   "hub_updated_at": "2026-12-29",
   "socials": [
     { "id": "facebook", "url": "https://www.facebook.com/profile.php?id=61595889143256" },

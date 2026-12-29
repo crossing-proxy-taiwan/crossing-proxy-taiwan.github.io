@@ -365,13 +365,20 @@ if (catalog.line.url !== "https://lin.ee/SQbAREU") errors.push("homepage LINE UR
 if (siteConfig.ga4_measurement_id) errors.push("GA4 id should stay empty until the owner provides one");
 if (siteConfig.affiliate_enabled !== true) errors.push("affiliate should follow the owner setting");
 if (siteConfig.hub_nav_enabled !== false) errors.push("hub nav should stay off until an article is published");
+if (siteConfig.hub_review_enabled !== false) errors.push("hub review flag should stay off until the owner flips it");
 if (siteConfig.ezway_service_enabled !== true) errors.push("ezway service should follow the owner setting");
 if (siteConfig.customer_service_phone !== "0923870421") errors.push("customer service phone");
 if (JSON.stringify(siteConfig.service_areas) !== JSON.stringify(["雙北", "新竹", "台中"])) errors.push("service areas");
 if (!siteConfig.service_price || siteConfig.service_price.by_group_size?.["1"] !== 500) errors.push("service price table");
 const articles = JSON.parse(readFileSync(join(root, "data/articles.json"), "utf8")).articles;
 if (articles.some((article) => article.review_status === "published")) {
-  errors.push("no article should be published before verified EZ WAY content arrives");
+  errors.push("EZ WAY articles should stay in review until the owner publishes them");
+}
+if (!articles.some((article) => article.article_id === "ezway-zh" && article.review_status === "review")) {
+  errors.push("zh EZ WAY article should be in review");
+}
+if (!articles.some((article) => article.article_id === "ezway-vi" && article.review_status === "review")) {
+  errors.push("vi EZ WAY article should be in review");
 }
 for (const lang of catalog.langs) {
   const html = readFileSync(join(root, lang.id, "index.html"), "utf8");
@@ -398,6 +405,18 @@ const products = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8
 const reader = products.find((item) => item.product_id === "ezway-card-reader-001");
 if (!reader || reader.affiliate_url !== "https://s.shopee.tw/5LEcXtMqcL" || reader.status !== "pending") {
   errors.push("card reader product record");
+}
+const ezwayZh = readFileSync(join(root, "guide/ezway/zh/index.html"), "utf8");
+const ezwayVi = readFileSync(join(root, "guide/ezway/vi/index.html"), "utf8");
+if (!ezwayZh.includes('name="robots" content="noindex,nofollow"')) errors.push("review zh article should stay noindex");
+if (!ezwayVi.includes('name="robots" content="noindex,nofollow"')) errors.push("review vi article should stay noindex");
+if (!ezwayZh.includes("2026-12-31") || !ezwayZh.includes("請洽官方客服")) errors.push("zh article missing maintenance notice or official-help wording");
+if (!ezwayVi.includes("vui lòng liên hệ tổng đài chính thức")) errors.push("vi article missing official-help wording");
+if (!ezwayZh.includes("一般型晶片讀卡機") || ezwayZh.includes("前往蝦皮購買讀卡機")) errors.push("zh reader section");
+if (ezwayZh.includes("https://s.shopee.tw/") || ezwayVi.includes("https://s.shopee.tw/")) errors.push("pending affiliate URL must not appear on articles");
+if (/momo\.tw|pchome\.com|books\.com\.tw/i.test(ezwayZh + ezwayVi)) errors.push("article must not link other ecommerce platforms");
+if (ezwayZh.includes('"@type":"FAQPage"') && ezwayZh.includes("沒有健保卡怎麼辦？") && ezwayZh.includes('"name":"沒有健保卡怎麼辦？"')) {
+  errors.push("unverified FAQ must not enter FAQPage JSON-LD");
 }
 const privacy = readFileSync(join(root, "privacy/zh/index.html"), "utf8");
 if (!privacy.includes("不是政府機關網站")) errors.push("privacy missing non-government notice");

@@ -50,6 +50,25 @@ function publishedArticles(list) {
   return list.filter((article) => article.review_status === "published" && article.title && article.slug);
 }
 
+function reviewArticles(list) {
+  return list.filter((article) => article.review_status === "review" && article.title && article.slug);
+}
+
+function builtArticles(list) {
+  return list.filter((article) => ["published", "review"].includes(article.review_status) && article.title && article.slug);
+}
+
+function listedArticles(list) {
+  const published = publishedArticles(list);
+  if (site.hub_review_enabled === true) return [...published, ...reviewArticles(list)];
+  return published;
+}
+
+function articlePublic(article) {
+  if (article.review_status === "published") return true;
+  return article.review_status === "review" && site.hub_review_enabled === true;
+}
+
 function previewArticles() {
   return preview ? previewFixture.articles : [];
 }
@@ -333,7 +352,9 @@ function serviceBlock(lang, article) {
 function goPage(product) {
   const active = product.status === "active" && product.affiliate_url && site.affiliate_enabled === true;
   const canonical = `${site.website_url}/go/${product.go_slug}/`;
-  const articleHref = "/guide/zh/";
+  const articleHref = builtArticles(articlesFile.articles).some((article) => article.slug === "ezway")
+    ? "/guide/ezway/"
+    : "/guide/zh/";
   const redirectBits = active
     ? `<meta http-equiv="refresh" content="2;url=${esc(product.affiliate_url)}">
 <script type="application/json" id="go-config">${jsonScript({
@@ -388,11 +409,40 @@ ${redirectBits}
 `;
 }
 
+function renderSection(section) {
+  const blocks = (section.blocks || [])
+    .map((block) => {
+      if (block.type === "p") return `<p>${esc(block.text)}</p>`;
+      if (block.type === "ul") return `<ul>${(block.items || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ul>`;
+      if (block.type === "ol") return `<ol>${(block.items || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ol>`;
+      if (block.type === "note") return `<p class="notice">${esc(block.text)}</p>`;
+      if (block.type === "table") {
+        const head = (block.headers || []).map((cell) => `<th>${esc(cell)}</th>`).join("");
+        const rows = (block.rows || [])
+          .map((row) => `<tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join("")}</tr>`)
+          .join("");
+        return `<table class="price-table"><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>`;
+      }
+      if (block.type === "image") {
+        return `<figure class="article-figure"><img src="${esc(block.src)}" alt="${esc(block.alt)}"><figcaption>${esc(block.caption)}</figcaption></figure>`;
+      }
+      if (block.type === "links") {
+        return `<ul>${(block.items || [])
+          .map((item) => `<li><a href="${esc(item.url)}" data-official-link target="_blank" rel="noopener noreferrer">${esc(item.label)}</a></li>`)
+          .join("")}</ul>`;
+      }
+      return "";
+    })
+    .join("");
+  return `<section class="guide-section" id="${esc(section.id)}"><h2>${esc(section.title)}</h2>${blocks}</section>`;
+}
+
 function articlePage(article, siblings, products, robots) {
   const lang = siteLang(article.language);
   const ui = uiAll[lang] || uiAll.en;
   const canonical = `${site.website_url}/guide/${article.slug}/${lang}/`;
   const langs = articleLanguages(article.slug, siblings);
+  const verifiedFaq = (article.faq || []).filter((item) => item.verified !== false);
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -416,11 +466,11 @@ function articlePage(article, siblings, products, robots) {
         publisher: { "@type": "Organization", name: site.brand_name, logo: `${site.website_url}/favicon.svg`, sameAs: sameAs() },
         image: `${site.website_url}/assets/images/og-share.png`,
       },
-      ...(article.faq && article.faq.length
+      ...(verifiedFaq.length
         ? [
             {
               "@type": "FAQPage",
-              mainEntity: article.faq.map((item) => ({
+              mainEntity: verifiedFaq.map((item) => ({
                 "@type": "Question",
                 name: item.q,
                 acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -430,15 +480,16 @@ function articlePage(article, siblings, products, robots) {
         : []),
     ],
   };
-  const toc = [
-    ["audience", ui.audience],
-    ["preparation", ui.preparation],
-    ["steps", ui.steps],
-    ["faq", ui.faq],
-    ["sources", ui.sources],
-  ]
-    .map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`)
-    .join("");
+  const tocItems = article.sections && article.sections.length
+    ? article.sections.map((section) => [section.id, section.title])
+    : [
+        ["audience", ui.audience],
+        ["preparation", ui.preparation],
+        ["steps", ui.steps],
+        ["faq", ui.faq],
+        ["sources", ui.sources],
+      ];
+  const toc = tocItems.map(([id, label]) => `<li><a href="#${esc(id)}">${esc(label)}</a></li>`).join("");
   const steps = (article.steps || [])
     .map((step, index) => {
       const image = step.image
@@ -497,12 +548,15 @@ ${header(lang, ui, hrefFor)}
   <p class="notice">${esc(ui.nonGovernment)}</p>
   <h1>${esc(article.title)}</h1>
   <p>${esc(ui.updated)} ${esc(article.updated_at || "")}</p>
-  <p class="official-note">${esc(ui.officialNotice)}</p>
+  <p class="official-note">${esc(article.disclaimer || ui.officialNotice)}</p>
+  ${article.lead ? `<p class="lead">${esc(article.lead)}</p>` : ""}
+  ${article.dated_notice ? `<p class="notice" id="maintenance">${esc(article.dated_notice)}</p>` : ""}
   <p><button type="button" class="button button-quiet" id="share-page">${esc(ui.share)}</button></p>
   <nav class="guide-section" id="toc"><h2>${esc(ui.toc)}</h2><ol class="toc-list">${toc}</ol></nav>
   <section class="guide-section" id="audience"><h2>${esc(ui.audience)}</h2><p>${esc(article.audience || "")}</p></section>
+  ${article.sections && article.sections.length ? article.sections.map((section) => renderSection(section)).join("\n") : `
   <section class="guide-section" id="preparation"><h2>${esc(ui.preparation)}</h2><ul>${(article.preparation || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
-  <section class="guide-section" id="steps"><h2>${esc(ui.steps)}</h2>${steps}</section>
+  <section class="guide-section" id="steps"><h2>${esc(ui.steps)}</h2>${steps}</section>`}
   ${productBlocks(lang, article, products)}
   <section class="guide-section" id="free-help"><h2>${esc(ui.freeHelp)}</h2><p>${esc(article.free_help || "")}</p></section>
   <section class="guide-section" id="faq"><h2>${esc(ui.faq)}</h2>${faq}</section>
@@ -523,7 +577,7 @@ function hubPage(langId, articles, products) {
   const ui = uiAll[langId];
   const langArticles = articles.filter((article) => siteLang(article.language) === langId);
   const categories = [...new Set(langArticles.map((article) => article.category))];
-  const robots = langArticles.length && site.hub_nav_enabled ? "" : "noindex,nofollow";
+  const robots = langArticles.length && (site.hub_nav_enabled || site.hub_review_enabled) ? "" : "noindex,nofollow";
   const canonical = `${site.website_url}/guide/${langId}/`;
   const chips = categories
     .map(
@@ -661,11 +715,12 @@ function write(path, html) {
 }
 
 function buildPublic() {
-  const articles = publishedArticles(articlesFile.articles);
+  const articles = builtArticles(articlesFile.articles);
+  const listed = listedArticles(articlesFile.articles);
   const products = productsFile.products || [];
   const index = {
     generated_at: site.hub_updated_at,
-    articles: articles.map((article) => ({
+    articles: listed.map((article) => ({
       article_id: article.article_id,
       category: article.category,
       language: siteLang(article.language),
@@ -686,7 +741,7 @@ function buildPublic() {
       lead: uiAll.zh.chooseLead,
       canonical: `${site.website_url}/guide/`,
       hreflang: hreflangHub(),
-      robots: publishedArticles(articlesFile.articles).length && site.hub_nav_enabled ? "" : "noindex,nofollow",
+      robots: listed.length && (site.hub_nav_enabled || site.hub_review_enabled) ? "" : "noindex,nofollow",
       links: catalog.langs.map((lang) => ({
         href: `/guide/${lang.id}/`,
         html: lang.html,
@@ -697,7 +752,7 @@ function buildPublic() {
   );
 
   for (const lang of catalog.langs) {
-    write(`guide/${lang.id}/index.html`, hubPage(lang.id, articles, products));
+    write(`guide/${lang.id}/index.html`, hubPage(lang.id, listed, products));
   }
 
   for (const product of products) {
@@ -735,6 +790,7 @@ function buildPublic() {
         lead: uiAll.zh.chooseLead,
         canonical: `${site.website_url}/guide/${slug}/`,
         hreflang: hreflangArticle(slug, langs),
+        robots: group.every((article) => articlePublic(article)) ? "" : "noindex,nofollow",
         links: langs.map((id) => {
           const lang = langMeta(id);
           return { href: `/guide/${slug}/${id}/`, html: lang.html, flag: lang.flag, label: lang.native };
@@ -742,7 +798,10 @@ function buildPublic() {
       }),
     );
     for (const article of group) {
-      write(`guide/${article.slug}/${siteLang(article.language)}/index.html`, articlePage(article, articles, publicProducts(products), ""));
+        write(
+        `guide/${article.slug}/${siteLang(article.language)}/index.html`,
+        articlePage(article, articles, publicProducts(products), articlePublic(article) ? "" : "noindex,nofollow"),
+      );
     }
   }
 }
@@ -765,12 +824,12 @@ function buildPreview() {
 }
 
 export function sitemapExtra() {
-  const articles = publishedArticles(articlesFile.articles);
+  const articles = listedArticles(articlesFile.articles);
   const urls = [
     `${site.website_url}/privacy/`,
     ...catalog.langs.map((lang) => `${site.website_url}/privacy/${lang.id}/`),
   ];
-  if (articles.length && site.hub_nav_enabled) {
+  if (articles.length && (site.hub_nav_enabled || site.hub_review_enabled)) {
     urls.push(`${site.website_url}/guide/`);
     for (const lang of catalog.langs) urls.push(`${site.website_url}/guide/${lang.id}/`);
     for (const article of articles) {
@@ -782,7 +841,7 @@ export function sitemapExtra() {
 }
 
 export function hubNavVisible() {
-  return site.hub_nav_enabled === true && publishedArticles(articlesFile.articles).length > 0;
+  return listedArticles(articlesFile.articles).length > 0 && (site.hub_nav_enabled === true || site.hub_review_enabled === true);
 }
 
 const isMain = process.argv[1] && process.argv[1].endsWith("build-guide.mjs");

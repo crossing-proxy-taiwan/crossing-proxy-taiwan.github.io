@@ -18,8 +18,9 @@
 1. 在 `data/articles.json` 為每個語言各寫一筆。必要欄位：`article_id`、`category`、`language`、`title`、`slug`、`description`、`keywords`、`published_at`、`updated_at`、`official_sources`、`related_products`、`related_services`、`related_articles`、`review_status`。
 2. 模板還會讀 `audience`、`preparation`、`steps`、`faq`、`free_help`。步驟可含 `title`、`text`、`image`、`image_alt`、`caution`、`error`。
 3. `category` 只能用這 12 個代碼：`gov-docs`、`ezway`、`driving`、`scooter`、`banking`、`tax`、`shipping`、`housing`、`mobile`、`daily-goods`、`regulations`、`daily-life`。
-4. 內容查核完成後，才把 `review_status` 改成 `published`。未完成的文章保持 `awaiting-content`，不會產生公開 HTML，也不會進 sitemap。
-5. 若知識庫已有至少一篇公開文章，再把 `hub_nav_enabled` 改成 `true`，首頁導覽才會出現入口。
+4. 已寫好、等待經營者審核的文章用 `review_status: "review"`。這會產生文章 HTML，但預設 `noindex`，不進 sitemap，首頁導覽也不出現。
+5. 經營者審核通過後，只要把 `data/site-config.json` 的 `hub_review_enabled` 改成 `true`，再執行 `npm run build`。這一個開關會讓 review 文章進入知識庫列表、sitemap 與首頁導覽，並拿掉 noindex。若要改成正式發布，再把該文的 `review_status` 改成 `published`。
+6. 未完成的文章保持 `awaiting-content`，不會產生公開 HTML。
 6. 執行 `npm run build` 與 `npm run check`，提交產生的 HTML、`data/guide-index.json`、`sitemap.xml`。
 
 官方來源只寫已打開核對過的名稱、網址與查閱日期。不要補沒查到的法規、價格或連結。

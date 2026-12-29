@@ -68,6 +68,23 @@ test("preview hub search and category filter work", async ({ page }) => {
   await expect(page.locator("[data-article-card]")).toBeVisible();
 });
 
+test("review EZ WAY articles render verified content and stay out of the public hub", async ({ page }) => {
+  await page.goto("/guide/zh/");
+  await expect(page.locator("[data-article-card]")).toHaveCount(0);
+  await page.goto("/guide/ezway/zh/");
+  await expect(page.locator("h1")).toContainText("EZ WAY");
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
+  await expect(page.locator("#maintenance")).toContainText("2026-12-31");
+  await expect(page.getByText("一般型晶片讀卡機")).toBeVisible();
+  await expect(page.getByText("請洽官方客服").first()).toBeVisible();
+  await expect(page.getByText("NT$500")).toBeVisible();
+  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(0);
+  await page.goto("/guide/ezway/vi/");
+  await expect(page.locator("h1")).toContainText("EZ WAY");
+  await expect(page.getByText("vui lòng liên hệ tổng đài chính thức").first()).toBeVisible();
+  await expect(page.locator('link[rel="alternate"][hreflang="zh-Hant"]')).toHaveAttribute("href", /\/guide\/ezway\/zh\/$/);
+});
+
 test("pending go page does not redirect to Shopee", async ({ page }) => {
   await page.goto("/go/card-reader/");
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
@@ -97,7 +114,7 @@ test("privacy page states non-government status and does not load GA4", async ({
 for (const width of [375, 390, 768, 1280]) {
   test(`no horizontal overflow at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 844 });
-    for (const path of ["/zh/?country=TW", "/guide/zh/", "/guide/_preview/preview-template/zh/"]) {
+    for (const path of ["/zh/?country=TW", "/guide/zh/", "/guide/ezway/zh/", "/guide/ezway/vi/", "/guide/_preview/preview-template/zh/"]) {
       await page.goto(path);
       const overflow = await page.evaluate(
         () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
