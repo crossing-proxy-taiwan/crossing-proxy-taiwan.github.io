@@ -154,6 +154,16 @@
                 "電腦",
                 "晶片讀卡機"
               ]
+            },
+            {
+              "type": "tip",
+              "text": "健保署說明：使用「一般型晶片讀卡機」即可。",
+              "links": [
+                {
+                  "label": "健保卡網路註冊問答集",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
             }
           ]
         },
@@ -212,6 +222,16 @@
                 "alt": "EZ WAY 舊版核對個人資料畫面，姓名與證件號碼已遮罩",
                 "caption": "圖片：營養新知（2021 年外籍註冊公開圖）。舊版畫面，實際依 APP 現行選項。"
               }
+            },
+            {
+              "type": "tip",
+              "text": "永久居留者，居留期限請填 2099-12-31。關務署常見問題寫作「居留證有效日期」。",
+              "links": [
+                {
+                  "label": "關務署常見問題",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
             },
             {
               "type": "p",
@@ -274,6 +294,16 @@
               ]
             },
             {
+              "type": "tip",
+              "text": "外籍人士註冊健保卡網路服務時，需輸入晶片居留證核發日期、居留期限及背面流水號。",
+              "links": [
+                {
+                  "label": "健保卡網路註冊問答集",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
               "type": "warn",
               "text": "下一步需用健保卡註冊密碼，不是 EZ WAY 登入密碼。"
             },
@@ -313,6 +343,20 @@
               "no": "11",
               "title": "插卡並完成驗證",
               "text": "確認 APP 顯示待插卡驗證。插入健保卡，依 MI52 網頁指示，核對手機門號及居留證統一證號，輸入健保卡註冊密碼。完成後回到 APP 查看是否「已認證」。本頁以真實網站選單為圖示，未取得驗證表單截圖。"
+            },
+            {
+              "type": "tip",
+              "text": "MI52 頁面欄位名稱為「通訊門號」「身分證字號」。外籍人士分別填 EZ WAY 註冊的手機門號與居留證統一證號。插卡送出後，關務署審查約 3 個工作天，通過會寄 Email。若 APP 尚未顯示「已認證」，請先等待通知。",
+              "links": [
+                {
+                  "label": "MI52 健保卡驗證",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "實名認證APP版使用手冊",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
             }
           ]
         },
@@ -607,6 +651,16 @@
                 "Máy tính",
                 "Đầu đọc thẻ chip"
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Cục Bảo hiểm Y tế（健保署）cho biết chỉ cần dùng「一般型晶片讀卡機」(đầu đọc thẻ chip loại thông thường).",
+              "links": [
+                {
+                  "label": "Hỏi đáp đăng ký trực tuyến thẻ BHYT",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
             }
           ]
         },
@@ -665,6 +719,16 @@
                 "alt": "Màn hình bản cũ đối chiếu thông tin cá nhân; họ tên và số giấy tờ đã được che",
                 "caption": "Hình: 營養新知 (hình đăng ký người nước ngoài công khai năm 2021). Màn hình bản cũ; hãy theo lựa chọn hiện có trên ứng dụng."
               }
+            },
+            {
+              "type": "tip",
+              "text": "Người cư trú vĩnh viễn hãy điền thời hạn cư trú là 2099-12-31. Câu hỏi thường gặp của Hải quan ghi là「居留證有效日期」(ngày hết hạn thẻ cư trú).",
+              "links": [
+                {
+                  "label": "Câu hỏi thường gặp của Hải quan",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
             },
             {
               "type": "p",
@@ -727,6 +791,16 @@
               ]
             },
             {
+              "type": "tip",
+              "text": "Khi người nước ngoài đăng ký dịch vụ trực tuyến thẻ BHYT, cần nhập ngày cấp, thời hạn cư trú và số sê-ri mặt sau của thẻ cư trú gắn chip.",
+              "links": [
+                {
+                  "label": "Hỏi đáp đăng ký trực tuyến thẻ BHYT",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
               "type": "warn",
               "text": "Bước tiếp theo cần mật khẩu đăng ký thẻ BHYT, không phải mật khẩu đăng nhập EZ WAY."
             },
@@ -766,6 +840,20 @@
               "no": "11",
               "title": "Cắm thẻ và hoàn tất xác minh",
               "text": "Xác nhận ứng dụng đang hiện chờ xác minh cắm thẻ. Cắm thẻ BHYT, làm theo trang MI52, đối chiếu số điện thoại và số thống nhất trên thẻ cư trú, rồi nhập mật khẩu đăng ký thẻ BHYT. Xong thì quay lại ứng dụng xem đã「已認證」(đã xác thực) chưa. Trang này dùng menu thật của website làm hình, chưa có ảnh chụp biểu mẫu xác minh."
+            },
+            {
+              "type": "tip",
+              "text": "Tên các ô trên trang MI52 là「通訊門號」(số điện thoại liên lạc) và「身分證字號」(số giấy tờ tùy thân). Người nước ngoài lần lượt điền số điện thoại đã đăng ký EZ WAY và số thống nhất trên thẻ cư trú. Sau khi gửi xác minh cắm thẻ, Hải quan xét duyệt khoảng 3 ngày làm việc; khi đạt sẽ gửi Email. Nếu ứng dụng chưa hiện「已認證」(đã xác thực), hãy chờ thông báo trước.",
+              "links": [
+                {
+                  "label": "Xác minh thẻ BHYT MI52",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "Sổ tay ứng dụng xác thực danh tính",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
             }
           ]
         },
@@ -1061,6 +1149,16 @@
                 "คอมพิวเตอร์",
                 "เครื่องอ่านบัตรชิป"
               ]
+            },
+            {
+              "type": "tip",
+              "text": "สำนักงานประกันสุขภาพแห่งชาติ（健保署）ระบุว่าใช้「一般型晶片讀卡機」(เครื่องอ่านบัตรชิปแบบทั่วไป) ได้",
+              "links": [
+                {
+                  "label": "คำถามที่พบบ่อยการลงทะเบียนออนไลน์บัตรประกันสุขภาพ",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
             }
           ]
         },
@@ -1119,6 +1217,16 @@
                 "alt": "หน้าจอฉบับเก่าสำหรับตรวจข้อมูลส่วนตัว ชื่อและหมายเลขเอกสารถูกปิดบังแล้ว",
                 "caption": "ภาพ: 營養新知 (ภาพลงทะเบียนชาวต่างชาติที่เปิดเผยในปี 2021) หน้าจอฉบับเก่า ให้ทำตามตัวเลือกในแอปปัจจุบัน"
               }
+            },
+            {
+              "type": "tip",
+              "text": "ผู้มีถิ่นที่อยู่ถาวร ให้กรอกระยะเวลาถิ่นที่อยู่เป็น 2099-12-31 คำถามที่พบบ่อยของกรมศุลกากรใช้คำว่า「居留證有效日期」(วันหมดอายุของใบอนุญาตถิ่นที่อยู่)",
+              "links": [
+                {
+                  "label": "คำถามที่พบบ่อยของกรมศุลกากร",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
             },
             {
               "type": "p",
@@ -1181,6 +1289,16 @@
               ]
             },
             {
+              "type": "tip",
+              "text": "เมื่อชาวต่างชาติลงทะเบียนบริการออนไลน์บัตรประกันสุขภาพ ต้องกรอกวันออกบัตร ระยะเวลาถิ่นที่อยู่ และหมายเลขลำดับด้านหลังของใบอนุญาตถิ่นที่อยู่แบบชิป",
+              "links": [
+                {
+                  "label": "คำถามที่พบบ่อยการลงทะเบียนออนไลน์บัตรประกันสุขภาพ",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
               "type": "warn",
               "text": "ขั้นถัดไปต้องใช้รหัสผ่านลงทะเบียนบัตรประกันสุขภาพ ไม่ใช่รหัสผ่านเข้าสู่ระบบ EZ WAY"
             },
@@ -1220,6 +1338,20 @@
               "no": "11",
               "title": "เสียบบัตรและยืนยันให้เสร็จ",
               "text": "ตรวจว่าแอปแสดงสถานะรอการยืนยันด้วยการเสียบบัตร เสียบบัตรประกันสุขภาพ ทำตามหน้า MI52 ตรวจหมายเลขโทรศัพท์และเลขประจำตัวบนใบอนุญาตถิ่นที่อยู่ แล้วกรอกรหัสผ่านลงทะเบียนบัตรประกันสุขภาพ จากนั้นกลับไปที่แอปเพื่อดูว่าขึ้น「已認證」(ยืนยันแล้ว) หรือยัง หน้านี้ใช้เมนูจริงของเว็บไซต์เป็นภาพ และยังไม่มีภาพหน้าจอแบบฟอร์มยืนยัน"
+            },
+            {
+              "type": "tip",
+              "text": "ชื่อช่องในหน้า MI52 คือ「通訊門號」(หมายเลขโทรศัพท์ติดต่อ) และ「身分證字號」(หมายเลขเอกสารประจำตัว) ชาวต่างชาติให้กรอกหมายเลขโทรศัพท์ที่ลงทะเบียน EZ WAY และเลขประจำตัวบนใบอนุญาตถิ่นที่อยู่ตามลำดับ หลังส่งการยืนยันด้วยการเสียบบัตร กรมศุลกากรจะตรวจสอบประมาณ 3 วันทำการ หากผ่านจะส่ง Email หากแอปยังไม่แสดง「已認證」(ยืนยันแล้ว) ให้รอการแจ้งเตือนก่อน",
+              "links": [
+                {
+                  "label": "การยืนยันบัตรประกันสุขภาพ MI52",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "คู่มือแอปยืนยันตัวตน",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
             }
           ]
         },
@@ -1515,6 +1647,16 @@
                 "A computer",
                 "A chip card reader"
               ]
+            },
+            {
+              "type": "tip",
+              "text": "The National Health Insurance Administration（健保署）says a「一般型晶片讀卡機」(standard chip card reader) is enough.",
+              "links": [
+                {
+                  "label": "NHI card online registration Q&A",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
             }
           ]
         },
@@ -1573,6 +1715,16 @@
                 "alt": "Older EZ WAY screen for checking personal details, with the name and document number masked",
                 "caption": "Image: 營養新知 (public 2021 foreign-national registration image). Older screen; follow the current app options."
               }
+            },
+            {
+              "type": "tip",
+              "text": "If you have permanent residence, enter 2099-12-31 as the residence period. The Customs FAQ calls this field「居留證有效日期」(residence certificate expiry date).",
+              "links": [
+                {
+                  "label": "Customs Administration FAQ",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
             },
             {
               "type": "p",
@@ -1635,6 +1787,16 @@
               ]
             },
             {
+              "type": "tip",
+              "text": "When a foreign national registers for NHI card online services, enter the chip residence certificate issue date, residence period, and serial number on the back.",
+              "links": [
+                {
+                  "label": "NHI card online registration Q&A",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
               "type": "warn",
               "text": "The next step needs the NHI card registration password, not the EZ WAY login password."
             },
@@ -1674,6 +1836,20 @@
               "no": "11",
               "title": "Insert the card and finish verification",
               "text": "Confirm the app shows that card verification is pending. Insert the NHI card, follow the MI52 page, check the mobile number and the residence-certificate unified ID number, and enter the NHI card registration password. Then return to the app and check whether it shows「已認證」(authenticated). This page uses the real site menu as the illustration; a screenshot of the verification form was not obtained."
+            },
+            {
+              "type": "tip",
+              "text": "The MI52 page field names are「通訊門號」(contact mobile number) and「身分證字號」(ID number). Foreign nationals enter the mobile number registered with EZ WAY and the residence-certificate unified ID number, respectively. After the card verification is submitted, Customs review takes about 3 working days, and an Email is sent if it passes. If the app does not yet show「已認證」(authenticated), wait for the notice first.",
+              "links": [
+                {
+                  "label": "MI52 NHI card verification",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "Real-name authentication app manual",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
             }
           ]
         },
@@ -1969,6 +2145,16 @@
                 "Komputer",
                 "Pembaca kartu chip"
               ]
+            },
+            {
+              "type": "tip",
+              "text": "Administrasi Asuransi Kesehatan Nasional（健保署）menyatakan「一般型晶片讀卡機」(pembaca kartu chip standar) sudah cukup.",
+              "links": [
+                {
+                  "label": "Tanya jawab pendaftaran online kartu NHI",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
             }
           ]
         },
@@ -2027,6 +2213,16 @@
                 "alt": "Layar versi lama untuk memeriksa data pribadi; nama dan nomor dokumen sudah disamarkan",
                 "caption": "Gambar: 營養新知 (gambar pendaftaran warga asing publik tahun 2021). Layar versi lama; ikuti pilihan aplikasi saat ini."
               }
+            },
+            {
+              "type": "tip",
+              "text": "Pemegang izin tinggal permanen mengisi masa tinggal dengan 2099-12-31. FAQ Kepabeanan menyebut kolom ini「居留證有效日期」(tanggal berlaku kartu izin tinggal).",
+              "links": [
+                {
+                  "label": "FAQ Administrasi Kepabeanan",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
             },
             {
               "type": "p",
@@ -2089,6 +2285,16 @@
               ]
             },
             {
+              "type": "tip",
+              "text": "Saat warga asing mendaftar layanan online kartu NHI, masukkan tanggal penerbitan, masa tinggal, dan nomor seri di bagian belakang kartu izin tinggal berchip.",
+              "links": [
+                {
+                  "label": "Tanya jawab pendaftaran online kartu NHI",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
               "type": "warn",
               "text": "Langkah berikutnya membutuhkan kata sandi pendaftaran kartu NHI, bukan kata sandi masuk EZ WAY."
             },
@@ -2128,6 +2334,20 @@
               "no": "11",
               "title": "Masukkan kartu dan selesaikan verifikasi",
               "text": "Pastikan aplikasi menampilkan status menunggu verifikasi kartu. Masukkan kartu NHI, ikuti halaman MI52, cocokkan nomor ponsel dan nomor identitas terpadu pada kartu izin tinggal, lalu masukkan kata sandi pendaftaran kartu NHI. Setelah selesai, kembali ke aplikasi dan lihat apakah sudah「已認證」(sudah terautentikasi). Halaman ini memakai menu situs yang sebenarnya sebagai gambar; tangkapan layar formulir verifikasi belum diperoleh."
+            },
+            {
+              "type": "tip",
+              "text": "Nama kolom di halaman MI52 adalah「通訊門號」(nomor ponsel kontak) dan「身分證字號」(nomor identitas). Warga asing masing-masing mengisi nomor ponsel yang didaftarkan di EZ WAY dan nomor identitas terpadu pada kartu izin tinggal. Setelah verifikasi kartu dikirim, pemeriksaan Kepabeanan sekitar 3 hari kerja, dan Email dikirim jika lulus. Jika aplikasi belum menampilkan「已認證」(sudah terautentikasi), tunggu pemberitahuan terlebih dahulu.",
+              "links": [
+                {
+                  "label": "Verifikasi kartu NHI MI52",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "Buku panduan aplikasi autentikasi nama asli",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
             }
           ]
         },

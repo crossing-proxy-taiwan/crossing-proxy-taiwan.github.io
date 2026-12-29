@@ -391,6 +391,12 @@ function renderSection(section) {
       if (block.type === "ol") return `<ol>${(block.items || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ol>`;
       if (block.type === "note") return `<p class="notice">${esc(block.text)}</p>`;
       if (block.type === "warn") return `<p class="caution">${esc(block.text)}</p>`;
+      if (block.type === "tip") {
+        const links = (block.links || [])
+          .map((item) => `<a href="${esc(item.url)}" data-official-link target="_blank" rel="noopener noreferrer">${esc(item.label)}</a>`)
+          .join(" ");
+        return `<p class="tip">${esc(block.text)}${links ? ` ${links}` : ""}</p>`;
+      }
       if (block.type === "step") {
         const image = block.image
           ? `<figure class="article-figure"><img src="${esc(block.image.src)}" alt="${esc(block.image.alt)}"><figcaption>${esc(block.image.caption || "")}</figcaption></figure>`

@@ -87,6 +87,13 @@ test("review EZ WAY articles render verified content and stay out of the public 
   await expect(page.getByText("下一步需用健保卡註冊密碼，不是 EZ WAY 登入密碼")).toBeVisible();
   await expect(page.locator("#step-15")).toBeVisible();
   await expect(page.getByText("出倉處理").first()).toBeVisible();
+  await expect(page.locator("#prepare .tip")).toContainText("一般型晶片讀卡機");
+  await expect(page.locator("#step-04 + .tip")).toContainText("2099-12-31");
+  await expect(page.locator("#step-08 + .tip")).toContainText("背面流水號");
+  await expect(page.locator("#step-11 + .tip")).toContainText("通訊門號");
+  await expect(page.locator("#step-11 + .tip")).toContainText("身分證字號");
+  await expect(page.locator("#step-08 + .tip")).not.toContainText("2026-12-31");
+  await expect(page.locator(".tip")).toHaveCount(4);
   await expect(page.getByText("1 人：每人 NT$350")).toBeVisible();
   await expect(page.getByText("加入 LINE 好友可折 NT$50")).toBeVisible();
   await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
@@ -120,6 +127,9 @@ test("removed go page is gone and translated review articles stay noindex", asyn
     await expect(page.getByText("會員註冊").first()).toBeVisible();
     await expect(page.locator("#step-12")).toBeVisible();
     await expect(page.locator("#step-15")).toBeVisible();
+    await expect(page.locator(".tip")).toHaveCount(4);
+    await expect(page.locator("#step-04 + .tip")).toContainText("2099-12-31");
+    await expect(page.locator("#step-11 + .tip")).toContainText("通訊門號");
     await expect(page.locator("#stage3 img").first()).toBeVisible();
     await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
     await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]')).toHaveAttribute("rel", "sponsored nofollow noopener");

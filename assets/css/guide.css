@@ -48,6 +48,8 @@
 .step-no { display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid var(--gold); font-weight: 700; color: var(--navy); }
 .caution, .common-error { margin-top: 0.6rem; padding: 0.7rem 0.8rem; border-radius: 12px; }
 .caution { background: #fff7ed; }
+.tip { margin: 0.55rem 0 0.85rem; padding: 0.55rem 0.75rem; border-left: 3px solid #94a3b8; background: #f8fafc; color: #334155; font-size: 0.95rem; }
+.tip a { color: var(--navy); }
 .common-error { background: #f8fafc; }
 .guide-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.8rem; }
 .guide-foot { padding: 1.4rem 0 1rem; color: var(--muted); }

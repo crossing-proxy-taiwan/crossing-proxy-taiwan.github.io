@@ -426,6 +426,11 @@ for (const lang of ["zh", "vi", "th", "en", "id"]) {
   for (const needle of ["step-01", "step-11", "step-15", "https://gov.tw/Zr7", "https://gov.tw/999", "會員註冊", "待插卡驗證", "海關實名委任", "出倉處理"]) {
     if (!html.includes(needle)) errors.push(`${lang} missing PDF guide text ${needle}`);
   }
+  for (const needle of ["2099-12-31", "通訊門號", "身分證字號", "一般型晶片讀卡機", "class=\"tip\""]) {
+    if (!html.includes(needle)) errors.push(`${lang} missing official reminder ${needle}`);
+  }
+  const maintenanceHits = lang === "vi" ? (html.match(/31\/12\/2026/g) || []).length : (html.match(/2026-12-31/g) || []).length;
+  if (maintenanceHits !== 1) errors.push(`${lang} maintenance notice should appear once`);
   if (!html.includes("step-03.webp") || !html.includes("step-08.webp") || !html.includes("step-12.webp")) {
     errors.push(`${lang} missing PDF step images`);
   }
