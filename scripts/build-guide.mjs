@@ -1,0 +1,793 @@
+import { mkdirSync, readFileSync, writeFileSync, rmSync, existsSync } from "node:fs";
+import { join } from "node:path";
+
+const root = join(import.meta.dirname, "..");
+const preview = process.argv.includes("--preview");
+
+const catalog = JSON.parse(readFileSync(join(root, "data/catalog.json"), "utf8"));
+const site = JSON.parse(readFileSync(join(root, "data/site-config.json"), "utf8"));
+const articlesFile = JSON.parse(readFileSync(join(root, "data/articles.json"), "utf8"));
+const productsFile = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8"));
+const servicesFile = JSON.parse(readFileSync(join(root, "data/services.json"), "utf8"));
+const uiAll = JSON.parse(readFileSync(join(root, "data/guide-ui.json"), "utf8"));
+const privacyAll = JSON.parse(readFileSync(join(root, "data/privacy-ui.json"), "utf8"));
+const previewFixture = preview
+  ? JSON.parse(readFileSync(join(root, "tests/fixtures/preview-article.json"), "utf8"))
+  : { articles: [], products: [] };
+
+const LANG_ALIAS = { "zh-tw": "zh", zh: "zh", vi: "vi", en: "en", id: "id", th: "th", fil: "fil" };
+
+function esc(value) {
+  return String(value ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+function jsonScript(value) {
+  return JSON.stringify(value).replaceAll("<", "\\u003c");
+}
+
+function siteLang(code) {
+  return LANG_ALIAS[code] || code;
+}
+
+function langMeta(id) {
+  return catalog.langs.find((lang) => lang.id === id);
+}
+
+function flagInline(code) {
+  const raw = readFileSync(join(root, "assets/flags", `${code.toLowerCase()}.svg`), "utf8").trim();
+  return raw.replace("<svg", '<svg class="flag-svg" aria-hidden="true" focusable="false"');
+}
+
+function caret() {
+  return `<svg class="lang-caret" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+}
+
+function publishedArticles(list) {
+  return list.filter((article) => article.review_status === "published" && article.title && article.slug);
+}
+
+function previewArticles() {
+  return preview ? previewFixture.articles : [];
+}
+
+function hubArticles() {
+  return preview ? previewArticles() : publishedArticles(articlesFile.articles);
+}
+
+function articleLanguages(slug, list) {
+  return [...new Set(list.filter((article) => article.slug === slug).map((article) => siteLang(article.language)))];
+}
+
+function publicProducts(list) {
+  if (site.affiliate_enabled !== true) return [];
+  return list.filter((product) => product.status === "active" && product.affiliate_url);
+}
+
+function bookingText(lang) {
+  const ui = uiAll[lang] || uiAll.en;
+  if (lang === "vi") return ui.bookingPrefillVi || uiAll.vi.bookingPrefillVi;
+  return ui.bookingPrefillZh || uiAll.zh.bookingPrefillZh;
+}
+
+function hubLineUrl() {
+  return site.line_official_url;
+}
+
+function socialList() {
+  return Array.isArray(site.socials) ? site.socials : [];
+}
+
+function sameAs() {
+  return [hubLineUrl(), ...socialList().map((item) => item.url)];
+}
+
+function serviceTitle(service, lang) {
+  return service[`title_${lang}`] || service.title_zh || service.service_id;
+}
+
+function serviceFactsHtml(lang) {
+  const ui = uiAll[lang] || uiAll.en;
+  if (site.ezway_service_enabled !== true) return "";
+  const prices = site.service_price && site.service_price.by_group_size ? site.service_price.by_group_size : {};
+  const rows = Object.keys(prices)
+    .sort((a, b) => Number(a) - Number(b))
+    .map((size) => `<tr><td>${esc(size)} ${esc(ui.pricePerson)}</td><td>NT$${esc(prices[size])} ${esc(ui.priceUnit)}</td></tr>`)
+    .join("");
+  const areas = (site.service_areas || []).join(lang === "zh" ? "、" : ", ");
+  const pay = (site.service_payment_methods || []).join(lang === "zh" ? "、" : ", ");
+  const phone = site.customer_service_phone || "";
+  return `<table class="price-table"><caption>${esc(ui.priceTitle)}</caption><tbody>${rows}</tbody></table>
+    <p>${esc(ui.areasLabel)}：${esc(areas)}</p>
+    <p>${esc(ui.hoursLabel)}：${esc(site.service_hours || "")}</p>
+    <p>${esc(ui.travelLabel)}：${esc(site.service_travel_fee_outside_taipei_metro || "")}</p>
+    <p>${esc(ui.failLabel)}：${esc(ui.failValue)}</p>
+    <p>${esc(ui.payLabel)}：${esc(pay)}</p>
+    <p>${esc(ui.privacyService)}</p>
+    ${phone ? `<p>${esc(ui.phoneLabel)}：<a href="tel:${esc(phone)}">${esc(phone)}</a></p>` : ""}`;
+}
+
+function hreflangHub() {
+  const lines = catalog.langs.map(
+    (lang) => `<link rel="alternate" hreflang="${esc(lang.html)}" href="${site.website_url}/guide/${lang.id}/">`,
+  );
+  lines.push(`<link rel="alternate" hreflang="x-default" href="${site.website_url}/guide/">`);
+  return lines.join("\n");
+}
+
+function hreflangArticle(slug, langs) {
+  const lines = langs.map((id) => {
+    const lang = langMeta(id);
+    return `<link rel="alternate" hreflang="${esc(lang.html)}" href="${site.website_url}/guide/${slug}/${id}/">`;
+  });
+  const fallback = langs.includes("vi") ? "vi" : langs[0];
+  lines.push(`<link rel="alternate" hreflang="x-default" href="${site.website_url}/guide/${slug}/${fallback}/">`);
+  return lines.join("\n");
+}
+
+function hreflangPrivacy() {
+  const lines = catalog.langs.map(
+    (lang) => `<link rel="alternate" hreflang="${esc(lang.html)}" href="${site.website_url}/privacy/${lang.id}/">`,
+  );
+  lines.push(`<link rel="alternate" hreflang="x-default" href="${site.website_url}/privacy/">`);
+  return lines.join("\n");
+}
+
+function langMenu(currentId, ui, hrefFor) {
+  const current = langMeta(currentId);
+  const links = catalog.langs
+    .map((lang) => {
+      const selected = lang.id === currentId ? ' aria-current="page"' : "";
+      return `<a href="${hrefFor(lang)}" hreflang="${esc(lang.html)}" lang="${esc(lang.html)}" data-lang-switch${selected}>${flagInline(lang.flag)}<span>${esc(lang.native)}</span></a>`;
+    })
+    .join("");
+  return `<div class="lang">
+    <button type="button" class="lang-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu" aria-label="${esc(ui.menu)}: ${esc(current.native)}">${flagInline(current.flag)}<span class="lang-current">${esc(current.native)}</span>${caret()}</button>
+    <div class="lang-menu" id="lang-menu" hidden>${links}</div>
+  </div>`;
+}
+
+function header(langId, ui, hrefFor) {
+  const lang = langMeta(langId);
+  return `<a class="skip" href="#main">${esc(ui.skip)}</a>
+<header class="top">
+  <a class="brand" href="/${lang.id}/">
+    <span class="mark" aria-hidden="true">CP</span>
+    <span>
+      ${lang.id === "zh" ? `<strong>${esc(site.brand_name_zh)}</strong><em>${esc(site.brand_name)}</em>` : `<strong>${esc(site.brand_name)}</strong>`}
+    </span>
+  </a>
+  <button type="button" class="fold-button" aria-expanded="false" aria-controls="menu"><span></span><span class="visually-hidden">${esc(ui.menu)}</span></button>
+  <div id="menu" class="menu">
+    <nav class="nav" aria-label="${esc(ui.menu)}">
+      <a href="/guide/${lang.id}/">${esc(ui.hubName)}</a>
+      <a href="/${lang.id}/">${esc(ui.backHome)}</a>
+    </nav>
+    <div class="tools">
+      ${langMenu(langId, ui, hrefFor)}
+      <a class="line-link" href="${esc(hubLineUrl())}" data-line-click="header" target="_blank" rel="noopener noreferrer">LINE</a>
+    </div>
+  </div>
+</header>`;
+}
+
+function footer(langId, ui) {
+  const socials = socialList()
+    .map((item) => `<li><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.id)}</a></li>`)
+    .join("");
+  return `<footer class="guide-foot">
+  <p class="notice">${esc(ui.nonGovernment)}</p>
+  <ul class="socials-guide">${socials}</ul>
+  <p><a href="/privacy/${langId}/">${esc(ui.privacyLink)}</a></p>
+  <p><a href="/${langId}/">${esc(ui.backHome)}</a></p>
+  <p>${langId === "zh" ? `${esc(site.brand_name_zh)} · ${esc(site.brand_name)}` : esc(site.brand_name)}</p>
+</footer>
+<a class="float-line button button-line" href="${esc(hubLineUrl())}" data-line-click="float" target="_blank" rel="noopener noreferrer">LINE</a>
+<a class="mobile-line button button-line" href="${esc(hubLineUrl())}" data-line-click="mobile-float" target="_blank" rel="noopener noreferrer">LINE</a>`;
+}
+
+function head({ lang, title, description, canonical, hreflang, robots, jsonLd, ogType }) {
+  const meta = langMeta(lang);
+  return `<!DOCTYPE html>
+<html lang="${esc(meta.html)}" data-lang="${esc(lang)}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="cp-translation-review" content="not-yet-native-reviewed">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+${robots ? `<meta name="robots" content="${esc(robots)}">` : ""}
+<link rel="canonical" href="${esc(canonical)}">
+${hreflang}
+<meta property="og:type" content="${esc(ogType || "website")}">
+<meta property="og:locale" content="${esc(meta.og)}">
+<meta property="og:site_name" content="${esc(site.brand_name)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${esc(canonical)}">
+<meta property="og:image" content="${site.website_url}/assets/images/og-share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${site.website_url}/assets/images/og-share.png">
+<meta name="theme-color" content="#0F2742">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/guide.css">
+${jsonLd ? `<script type="application/ld+json">${jsonScript(jsonLd)}</script>` : ""}
+</head>`;
+}
+
+function configScript(lang, extra) {
+  const ui = uiAll[lang];
+  return `<script type="application/json" id="guide-config">${jsonScript({
+    language: lang,
+    ga4MeasurementId: site.ga4_measurement_id || "",
+    copied: ui.copied,
+    copyFailed: ui.copyFailed,
+    ...extra,
+  })}</script>
+<script src="/assets/js/guide-track.js" defer></script>
+<script src="/assets/js/guide.js" defer></script>`;
+}
+
+function chooserPage({ title, lead, links, canonical, hreflang, robots }) {
+  const items = links
+    .map(
+      (item) =>
+        `<a class="gate-link" href="${esc(item.href)}" hreflang="${esc(item.html)}" lang="${esc(item.html)}">${flagInline(item.flag)}<span>${esc(item.label)}</span></a>`,
+    )
+    .join("");
+  return `<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(lead)}">
+${robots ? `<meta name="robots" content="${esc(robots)}">` : ""}
+<link rel="canonical" href="${esc(canonical)}">
+${hreflang}
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(lead)}">
+<meta property="og:url" content="${esc(canonical)}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="${site.website_url}/assets/images/og-share.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css">
+<meta name="theme-color" content="#0F2742">
+</head>
+<body class="gate-body">
+<main class="gate">
+  <p class="mark mark-lg" aria-hidden="true">CP</p>
+  <p class="eyebrow">${esc(site.brand_name)}</p>
+  <h1>${esc(title)}</h1>
+  <p class="lead">${esc(lead)}</p>
+  <p class="notice">${esc(uiAll.zh.nonGovernment)}</p>
+  <div class="gate-links">${items}</div>
+</main>
+</body>
+</html>
+`;
+}
+
+function productBlocks(lang, article, products) {
+  const ui = uiAll[lang];
+  const related = publicProducts(products).filter((product) => (article.related_products || []).includes(product.product_id));
+  if (!related.length) return "";
+  const cards = related
+    .map((product) => {
+      const title = lang === "vi" ? product.title_vi : product.title_zh;
+      const description = lang === "vi" ? product.description_vi : product.description_zh;
+      const button = lang === "vi" ? uiAll.vi.productButton : uiAll.zh.productButton;
+      return `<article class="product-card" data-product="${esc(product.product_id)}">
+        ${product.image_url ? `<img src="${esc(product.image_url)}" alt="${esc(title)}">` : ""}
+        <h3>${esc(title)}</h3>
+        <p>${esc(description)}</p>
+        <p><a class="button" href="${esc(product.affiliate_url)}" data-affiliate="${esc(product.product_id)}" target="_blank" rel="sponsored nofollow noopener">${esc(button)}</a></p>
+      </article>`;
+    })
+    .join("");
+  const disclosure = site.affiliate_disclosure_enabled
+    ? `<p class="disclosure">${esc(lang === "vi" ? uiAll.vi.disclosure : uiAll.zh.disclosure)}</p>`
+    : "";
+  return `<section class="guide-section" id="products"><h2>${esc(ui.productsTitle)}</h2>${disclosure}${cards}</section>`;
+}
+
+function serviceBlock(lang, article) {
+  const ui = uiAll[lang] || uiAll.en;
+  const related = servicesFile.services.filter((service) =>
+    article ? (article.related_services || []).includes(service.service_id) || service.service_id === "ezway-home" : true,
+  );
+  const list = related.length ? related : servicesFile.services;
+  if (!list.length) return "";
+  const enabled = site.ezway_service_enabled === true;
+  return list
+    .map((service) => {
+      const title = serviceTitle(service, lang);
+      const message = bookingText(lang);
+      const booking = enabled
+        ? `${serviceFactsHtml(lang)}
+           <p><a class="button button-line" href="${esc(hubLineUrl())}" data-service-booking="${esc(service.service_id)}" target="_blank" rel="noopener noreferrer">${esc(ui.serviceButton)}</a></p>
+           <label class="preview-label" for="booking-message">${esc(ui.copyMessage)}</label>
+           <textarea id="booking-message" class="copy-box" readonly>${esc(message)}</textarea>
+           <p><button type="button" class="button button-quiet" id="copy-booking">${esc(ui.copyMessage)}</button></p>
+           <p id="copy-status" role="status"></p>`
+        : `<p>${esc(ui.consultOnly)}</p>
+           <p><a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="service" data-service-id="${esc(service.service_id)}" target="_blank" rel="noopener noreferrer">LINE</a></p>`;
+      return `<section class="guide-section" id="service"><h2>${esc(ui.servicesTitle)}</h2>
+        <article class="service-card">
+          <h3>${esc(title)}</h3>
+          ${booking}
+        </article>
+      </section>`;
+    })
+    .join("");
+}
+
+function goPage(product) {
+  const active = product.status === "active" && product.affiliate_url && site.affiliate_enabled === true;
+  const canonical = `${site.website_url}/go/${product.go_slug}/`;
+  const articleHref = "/guide/zh/";
+  const redirectBits = active
+    ? `<meta http-equiv="refresh" content="2;url=${esc(product.affiliate_url)}">
+<script type="application/json" id="go-config">${jsonScript({
+        redirect: true,
+        affiliateUrl: product.affiliate_url,
+        productId: product.product_id,
+        ga4MeasurementId: site.ga4_measurement_id || "",
+      })}</script>`
+    : `<script type="application/json" id="go-config">${jsonScript({
+        redirect: false,
+        productId: product.product_id,
+        ga4MeasurementId: site.ga4_measurement_id || "",
+      })}</script>`;
+  const body = active
+    ? `<p>正在前往蝦皮（聯盟行銷連結）</p>
+       <p>Đang chuyển đến Shopee (liên kết tiếp thị)</p>
+       <p class="disclosure">${esc(uiAll.zh.disclosure)}</p>
+       <p class="disclosure">${esc(uiAll.vi.disclosure)}</p>
+       <p><a class="button" id="go-manual" href="${esc(product.affiliate_url)}" rel="sponsored nofollow noopener">前往蝦皮 / Mở Shopee</a></p>`
+    : `<p>${esc(uiAll.zh.goPending)}</p>
+       <p>${esc(uiAll.vi.goPending)}</p>
+       <p><a class="button" href="${articleHref}">${esc(uiAll.zh.goArticle)}</a></p>
+       <p><a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="go" target="_blank" rel="noopener noreferrer">LINE</a></p>`;
+  return `<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>前往蝦皮｜CROSSING PROXY</title>
+<link rel="canonical" href="${esc(canonical)}">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/guide.css">
+${redirectBits}
+</head>
+<body class="guide-body" data-guide-page="go">
+<main class="go-wrap">
+  <p class="mark" aria-hidden="true">CP</p>
+  <h1>正在前往蝦皮（聯盟行銷連結）</h1>
+  ${body}
+  <p class="notice">${esc(uiAll.zh.nonGovernment)}</p>
+</main>
+<script type="application/json" id="guide-config">${jsonScript({
+    language: "zh",
+    ga4MeasurementId: site.ga4_measurement_id || "",
+  })}</script>
+<script src="/assets/js/guide-track.js" defer></script>
+<script src="/assets/js/go.js" defer></script>
+</body>
+</html>
+`;
+}
+
+function articlePage(article, siblings, products, robots) {
+  const lang = siteLang(article.language);
+  const ui = uiAll[lang] || uiAll.en;
+  const canonical = `${site.website_url}/guide/${article.slug}/${lang}/`;
+  const langs = articleLanguages(article.slug, siblings);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: ui.backHome, item: `${site.website_url}/${lang}/` },
+          { "@type": "ListItem", position: 2, name: ui.hubName, item: `${site.website_url}/guide/${lang}/` },
+          { "@type": "ListItem", position: 3, name: article.title, item: canonical },
+        ],
+      },
+      {
+        "@type": "Article",
+        headline: article.title,
+        description: article.description,
+        dateModified: article.updated_at,
+        datePublished: article.published_at,
+        inLanguage: langMeta(lang).html,
+        mainEntityOfPage: canonical,
+        author: { "@type": "Organization", name: site.brand_name, sameAs: sameAs() },
+        publisher: { "@type": "Organization", name: site.brand_name, logo: `${site.website_url}/favicon.svg`, sameAs: sameAs() },
+        image: `${site.website_url}/assets/images/og-share.png`,
+      },
+      ...(article.faq && article.faq.length
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: article.faq.map((item) => ({
+                "@type": "Question",
+                name: item.q,
+                acceptedAnswer: { "@type": "Answer", text: item.a },
+              })),
+            },
+          ]
+        : []),
+    ],
+  };
+  const toc = [
+    ["audience", ui.audience],
+    ["preparation", ui.preparation],
+    ["steps", ui.steps],
+    ["faq", ui.faq],
+    ["sources", ui.sources],
+  ]
+    .map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`)
+    .join("");
+  const steps = (article.steps || [])
+    .map((step, index) => {
+      const image = step.image
+        ? `<img src="${esc(step.image)}" alt="${esc(step.image_alt || step.title)}">`
+        : "";
+      return `<article class="step-card" id="step-${index + 1}">
+        <p class="step-no">${index + 1}</p>
+        <h3>${esc(ui.stepLabel)} ${index + 1} · ${esc(step.title)}</h3>
+        ${image}
+        <p>${esc(step.text)}</p>
+        ${step.caution ? `<p class="caution"><strong>${esc(ui.caution)}</strong> ${esc(step.caution)}</p>` : ""}
+        ${step.error ? `<p class="common-error"><strong>${esc(ui.commonError)}</strong> ${esc(step.error)}</p>` : ""}
+      </article>`;
+    })
+    .join("");
+  const faq = (article.faq || [])
+    .map(
+      (item) => `<details class="faq"><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p></details>`,
+    )
+    .join("");
+  const sources = (article.official_sources || [])
+    .map(
+      (source) =>
+        `<li><a href="${esc(source.url)}" data-official-link target="_blank" rel="noopener noreferrer">${esc(source.name)}</a> · ${esc(ui.accessed)} ${esc(source.accessed || "")}</li>`,
+    )
+    .join("");
+  const related = (article.related_articles || [])
+    .map((id) => siblings.find((item) => item.article_id === id && siteLang(item.language) === lang))
+    .filter(Boolean)
+    .map(
+      (item) =>
+        `<li><a href="/guide/${esc(item.slug)}/${lang}/" data-related-article="${esc(item.article_id)}">${esc(item.title)}</a></li>`,
+    )
+    .join("");
+  const hrefFor = (item) =>
+    langs.includes(item.id) ? `/guide/${article.slug}/${item.id}/` : `/guide/${item.id}/`;
+
+  return `${head({
+    lang,
+    title: `${article.title}｜${ui.hubName}`,
+    description: article.description,
+    canonical,
+    hreflang: hreflangArticle(article.slug, langs),
+    robots,
+    jsonLd,
+    ogType: "article",
+  })}
+<body class="guide-body" data-guide-page="article" data-article-id="${esc(article.article_id)}">
+${header(lang, ui, hrefFor)}
+<main id="main" class="guide-wrap">
+  <nav class="breadcrumb" aria-label="breadcrumb">
+    <a href="/${lang}/">${esc(ui.backHome)}</a><span>/</span>
+    <a href="/guide/${lang}/">${esc(ui.hubName)}</a><span>/</span>
+    <span>${esc(article.title)}</span>
+  </nav>
+  <p class="notice">${esc(ui.nonGovernment)}</p>
+  <h1>${esc(article.title)}</h1>
+  <p>${esc(ui.updated)} ${esc(article.updated_at || "")}</p>
+  <p class="official-note">${esc(ui.officialNotice)}</p>
+  <p><button type="button" class="button button-quiet" id="share-page">${esc(ui.share)}</button></p>
+  <nav class="guide-section" id="toc"><h2>${esc(ui.toc)}</h2><ol class="toc-list">${toc}</ol></nav>
+  <section class="guide-section" id="audience"><h2>${esc(ui.audience)}</h2><p>${esc(article.audience || "")}</p></section>
+  <section class="guide-section" id="preparation"><h2>${esc(ui.preparation)}</h2><ul>${(article.preparation || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
+  <section class="guide-section" id="steps"><h2>${esc(ui.steps)}</h2>${steps}</section>
+  ${productBlocks(lang, article, products)}
+  <section class="guide-section" id="free-help"><h2>${esc(ui.freeHelp)}</h2><p>${esc(article.free_help || "")}</p></section>
+  <section class="guide-section" id="faq"><h2>${esc(ui.faq)}</h2>${faq}</section>
+  ${serviceBlock(lang, article)}
+  ${related ? `<section class="guide-section" id="related"><h2>${esc(ui.related)}</h2><ul>${related}</ul></section>` : ""}
+  <section class="guide-section" id="sources"><h2>${esc(ui.sources)}</h2><ul class="source-list">${sources}</ul></section>
+  ${productBlocks(lang, article, products) && site.affiliate_disclosure_enabled ? `<p class="disclosure">${esc(lang === "vi" ? uiAll.vi.disclosure : lang === "zh" ? uiAll.zh.disclosure : ui.disclosure)}</p>` : ""}
+  <div id="article-end"></div>
+</main>
+${footer(lang, ui)}
+${configScript(lang, { articleId: article.article_id })}
+</body>
+</html>
+`;
+}
+
+function hubPage(langId, articles, products) {
+  const ui = uiAll[langId];
+  const langArticles = articles.filter((article) => siteLang(article.language) === langId);
+  const categories = [...new Set(langArticles.map((article) => article.category))];
+  const robots = langArticles.length && site.hub_nav_enabled ? "" : "noindex,nofollow";
+  const canonical = `${site.website_url}/guide/${langId}/`;
+  const chips = categories
+    .map(
+      (id) =>
+        `<button type="button" class="chip" data-category-filter="${esc(id)}" aria-pressed="false">${esc(ui.categories[id] || id)}</button>`,
+    )
+    .join("");
+  const cards = langArticles
+    .map((article) => {
+      const search = [article.title, article.description, ...(article.keywords || []), ui.categories[article.category] || ""]
+        .join(" ")
+        .toLowerCase();
+      return `<article class="article-card" data-article-card data-category="${esc(article.category)}" data-search="${esc(search)}">
+        <p>${esc(ui.categories[article.category] || article.category)}</p>
+        <h3><a href="/guide/${esc(article.slug)}/${langId}/">${esc(article.title)}</a></h3>
+        <p>${esc(article.description)}</p>
+        <p>${esc(ui.updated)} ${esc(article.updated_at || "")}</p>
+      </article>`;
+    })
+    .join("");
+  const latest = [...langArticles]
+    .sort((a, b) => String(b.updated_at || "").localeCompare(String(a.updated_at || "")))
+    .slice(0, 5)
+    .map((article) => `<li><a href="/guide/${esc(article.slug)}/${langId}/">${esc(article.title)}</a></li>`)
+    .join("");
+  const visibleProducts = publicProducts(products).filter((product) =>
+    langArticles.some((article) => (article.related_products || []).includes(product.product_id)),
+  );
+  const productHtml = visibleProducts.length
+    ? visibleProducts
+        .map((product) => {
+          const title = langId === "vi" ? product.title_vi : product.title_zh;
+          return `<article class="product-card"><h3>${esc(title)}</h3></article>`;
+        })
+        .join("")
+    : "";
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: ui.hubName,
+    description: ui.hubDescription,
+    url: canonical,
+    isPartOf: { "@type": "WebSite", name: site.brand_name, url: site.website_url },
+    publisher: { "@type": "Organization", name: site.brand_name, sameAs: sameAs() },
+  };
+  return `${head({
+    lang: langId,
+    title: ui.hubTitle,
+    description: ui.hubDescription,
+    canonical,
+    hreflang: hreflangHub(),
+    robots,
+    jsonLd,
+  })}
+<body class="guide-body" data-guide-page="hub">
+${header(langId, ui, (item) => `/guide/${item.id}/`)}
+<main id="main" class="guide-wrap">
+  <section class="guide-hero">
+    <p class="eyebrow">${esc(site.brand_name)}</p>
+    <h1>${esc(ui.hubName)}</h1>
+    <p class="lead">${esc(ui.hubLead)}</p>
+    <p>${esc(ui.updated)} ${esc(site.hub_updated_at)}</p>
+    <p class="notice">${esc(ui.nonGovernment)}</p>
+  </section>
+  <section class="guide-section">
+    <label class="guide-search" for="guide-search">${esc(ui.searchLabel)}
+      <input id="guide-search" type="search" placeholder="${esc(ui.searchPlaceholder)}" autocomplete="off">
+    </label>
+    <p id="search-empty" class="empty-hub" hidden>${esc(ui.searchEmpty)}</p>
+  </section>
+  ${chips ? `<section class="guide-section"><h2>${esc(ui.categoriesTitle)}</h2><div class="chip-row">${chips}</div></section>` : ""}
+  <section class="guide-section">
+    <h2>${esc(ui.latestTitle)}</h2>
+    ${langArticles.length ? `<ul class="article-list">${latest}</ul><div class="article-list">${cards}</div>` : `<p class="empty-hub">${esc(ui.noArticles)}</p>`}
+  </section>
+  <section class="guide-section">
+    <h2>${esc(ui.popularTitle)}</h2>
+    <p class="empty-hub">${esc(ui.popularEmpty)}</p>
+  </section>
+  ${productHtml ? `<section class="guide-section"><h2>${esc(ui.productsTitle)}</h2>${site.affiliate_disclosure_enabled ? `<p class="disclosure">${esc(langId === "vi" ? uiAll.vi.disclosure : langId === "zh" ? uiAll.zh.disclosure : ui.disclosure)}</p>` : ""}${productHtml}</section>` : ""}
+  ${serviceBlock(langId, null)}
+  <section class="guide-section">
+    <h2>${esc(ui.lineTitle)}</h2>
+    <p>${esc(ui.lineLead)}</p>
+    <p><a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="hub" target="_blank" rel="noopener noreferrer">LINE</a></p>
+    <p><a href="/${langId}/">${esc(ui.backHome)}</a></p>
+  </section>
+</main>
+${footer(langId, ui)}
+${configScript(langId, {})}
+</body>
+</html>
+`;
+}
+
+function privacyPage(langId) {
+  const ui = uiAll[langId];
+  const copy = privacyAll[langId];
+  const canonical = `${site.website_url}/privacy/${langId}/`;
+  const sections = copy.sections
+    .map((section) => `<section class="guide-section"><h2>${esc(section.h2)}</h2><p>${esc(section.p)}</p></section>`)
+    .join("");
+  return `${head({
+    lang: langId,
+    title: copy.title,
+    description: copy.description,
+    canonical,
+    hreflang: hreflangPrivacy(),
+    robots: "",
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: copy.h1,
+      url: canonical,
+    },
+  })}
+<body class="guide-body" data-guide-page="privacy">
+${header(langId, ui, (item) => `/privacy/${item.id}/`)}
+<main id="main" class="guide-wrap">
+  <h1>${esc(copy.h1)}</h1>
+  <p>${esc(ui.updated)} ${esc(copy.updated)}</p>
+  <p class="notice">${esc(ui.nonGovernment)}</p>
+  ${sections}
+</main>
+${footer(langId, ui)}
+${configScript(langId, {})}
+</body>
+</html>
+`;
+}
+
+function write(path, html) {
+  mkdirSync(join(root, path, ".."), { recursive: true });
+  writeFileSync(join(root, path), html);
+}
+
+function buildPublic() {
+  const articles = publishedArticles(articlesFile.articles);
+  const products = productsFile.products || [];
+  const index = {
+    generated_at: site.hub_updated_at,
+    articles: articles.map((article) => ({
+      article_id: article.article_id,
+      category: article.category,
+      language: siteLang(article.language),
+      title: article.title,
+      slug: article.slug,
+      description: article.description,
+      keywords: article.keywords || [],
+      updated_at: article.updated_at,
+      url: `/guide/${article.slug}/${siteLang(article.language)}/`,
+    })),
+  };
+  writeFileSync(join(root, "data/guide-index.json"), `${JSON.stringify(index, null, 2)}\n`);
+
+  write(
+    "guide/index.html",
+    chooserPage({
+      title: `${uiAll.zh.hubName}｜${site.brand_name}`,
+      lead: uiAll.zh.chooseLead,
+      canonical: `${site.website_url}/guide/`,
+      hreflang: hreflangHub(),
+      robots: publishedArticles(articlesFile.articles).length && site.hub_nav_enabled ? "" : "noindex,nofollow",
+      links: catalog.langs.map((lang) => ({
+        href: `/guide/${lang.id}/`,
+        html: lang.html,
+        flag: lang.flag,
+        label: `${uiAll[lang.id].hubName} · ${lang.native}`,
+      })),
+    }),
+  );
+
+  for (const lang of catalog.langs) {
+    write(`guide/${lang.id}/index.html`, hubPage(lang.id, articles, products));
+  }
+
+  for (const product of products) {
+    if (!product.affiliate_url || !product.go_slug) continue;
+    write(`go/${product.go_slug}/index.html`, goPage(product));
+  }
+
+  write(
+    "privacy/index.html",
+    chooserPage({
+      title: privacyAll.zh.h1,
+      lead: uiAll.zh.chooseLead,
+      canonical: `${site.website_url}/privacy/`,
+      hreflang: hreflangPrivacy(),
+      links: catalog.langs.map((lang) => ({
+        href: `/privacy/${lang.id}/`,
+        html: lang.html,
+        flag: lang.flag,
+        label: lang.native,
+      })),
+    }),
+  );
+  for (const lang of catalog.langs) {
+    write(`privacy/${lang.id}/index.html`, privacyPage(lang.id));
+  }
+
+  const slugs = [...new Set(articles.map((article) => article.slug))];
+  for (const slug of slugs) {
+    const group = articles.filter((article) => article.slug === slug);
+    const langs = articleLanguages(slug, group);
+    write(
+      `guide/${slug}/index.html`,
+      chooserPage({
+        title: `${group[0].title}｜${site.brand_name}`,
+        lead: uiAll.zh.chooseLead,
+        canonical: `${site.website_url}/guide/${slug}/`,
+        hreflang: hreflangArticle(slug, langs),
+        links: langs.map((id) => {
+          const lang = langMeta(id);
+          return { href: `/guide/${slug}/${id}/`, html: lang.html, flag: lang.flag, label: lang.native };
+        }),
+      }),
+    );
+    for (const article of group) {
+      write(`guide/${article.slug}/${siteLang(article.language)}/index.html`, articlePage(article, articles, publicProducts(products), ""));
+    }
+  }
+}
+
+function buildPreview() {
+  const dir = join(root, "guide/_preview");
+  if (existsSync(dir)) rmSync(dir, { recursive: true, force: true });
+  const articles = previewArticles();
+  const products = [...(productsFile.products || []), ...(previewFixture.products || [])];
+  mkdirSync(join(dir, "zh"), { recursive: true });
+  writeFileSync(join(dir, "zh/index.html"), hubPage("zh", articles, products).replaceAll('content="noindex,nofollow"', 'content="noindex,nofollow"'));
+  for (const article of articles) {
+    const lang = siteLang(article.language);
+    mkdirSync(join(dir, article.slug, lang), { recursive: true });
+    writeFileSync(
+      join(dir, article.slug, lang, "index.html"),
+      articlePage(article, articles, products, "noindex,nofollow"),
+    );
+  }
+}
+
+export function sitemapExtra() {
+  const articles = publishedArticles(articlesFile.articles);
+  const urls = [
+    `${site.website_url}/privacy/`,
+    ...catalog.langs.map((lang) => `${site.website_url}/privacy/${lang.id}/`),
+  ];
+  if (articles.length && site.hub_nav_enabled) {
+    urls.push(`${site.website_url}/guide/`);
+    for (const lang of catalog.langs) urls.push(`${site.website_url}/guide/${lang.id}/`);
+    for (const article of articles) {
+      urls.push(`${site.website_url}/guide/${article.slug}/`);
+      urls.push(`${site.website_url}/guide/${article.slug}/${siteLang(article.language)}/`);
+    }
+  }
+  return [...new Set(urls)];
+}
+
+export function hubNavVisible() {
+  return site.hub_nav_enabled === true && publishedArticles(articlesFile.articles).length > 0;
+}
+
+const isMain = process.argv[1] && process.argv[1].endsWith("build-guide.mjs");
+if (isMain) {
+  if (preview) buildPreview();
+  else buildPublic();
+  console.log(preview ? "Built local preview pages under guide/_preview/." : "Built guide hub, privacy pages, and published articles.");
+}

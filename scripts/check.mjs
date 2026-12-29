@@ -219,13 +219,22 @@ const robots = readFileSync(join(root, "robots.txt"), "utf8");
 const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");
 if (!robots.includes(`Sitemap: ${catalog.siteUrl}/sitemap.xml`)) errors.push("robots sitemap");
 if (!robots.includes("Disallow: /docs/plans/")) errors.push("robots should keep plans out of crawl");
+if (!robots.includes("Disallow: /guide/_preview/")) errors.push("robots should keep preview pages out of crawl");
+if (!robots.includes("Disallow: /go/")) errors.push("robots should keep go pages out of crawl");
 if (!sitemap.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"')) errors.push("sitemap xhtml");
 const sitemapLocs = sitemap.match(/<loc>[^<]+<\/loc>/g) || [];
-const expectedLocs = [catalog.siteUrl + "/", ...catalog.langs.map((lang) => `${catalog.siteUrl}/${lang.id}/`)];
+const expectedLocs = [
+  catalog.siteUrl + "/",
+  ...catalog.langs.map((lang) => `${catalog.siteUrl}/${lang.id}/`),
+  `${catalog.siteUrl}/privacy/`,
+  ...catalog.langs.map((lang) => `${catalog.siteUrl}/privacy/${lang.id}/`),
+];
 if (sitemapLocs.length !== expectedLocs.length) errors.push(`sitemap url count ${sitemapLocs.length}`);
 for (const loc of expectedLocs) {
   if (!sitemap.includes(`<loc>${loc}</loc>`)) errors.push(`sitemap missing ${loc}`);
 }
+if (sitemap.includes("/guide/ezway")) errors.push("unpublished ezway must stay out of sitemap");
+if (sitemap.includes("/guide/_preview")) errors.push("preview pages must stay out of sitemap");
 for (const lang of catalog.langs) {
   if (!sitemap.includes(`hreflang="${lang.html}"`)) errors.push(`sitemap hreflang ${lang.html}`);
 }
@@ -348,6 +357,52 @@ else {
   for (const sample of blockedSamples) {
     if (!looksSensitive(sample)) errors.push(`missed id ${sample}`);
   }
+}
+
+const siteConfig = JSON.parse(readFileSync(join(root, "data/site-config.json"), "utf8"));
+if (siteConfig.line_official_url !== "https://lin.ee/Z81XgjRe") errors.push("hub LINE URL must be the owner short link");
+if (catalog.line.url !== "https://lin.ee/SQbAREU") errors.push("homepage LINE URL must stay unchanged");
+if (siteConfig.ga4_measurement_id) errors.push("GA4 id should stay empty until the owner provides one");
+if (siteConfig.affiliate_enabled !== true) errors.push("affiliate should follow the owner setting");
+if (siteConfig.hub_nav_enabled !== false) errors.push("hub nav should stay off until an article is published");
+if (siteConfig.ezway_service_enabled !== true) errors.push("ezway service should follow the owner setting");
+if (siteConfig.customer_service_phone !== "0923870421") errors.push("customer service phone");
+if (JSON.stringify(siteConfig.service_areas) !== JSON.stringify(["雙北", "新竹", "台中"])) errors.push("service areas");
+if (!siteConfig.service_price || siteConfig.service_price.by_group_size?.["1"] !== 500) errors.push("service price table");
+const articles = JSON.parse(readFileSync(join(root, "data/articles.json"), "utf8")).articles;
+if (articles.some((article) => article.review_status === "published")) {
+  errors.push("no article should be published before verified EZ WAY content arrives");
+}
+for (const lang of catalog.langs) {
+  const html = readFileSync(join(root, lang.id, "index.html"), "utf8");
+  if (!html.includes(`data-nav="guide" hidden`)) errors.push(`${lang.id} hub nav should stay hidden`);
+  if (!html.includes(`/privacy/${lang.id}/`)) errors.push(`${lang.id} missing privacy link`);
+}
+const hub = readFileSync(join(root, "guide/zh/index.html"), "utf8");
+if (!hub.includes('name="robots" content="noindex,nofollow"')) errors.push("empty hub should stay noindex");
+if (!hub.includes("生活知識庫")) errors.push("zh hub name");
+if (hub.includes("前往蝦皮購買讀卡機")) errors.push("pending products must not render");
+if (hub.includes("https://lin.ee/SQbAREU") || hub.includes("oaMessage") || hub.includes("@681ydjcz")) {
+  errors.push("hub must use the owner LINE short link without oaMessage");
+}
+if (!hub.includes("https://lin.ee/Z81XgjRe")) errors.push("hub missing owner LINE link");
+if (!hub.includes("NT$500") || !hub.includes("0923870421") || !hub.includes("雙北")) errors.push("hub missing owner service facts");
+if (hub.includes("https://s.shopee.tw/5LEcXtMqcL")) errors.push("pending affiliate URL must not appear on the hub");
+const go = readFileSync(join(root, "go/card-reader/index.html"), "utf8");
+if (!go.includes('name="robots" content="noindex,nofollow"')) errors.push("go page noindex");
+if (go.includes("https://s.shopee.tw/5LEcXtMqcL") || go.includes("http-equiv=\"refresh\"")) {
+  errors.push("pending go page must not redirect to the affiliate URL");
+}
+if (sitemap.includes("/go/")) errors.push("go pages must stay out of sitemap");
+const products = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8")).products;
+const reader = products.find((item) => item.product_id === "ezway-card-reader-001");
+if (!reader || reader.affiliate_url !== "https://s.shopee.tw/5LEcXtMqcL" || reader.status !== "pending") {
+  errors.push("card reader product record");
+}
+const privacy = readFileSync(join(root, "privacy/zh/index.html"), "utf8");
+if (!privacy.includes("不是政府機關網站")) errors.push("privacy missing non-government notice");
+if (privacy.includes("googletagmanager.com") || hub.includes("googletagmanager.com")) {
+  errors.push("GA4 must not load without a measurement id");
 }
 
 if (errors.length) {

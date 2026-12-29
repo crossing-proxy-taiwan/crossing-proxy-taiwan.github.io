@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "product_id": "ezway-card-reader-001",
+      "go_slug": "card-reader",
+      "category": "ezway",
+      "title_zh": "",
+      "title_vi": "",
+      "description_zh": "",
+      "description_vi": "",
+      "image_url": "",
+      "affiliate_url": "https://s.shopee.tw/5LEcXtMqcL",
+      "compatibility": "",
+      "related_articles": ["ezway-zh", "ezway-vi"],
+      "status": "pending",
+      "last_verified": null
+    }
+  ]
+}

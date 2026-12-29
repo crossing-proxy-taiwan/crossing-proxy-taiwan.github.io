@@ -481,6 +481,7 @@
   },
   "dock": "Magtanong ngayon",
   "footerNote": "May anim na wika ang site na ito.",
+  "privacyLink": "Privacy, affiliate disclosure, at pahayag na hindi gobyerno",
   "pendingStrip": "Ang address, lisensya, koponan, kasosyo, at kwento ng kliyente ay hindi ilalathala hanggang kumpirmahin ng operator.",
   "legal": [
     "Ang mga tala na ito ay sumusunod sa direksyon ng kasalukuyang patakaran sa Taiwan. Hindi ito legal na payo. Ang imigrasyon, visa, residence permit, pribadong serbisyo sa empleo, permiso sa transport at padala, at ang kontrata at insurance ng pag-upa ng motorsiklo ay hindi inaalok bilang direktang serbisyo o referral hanggang kumpirmahin ng may-ari ang kwalipikasyon o ang totoong legal na kapareha.",
@@ -703,7 +704,8 @@
     "about": "Tungkol",
     "faq": "FAQ",
     "menu": "Menu",
-    "planned": "Nakaplano"
+    "planned": "Nakaplano",
+    "guide": "Gabay sa Pamumuhay"
   },
   "filters": {
     "label": "Salain ang serbisyo",

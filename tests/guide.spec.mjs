@@ -1,0 +1,108 @@
+import { expect, test } from "@playwright/test";
+import { spawnSync } from "node:child_process";
+import { join } from "node:path";
+
+const root = join(import.meta.dirname, "..");
+
+test.beforeAll(() => {
+  const built = spawnSync(process.execPath, [join(root, "scripts/build-guide.mjs"), "--preview"], {
+    cwd: root,
+    encoding: "utf8",
+  });
+  if (built.status !== 0) throw new Error(built.stderr || built.stdout || "preview build failed");
+});
+
+test("homepage language pages still render and keep hub nav hidden", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", (error) => errors.push(String(error)));
+  await page.goto("/zh/?country=TW");
+  await expect(page.locator("h1")).toBeVisible();
+  await expect(page.locator('[data-nav="guide"]')).toBeHidden();
+  if (await page.locator(".fold-button").isVisible()) await page.locator(".fold-button").click();
+  await page.locator(".lang-toggle").click();
+  await expect(page.locator("#lang-menu")).toBeVisible();
+  await page.goto("/vi/?country=VN");
+  await expect(page.locator("h1")).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("public hub has search, no unpublished articles, and no product buttons", async ({ page }) => {
+  await page.goto("/guide/zh/");
+  await expect(page.locator("h1")).toHaveText("生活知識庫");
+  await expect(page.locator("#guide-search")).toBeVisible();
+  await expect(page.locator("[data-article-card]")).toHaveCount(0);
+  await expect(page.getByText("目前還沒有已審核並公開的教學。")).toBeVisible();
+  await expect(page.getByText("前往蝦皮購買讀卡機")).toHaveCount(0);
+  await expect(page.locator('a[href="https://lin.ee/Z81XgjRe"]').first()).toBeVisible();
+  await expect(page.getByText("NT$500")).toBeVisible();
+  await expect(page.locator('a[href="tel:0923870421"]')).toBeVisible();
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
+  await page.locator("#guide-search").fill("EZ WAY");
+  await expect(page.locator("#search-empty")).toBeHidden();
+});
+
+test("preview template renders required blocks and hides inactive products", async ({ page }) => {
+  await page.goto("/guide/_preview/preview-template/zh/");
+  await expect(page.locator("h1")).toHaveText("模板預覽（非正式文章）");
+  await expect(page.locator("#toc")).toBeVisible();
+  await expect(page.locator("#steps .step-card")).toHaveCount(1);
+  await expect(page.locator("#faq details")).toHaveCount(1);
+  await expect(page.locator("[data-product]")).toHaveCount(0);
+  await expect(page.getByText("前往蝦皮購買讀卡機")).toHaveCount(0);
+  await expect(page.getByText("預約到府協助實名認證")).toBeVisible();
+  await expect(page.locator('a[data-service-booking]')).toHaveAttribute("href", "https://lin.ee/Z81XgjRe");
+  await expect(page.getByText("NT$450")).toBeVisible();
+  await expect(page.locator("#booking-message")).toHaveValue("您好，我想預約到府協助 EZ WAY 實名認證。");
+  await page.locator("#faq summary").click();
+  await expect(page.locator("#faq details")).toHaveAttribute("open", "");
+});
+
+test("preview hub search and category filter work", async ({ page }) => {
+  await page.goto("/guide/_preview/zh/");
+  await expect(page.locator("[data-article-card]")).toHaveCount(1);
+  await page.locator("#guide-search").fill("不存在的詞");
+  await expect(page.locator("[data-article-card]")).toBeHidden();
+  await page.locator("#guide-search").fill("模板");
+  await expect(page.locator("[data-article-card]")).toBeVisible();
+  await page.locator('[data-category-filter="daily-life"]').click();
+  await expect(page.locator("[data-article-card]")).toBeVisible();
+});
+
+test("pending go page does not redirect to Shopee", async ({ page }) => {
+  await page.goto("/go/card-reader/");
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
+  await expect(page.getByText("這個商品連結尚未開放")).toBeVisible();
+  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(0);
+  await expect(page.locator('meta[http-equiv="refresh"]')).toHaveCount(0);
+  await expect(page.locator('a[href="https://lin.ee/Z81XgjRe"]')).toBeVisible();
+});
+
+test("homepage keeps the original LINE link", async ({ page }) => {
+  await page.goto("/zh/?country=TW");
+  await expect(page.locator('a[href="https://lin.ee/SQbAREU"]').first()).toBeVisible();
+  await expect(page.locator('a[href="https://lin.ee/Z81XgjRe"]')).toHaveCount(0);
+});
+
+test("privacy page states non-government status and does not load GA4", async ({ page }) => {
+  const ga = [];
+  page.on("request", (request) => {
+    if (/googletagmanager|google-analytics/.test(request.url())) ga.push(request.url());
+  });
+  await page.goto("/privacy/zh/");
+  await expect(page.locator("h1")).toContainText("非官方聲明");
+  await expect(page.getByText("不是政府機關網站")).toBeVisible();
+  expect(ga).toEqual([]);
+});
+
+for (const width of [375, 390, 768, 1280]) {
+  test(`no horizontal overflow at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 844 });
+    for (const path of ["/zh/?country=TW", "/guide/zh/", "/guide/_preview/preview-template/zh/"]) {
+      await page.goto(path);
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
+      );
+      expect(overflow, path).toBeFalsy();
+    }
+  });
+}

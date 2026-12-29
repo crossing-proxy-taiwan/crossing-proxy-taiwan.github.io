@@ -1,0 +1,14 @@
+{
+  "services": [
+    {
+      "service_id": "ezway-home",
+      "title_zh": "EZ WAY 到府協助實名認證",
+      "title_vi": "Hỗ trợ xác thực EZ WAY tận nhà",
+      "title_en": "EZ WAY home verification assistance",
+      "title_th": "บริการช่วยยืนยัน EZ WAY ถึงที่",
+      "title_id": "Bantuan verifikasi EZ WAY ke rumah",
+      "related_articles": ["ezway-zh", "ezway-vi"],
+      "booking_enabled_flag": "ezway_service_enabled"
+    }
+  ]
+}

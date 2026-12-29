@@ -142,6 +142,7 @@ a { color: var(--blue); }
   padding: 0.35rem 0.7rem;
   border-radius: 999px;
 }
+.nav a[hidden] { display: none !important; }
 .lang { position: relative; }
 .lang-toggle {
   display: inline-flex;

@@ -1,0 +1,46 @@
+{
+  "articles": [
+    {
+      "article_id": "ezway-zh",
+      "category": "ezway",
+      "language": "zh",
+      "title": "",
+      "slug": "ezway",
+      "description": "",
+      "keywords": [],
+      "published_at": null,
+      "updated_at": null,
+      "official_sources": [],
+      "related_products": [],
+      "related_services": ["ezway-home"],
+      "related_articles": ["ezway-vi"],
+      "review_status": "awaiting-content",
+      "audience": "",
+      "preparation": [],
+      "steps": [],
+      "faq": [],
+      "free_help": ""
+    },
+    {
+      "article_id": "ezway-vi",
+      "category": "ezway",
+      "language": "vi",
+      "title": "",
+      "slug": "ezway",
+      "description": "",
+      "keywords": [],
+      "published_at": null,
+      "updated_at": null,
+      "official_sources": [],
+      "related_products": [],
+      "related_services": ["ezway-home"],
+      "related_articles": ["ezway-zh"],
+      "review_status": "awaiting-content",
+      "audience": "",
+      "preparation": [],
+      "steps": [],
+      "faq": [],
+      "free_help": ""
+    }
+  ]
+}
