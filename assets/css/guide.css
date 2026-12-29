@@ -81,4 +81,4 @@
 @media (min-width: 1024px) {
   .guide-body .mobile-line { display: none; }
 }
-.guide-body[data-guide-page="article"] .mobile-line { display: none; }
+.guide-body .mobile-line { display: none; }
