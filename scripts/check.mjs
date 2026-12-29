@@ -369,7 +369,10 @@ if (siteConfig.hub_review_enabled !== false) errors.push("hub review flag should
 if (siteConfig.ezway_service_enabled !== true) errors.push("ezway service should follow the owner setting");
 if (siteConfig.customer_service_phone !== "0923870421") errors.push("customer service phone");
 if (JSON.stringify(siteConfig.service_areas) !== JSON.stringify(["雙北", "新竹", "台中"])) errors.push("service areas");
-if (!siteConfig.service_price || siteConfig.service_price.by_group_size?.["1"] !== 500) errors.push("service price table");
+if (!siteConfig.service_price || siteConfig.service_price.one_person !== 350 || siteConfig.service_price.two_or_more !== 300 || siteConfig.service_price.two_or_more_discount !== 50 || siteConfig.service_price.line_friend_discount !== 50) {
+  errors.push("service price table");
+}
+if (siteConfig.service_price?.by_group_size) errors.push("old group-size price table should be removed");
 const articles = JSON.parse(readFileSync(join(root, "data/articles.json"), "utf8")).articles;
 if (articles.some((article) => article.review_status === "published")) {
   errors.push("EZ WAY articles should stay in review until the owner publishes them");
@@ -398,7 +401,10 @@ if (hub.includes("https://lin.ee/SQbAREU") || hub.includes("oaMessage") || hub.i
   errors.push("hub must use the owner LINE short link without oaMessage");
 }
 if (!hub.includes("https://lin.ee/Z81XgjRe")) errors.push("hub missing owner LINE link");
-if (!hub.includes("NT$500") || !hub.includes("0923870421") || !hub.includes("雙北")) errors.push("hub missing owner service facts");
+if (!hub.includes("1 人：每人 NT$350") || !hub.includes("2 人以上：每人再折 NT$50，即每人 NT$300") || !hub.includes("加入 LINE 好友可折 NT$50") || !hub.includes("0923870421") || !hub.includes("雙北")) {
+  errors.push("hub missing owner service facts");
+}
+if (/NT\$500|NT\$450|NT\$400/.test(hub)) errors.push("hub still shows an old service price");
 if (hub.includes("https://s.shopee.tw/5LEcXtMqcL")) errors.push("pending affiliate URL must not appear on the hub");
 if (sitemap.includes("/go/") || sitemap.includes("/guide/ezway")) errors.push("review articles and removed go pages must stay out of sitemap");
 const products = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8")).products;
@@ -447,6 +453,21 @@ for (const lang of catalog.langs) {
   const page = readFileSync(join(root, "privacy", lang.id, "index.html"), "utf8");
   const home = readFileSync(join(root, lang.id, "index.html"), "utf8");
   if (disclosureText.test(page) || disclosureText.test(home)) errors.push(`${lang.id} still shows disclosure text`);
+  if (/NT\$500|NT\$450|NT\$400/.test(page)) errors.push(`${lang.id} privacy page still shows an old service price`);
+}
+for (const lang of ["zh", "vi", "th", "en", "id", "fil"]) {
+  const hubPage = readFileSync(join(root, "guide", lang, "index.html"), "utf8");
+  if (/NT\$500|NT\$450|NT\$400/.test(hubPage)) errors.push(`${lang} hub still shows an old service price`);
+  if (!hubPage.includes("NT$350") || !hubPage.includes("NT$300") || !hubPage.includes("https://lin.ee/Z81XgjRe")) {
+    errors.push(`${lang} hub missing updated service price or LINE link`);
+  }
+}
+for (const lang of ["zh", "vi", "th", "en", "id"]) {
+  const article = readFileSync(join(root, "guide/ezway", lang, "index.html"), "utf8");
+  if (/NT\$500|NT\$450|NT\$400/.test(article)) errors.push(`${lang} article still shows an old service price`);
+  if (article.includes('"@type":"FAQPage"') && /NT\$500|NT\$450|NT\$400/.test(article)) {
+    errors.push(`${lang} FAQPage still contains an old service price`);
+  }
 }
 if (privacy.includes("googletagmanager.com") || hub.includes("googletagmanager.com")) {
   errors.push("GA4 must not load without a measurement id");

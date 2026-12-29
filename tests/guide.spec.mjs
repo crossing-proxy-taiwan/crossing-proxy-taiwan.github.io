@@ -34,7 +34,11 @@ test("public hub has search, no unpublished articles, and no product buttons", a
   await expect(page.getByText("目前還沒有已審核並公開的教學。")).toBeVisible();
   await expect(page.getByText("前往蝦皮購買讀卡機")).toHaveCount(0);
   await expect(page.locator('a[href="https://lin.ee/Z81XgjRe"]').first()).toBeVisible();
-  await expect(page.getByText("NT$500")).toBeVisible();
+  await expect(page.getByText("1 人：每人 NT$350")).toBeVisible();
+  await expect(page.getByText("2 人以上：每人再折 NT$50，即每人 NT$300")).toBeVisible();
+  await expect(page.getByText("加入 LINE 好友可折 NT$50")).toBeVisible();
+  await expect(page.locator(".line-discount a[href='https://lin.ee/Z81XgjRe']")).toBeVisible();
+  await expect(page.getByText("NT$500")).toHaveCount(0);
   await expect(page.locator('a[href="tel:0923870421"]')).toBeVisible();
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
   await page.locator("#guide-search").fill("EZ WAY");
@@ -51,7 +55,8 @@ test("preview template renders required blocks and hides inactive products", asy
   await expect(page.getByText("前往蝦皮購買讀卡機")).toHaveCount(0);
   await expect(page.getByText("預約到府協助實名認證")).toBeVisible();
   await expect(page.locator('a[data-service-booking]')).toHaveAttribute("href", "https://lin.ee/Z81XgjRe");
-  await expect(page.getByText("NT$450")).toBeVisible();
+  await expect(page.getByText("1 人：每人 NT$350")).toBeVisible();
+  await expect(page.getByText("加入 LINE 好友可折 NT$50")).toBeVisible();
   await expect(page.locator("#booking-message")).toHaveValue("您好，我想預約到府協助 EZ WAY 實名認證。");
   await page.locator("#faq summary").click();
   await expect(page.locator("#faq details")).toHaveAttribute("open", "");
@@ -77,7 +82,8 @@ test("review EZ WAY articles render verified content and stay out of the public 
   await expect(page.locator("#maintenance")).toContainText("2026-12-31");
   await expect(page.getByText("一般型晶片讀卡機").first()).toBeVisible();
   await expect(page.getByText("請洽官方客服").first()).toBeVisible();
-  await expect(page.getByText("NT$500")).toBeVisible();
+  await expect(page.getByText("1 人：每人 NT$350")).toBeVisible();
+  await expect(page.getByText("加入 LINE 好友可折 NT$50")).toBeVisible();
   await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
   await expect(page.getByText("推薦商品：健保卡讀卡機（一般型晶片讀卡機）")).toBeVisible();
   await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]')).toHaveAttribute("rel", "sponsored nofollow noopener");
@@ -110,7 +116,10 @@ test("removed go page is gone and translated review articles stay noindex", asyn
     await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
     await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]')).toHaveAttribute("rel", "sponsored nofollow noopener");
     await expect(page.locator('a[href="https://lin.ee/Z81XgjRe"]').first()).toBeVisible();
-    await expect(page.getByText("NT$500")).toBeVisible();
+    await expect(page.getByText("NT$350").first()).toBeVisible();
+    await expect(page.getByText("NT$300").first()).toBeVisible();
+    await expect(page.locator(".line-discount a[href='https://lin.ee/Z81XgjRe']")).toBeVisible();
+    await expect(page.getByText(/NT\$500|NT\$450|NT\$400/)).toHaveCount(0);
     await expect(page.locator("#sources a").first()).toBeVisible();
   }
 });

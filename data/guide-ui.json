@@ -73,7 +73,10 @@
     "payLabel": "付款方式",
     "privacyService": "顧客自行輸入密碼與 OTP。我們不收取身分證或健保卡照片。",
     "goPending": "這個商品連結尚未開放。請改看說明或用 LINE 詢問。",
-    "goArticle": "查看相關說明"
+    "goArticle": "查看相關說明",
+    "priceOne": "1 人：每人 NT${one}",
+    "priceGroup": "2 人以上：每人再折 NT${discount}，即每人 NT${group}",
+    "lineFriendDiscount": "加入 LINE 好友可折 NT${line}"
   },
   "vi": {
     "hubName": "Cẩm nang cuộc sống",
@@ -149,7 +152,10 @@
     "payLabel": "Cách thanh toán",
     "privacyService": "Khách tự nhập mật khẩu và OTP. Chúng tôi không lấy ảnh căn cước hoặc thẻ bảo hiểm y tế.",
     "goPending": "Liên kết sản phẩm này chưa mở. Hãy xem hướng dẫn hoặc hỏi qua LINE.",
-    "goArticle": "Xem hướng dẫn liên quan"
+    "goArticle": "Xem hướng dẫn liên quan",
+    "priceOne": "1 người: NT${one} mỗi người",
+    "priceGroup": "Từ 2 người trở lên: giảm thêm NT${discount} mỗi người, tức NT${group} mỗi người",
+    "lineFriendDiscount": "Kết bạn LINE được giảm NT${line}"
   },
   "en": {
     "hubName": "Life Guide",
@@ -225,7 +231,10 @@
     "payLabel": "Payment",
     "privacyService": "The customer types their own password and OTP. We never take ID or NHI card photos.",
     "goPending": "This product link is not open yet. Read the guide or ask on LINE.",
-    "goArticle": "Read the related guide"
+    "goArticle": "Read the related guide",
+    "priceOne": "1 person: NT${one} per person",
+    "priceGroup": "2 or more people: NT${discount} off per person, that is NT${group} per person",
+    "lineFriendDiscount": "Add LINE as a friend to get NT${line} off"
   },
   "id": {
     "hubName": "Panduan Kehidupan",
@@ -300,7 +309,10 @@
     "payLabel": "Pembayaran",
     "privacyService": "Pelanggan mengetik sendiri kata sandi dan OTP. Kami tidak mengambil foto KTP atau kartu asuransi kesehatan.",
     "goPending": "Tautan produk ini belum dibuka. Baca panduan atau tanya lewat LINE.",
-    "goArticle": "Lihat panduan terkait"
+    "goArticle": "Lihat panduan terkait",
+    "priceOne": "1 orang: NT${one} per orang",
+    "priceGroup": "2 orang atau lebih: potongan lagi NT${discount} per orang, yaitu NT${group} per orang",
+    "lineFriendDiscount": "Tambah teman LINE bisa dapat potongan NT${line}"
   },
   "th": {
     "hubName": "คู่มือการใช้ชีวิต",
@@ -375,7 +387,10 @@
     "payLabel": "การชำระเงิน",
     "privacyService": "ลูกค้าเป็นผู้กรอกรหัสผ่านและ OTP เอง เราไม่รับรูปบัตรประชาชนหรือบัตรประกันสุขภาพ",
     "goPending": "ลิงก์สินค้านี้ยังไม่เปิด โปรดดูคำอธิบายหรือถามทาง LINE",
-    "goArticle": "ดูคำอธิบายที่เกี่ยวข้อง"
+    "goArticle": "ดูคำอธิบายที่เกี่ยวข้อง",
+    "priceOne": "1 คน: คนละ NT${one}",
+    "priceGroup": "2 คนขึ้นไป: ลดเพิ่มคนละ NT${discount} คือคนละ NT${group}",
+    "lineFriendDiscount": "เพิ่มเพื่อน LINE ลดได้ NT${line}"
   },
   "fil": {
     "hubName": "Gabay sa Pamumuhay",
@@ -450,6 +465,9 @@
     "payLabel": "Bayad",
     "privacyService": "Ang customer ang magta-type ng password at OTP. Hindi kami kukuha ng larawan ng ID o NHI card.",
     "goPending": "Hindi pa bukas ang link ng produktong ito. Basahin ang gabay o magtanong sa LINE.",
-    "goArticle": "Basahin ang kaugnay na gabay"
+    "goArticle": "Basahin ang kaugnay na gabay",
+    "priceOne": "1 tao: NT${one} bawat tao",
+    "priceGroup": "2 tao pataas: bawas pa ng NT${discount} bawat tao, ibig sabihin NT${group} bawat tao",
+    "lineFriendDiscount": "Mag-add ng LINE friend para makakuha ng NT${line} off"
   }
 }

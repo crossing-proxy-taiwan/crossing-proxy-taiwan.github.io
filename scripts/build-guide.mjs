@@ -111,15 +111,19 @@ function serviceTitle(service, lang) {
 function serviceFactsHtml(lang) {
   const ui = uiAll[lang] || uiAll.en;
   if (site.ezway_service_enabled !== true) return "";
-  const prices = site.service_price && site.service_price.by_group_size ? site.service_price.by_group_size : {};
-  const rows = Object.keys(prices)
-    .sort((a, b) => Number(a) - Number(b))
-    .map((size) => `<tr><td>${esc(size)} ${esc(ui.pricePerson)}</td><td>NT$${esc(prices[size])} ${esc(ui.priceUnit)}</td></tr>`)
-    .join("");
+  const price = site.service_price || {};
+  const fill = (template) =>
+    String(template || "")
+      .replaceAll("{one}", String(price.one_person ?? ""))
+      .replaceAll("{discount}", String(price.two_or_more_discount ?? ""))
+      .replaceAll("{group}", String(price.two_or_more ?? ""))
+      .replaceAll("{line}", String(price.line_friend_discount ?? ""));
   const areas = (site.service_areas || []).join(lang === "zh" ? "、" : ", ");
   const pay = (site.service_payment_methods || []).join(lang === "zh" ? "、" : ", ");
   const phone = site.customer_service_phone || "";
-  return `<table class="price-table"><caption>${esc(ui.priceTitle)}</caption><tbody>${rows}</tbody></table>
+  return `<p>${esc(fill(ui.priceOne))}</p>
+    <p>${esc(fill(ui.priceGroup))}</p>
+    <p class="line-discount">${esc(fill(ui.lineFriendDiscount))} <a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="line-discount" target="_blank" rel="noopener noreferrer">LINE</a></p>
     <p>${esc(ui.areasLabel)}：${esc(areas)}</p>
     <p>${esc(ui.hoursLabel)}：${esc(site.service_hours || "")}</p>
     <p>${esc(ui.travelLabel)}：${esc(site.service_travel_fee_outside_taipei_metro || "")}</p>
