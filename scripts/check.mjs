@@ -220,7 +220,7 @@ const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");
 if (!robots.includes(`Sitemap: ${catalog.siteUrl}/sitemap.xml`)) errors.push("robots sitemap");
 if (!robots.includes("Disallow: /docs/plans/")) errors.push("robots should keep plans out of crawl");
 if (!robots.includes("Disallow: /guide/_preview/")) errors.push("robots should keep preview pages out of crawl");
-if (!robots.includes("Disallow: /go/")) errors.push("robots should keep go pages out of crawl");
+if (robots.includes("/go/")) errors.push("robots should not mention removed go pages");
 if (!sitemap.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"')) errors.push("sitemap xhtml");
 const sitemapLocs = sitemap.match(/<loc>[^<]+<\/loc>/g) || [];
 const expectedLocs = [
@@ -388,23 +388,22 @@ for (const lang of catalog.langs) {
 const hub = readFileSync(join(root, "guide/zh/index.html"), "utf8");
 if (!hub.includes('name="robots" content="noindex,nofollow"')) errors.push("empty hub should stay noindex");
 if (!hub.includes("生活知識庫")) errors.push("zh hub name");
-if (hub.includes("前往蝦皮購買讀卡機")) errors.push("pending products must not render");
+if (hub.includes("前往蝦皮購買讀卡機")) errors.push("hub should not show product buttons while review articles are unlisted");
 if (hub.includes("https://lin.ee/SQbAREU") || hub.includes("oaMessage") || hub.includes("@681ydjcz")) {
   errors.push("hub must use the owner LINE short link without oaMessage");
 }
 if (!hub.includes("https://lin.ee/Z81XgjRe")) errors.push("hub missing owner LINE link");
 if (!hub.includes("NT$500") || !hub.includes("0923870421") || !hub.includes("雙北")) errors.push("hub missing owner service facts");
 if (hub.includes("https://s.shopee.tw/5LEcXtMqcL")) errors.push("pending affiliate URL must not appear on the hub");
-const go = readFileSync(join(root, "go/card-reader/index.html"), "utf8");
-if (!go.includes('name="robots" content="noindex,nofollow"')) errors.push("go page noindex");
-if (go.includes("https://s.shopee.tw/5LEcXtMqcL") || go.includes("http-equiv=\"refresh\"")) {
-  errors.push("pending go page must not redirect to the affiliate URL");
-}
-if (sitemap.includes("/go/")) errors.push("go pages must stay out of sitemap");
+if (sitemap.includes("/go/") || sitemap.includes("/guide/ezway")) errors.push("review articles and removed go pages must stay out of sitemap");
 const products = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8")).products;
 const reader = products.find((item) => item.product_id === "ezway-card-reader-001");
-if (!reader || reader.affiliate_url !== "https://s.shopee.tw/5LEcXtMqcL" || reader.status !== "pending") {
+if (!reader || reader.affiliate_url !== "https://s.shopee.tw/5LEcXtMqcL" || reader.status !== "active") {
   errors.push("card reader product record");
+}
+for (const lang of ["th", "en", "id"]) {
+  const pending = readFileSync(join(root, "guide/ezway", lang, "index.html"), "utf8");
+  if (!pending.includes('name="robots" content="noindex,nofollow"')) errors.push(`${lang} pending translation should stay noindex`);
 }
 const ezwayZh = readFileSync(join(root, "guide/ezway/zh/index.html"), "utf8");
 const ezwayVi = readFileSync(join(root, "guide/ezway/vi/index.html"), "utf8");
@@ -412,8 +411,15 @@ if (!ezwayZh.includes('name="robots" content="noindex,nofollow"')) errors.push("
 if (!ezwayVi.includes('name="robots" content="noindex,nofollow"')) errors.push("review vi article should stay noindex");
 if (!ezwayZh.includes("2026-12-31") || !ezwayZh.includes("請洽官方客服")) errors.push("zh article missing maintenance notice or official-help wording");
 if (!ezwayVi.includes("vui lòng liên hệ tổng đài chính thức")) errors.push("vi article missing official-help wording");
-if (!ezwayZh.includes("一般型晶片讀卡機") || ezwayZh.includes("前往蝦皮購買讀卡機")) errors.push("zh reader section");
-if (ezwayZh.includes("https://s.shopee.tw/") || ezwayVi.includes("https://s.shopee.tw/")) errors.push("pending affiliate URL must not appear on articles");
+if (!ezwayZh.includes("一般型晶片讀卡機") || !ezwayZh.includes("健保卡讀卡機（一般型晶片讀卡機）")) errors.push("zh reader section");
+const zhButtons = ezwayZh.split('data-affiliate="ezway-card-reader-001"').length - 1;
+if (zhButtons !== 3) errors.push(`zh product buttons ${zhButtons}`);
+if (!ezwayZh.includes('href="https://s.shopee.tw/5LEcXtMqcL"') || !ezwayZh.includes('rel="sponsored nofollow noopener"')) {
+  errors.push("zh affiliate link attributes");
+}
+if (!ezwayZh.includes("本網站部分商品連結為聯盟行銷連結")) errors.push("zh disclosure");
+if (!ezwayVi.includes("Một số liên kết sản phẩm trên trang web này là liên kết tiếp thị liên kết")) errors.push("vi disclosure");
+if (ezwayZh.includes("<iframe") || ezwayZh.includes("http-equiv=\"refresh\"")) errors.push("zh article must not auto-redirect");
 if (/momo\.tw|pchome\.com|books\.com\.tw/i.test(ezwayZh + ezwayVi)) errors.push("article must not link other ecommerce platforms");
 if (ezwayZh.includes('"@type":"FAQPage"') && ezwayZh.includes("沒有健保卡怎麼辦？") && ezwayZh.includes('"name":"沒有健保卡怎麼辦？"')) {
   errors.push("unverified FAQ must not enter FAQPage JSON-LD");

@@ -75,23 +75,27 @@ test("review EZ WAY articles render verified content and stay out of the public 
   await expect(page.locator("h1")).toContainText("EZ WAY");
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
   await expect(page.locator("#maintenance")).toContainText("2026-12-31");
-  await expect(page.getByText("一般型晶片讀卡機")).toBeVisible();
+  await expect(page.getByText("一般型晶片讀卡機").first()).toBeVisible();
   await expect(page.getByText("請洽官方客服").first()).toBeVisible();
   await expect(page.getByText("NT$500")).toBeVisible();
-  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(0);
+  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(3);
+  await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]').first()).toHaveAttribute("rel", "sponsored nofollow noopener");
+  await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]').first()).toHaveAttribute("target", "_blank");
+  await expect(page.getByText("本網站部分商品連結為聯盟行銷連結").first()).toBeVisible();
   await page.goto("/guide/ezway/vi/");
   await expect(page.locator("h1")).toContainText("EZ WAY");
   await expect(page.getByText("vui lòng liên hệ tổng đài chính thức").first()).toBeVisible();
+  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(3);
+  await expect(page.getByText("Một số liên kết sản phẩm trên trang web này là liên kết tiếp thị liên kết").first()).toBeVisible();
   await expect(page.locator('link[rel="alternate"][hreflang="zh-Hant"]')).toHaveAttribute("href", /\/guide\/ezway\/zh\/$/);
 });
 
-test("pending go page does not redirect to Shopee", async ({ page }) => {
-  await page.goto("/go/card-reader/");
+test("removed go page is gone and pending translations stay noindex", async ({ page }) => {
+  const missing = await page.goto("/go/card-reader/");
+  expect(missing?.status()).toBe(404);
+  await page.goto("/guide/ezway/en/");
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
-  await expect(page.getByText("這個商品連結尚未開放")).toBeVisible();
-  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(0);
-  await expect(page.locator('meta[http-equiv="refresh"]')).toHaveCount(0);
-  await expect(page.locator('a[href="https://lin.ee/Z81XgjRe"]')).toBeVisible();
+  await expect(page.getByRole("link", { name: "繁體中文" })).toBeVisible();
 });
 
 test("homepage keeps the original LINE link", async ({ page }) => {

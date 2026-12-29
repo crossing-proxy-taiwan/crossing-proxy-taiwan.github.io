@@ -295,27 +295,31 @@ ${hreflang}
 `;
 }
 
-function productBlocks(lang, article, products) {
-  const ui = uiAll[lang];
+function productCopy(product, lang, field) {
+  return product[`${field}_${lang}`] || product[`${field}_zh`] || "";
+}
+
+function productBlocks(lang, article, products, placement) {
+  const ui = uiAll[lang] || uiAll.en;
   const related = publicProducts(products).filter((product) => (article.related_products || []).includes(product.product_id));
   if (!related.length) return "";
   const cards = related
     .map((product) => {
-      const title = lang === "vi" ? product.title_vi : product.title_zh;
-      const description = lang === "vi" ? product.description_vi : product.description_zh;
-      const button = lang === "vi" ? uiAll.vi.productButton : uiAll.zh.productButton;
-      return `<article class="product-card" data-product="${esc(product.product_id)}">
+      const title = productCopy(product, lang, "title");
+      const description = productCopy(product, lang, "description");
+      const button = ui.productButton || uiAll.zh.productButton;
+      return `<article class="product-card" data-product="${esc(product.product_id)}" data-placement="${esc(placement)}">
         ${product.image_url ? `<img src="${esc(product.image_url)}" alt="${esc(title)}">` : ""}
         <h3>${esc(title)}</h3>
         <p>${esc(description)}</p>
-        <p><a class="button" href="${esc(product.affiliate_url)}" data-affiliate="${esc(product.product_id)}" target="_blank" rel="sponsored nofollow noopener">${esc(button)}</a></p>
+        <p><a class="button" href="${esc(product.affiliate_url)}" data-affiliate="${esc(product.product_id)}" data-placement="${esc(placement)}" target="_blank" rel="sponsored nofollow noopener">${esc(button)}</a></p>
       </article>`;
     })
     .join("");
   const disclosure = site.affiliate_disclosure_enabled
-    ? `<p class="disclosure">${esc(lang === "vi" ? uiAll.vi.disclosure : uiAll.zh.disclosure)}</p>`
+    ? `<p class="disclosure">${esc(ui.disclosure || uiAll.zh.disclosure)}</p>`
     : "";
-  return `<section class="guide-section" id="products"><h2>${esc(ui.productsTitle)}</h2>${disclosure}${cards}</section>`;
+  return `<aside class="product-slot" data-product-placement="${esc(placement)}">${disclosure}${cards}</aside>`;
 }
 
 function serviceBlock(lang, article) {
@@ -349,61 +353,28 @@ function serviceBlock(lang, article) {
     .join("");
 }
 
-function goPage(product) {
-  const active = product.status === "active" && product.affiliate_url && site.affiliate_enabled === true;
-  const canonical = `${site.website_url}/go/${product.go_slug}/`;
-  const articleHref = builtArticles(articlesFile.articles).some((article) => article.slug === "ezway")
-    ? "/guide/ezway/"
-    : "/guide/zh/";
-  const redirectBits = active
-    ? `<meta http-equiv="refresh" content="2;url=${esc(product.affiliate_url)}">
-<script type="application/json" id="go-config">${jsonScript({
-        redirect: true,
-        affiliateUrl: product.affiliate_url,
-        productId: product.product_id,
-        ga4MeasurementId: site.ga4_measurement_id || "",
-      })}</script>`
-    : `<script type="application/json" id="go-config">${jsonScript({
-        redirect: false,
-        productId: product.product_id,
-        ga4MeasurementId: site.ga4_measurement_id || "",
-      })}</script>`;
-  const body = active
-    ? `<p>正在前往蝦皮（聯盟行銷連結）</p>
-       <p>Đang chuyển đến Shopee (liên kết tiếp thị)</p>
-       <p class="disclosure">${esc(uiAll.zh.disclosure)}</p>
-       <p class="disclosure">${esc(uiAll.vi.disclosure)}</p>
-       <p><a class="button" id="go-manual" href="${esc(product.affiliate_url)}" rel="sponsored nofollow noopener">前往蝦皮 / Mở Shopee</a></p>`
-    : `<p>${esc(uiAll.zh.goPending)}</p>
-       <p>${esc(uiAll.vi.goPending)}</p>
-       <p><a class="button" href="${articleHref}">${esc(uiAll.zh.goArticle)}</a></p>
-       <p><a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="go" target="_blank" rel="noopener noreferrer">LINE</a></p>`;
-  return `<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>前往蝦皮｜CROSSING PROXY</title>
-<link rel="canonical" href="${esc(canonical)}">
-<link rel="stylesheet" href="/assets/css/site.css">
-<link rel="stylesheet" href="/assets/css/guide.css">
-${redirectBits}
-</head>
-<body class="guide-body" data-guide-page="go">
-<main class="go-wrap">
-  <p class="mark" aria-hidden="true">CP</p>
-  <h1>正在前往蝦皮（聯盟行銷連結）</h1>
-  ${body}
-  <p class="notice">${esc(uiAll.zh.nonGovernment)}</p>
+function pendingTranslationPage(langId) {
+  const ui = uiAll[langId] || uiAll.en;
+  const canonical = `${site.website_url}/guide/ezway/${langId}/`;
+  return `${head({
+    lang: langId,
+    title: `${ui.hubName}｜EZ WAY`,
+    description: ui.notReady,
+    canonical,
+    hreflang: hreflangArticle("ezway", ["zh", "vi"]),
+    robots: "noindex,nofollow",
+    jsonLd: null,
+  })}
+<body class="guide-body" data-guide-page="pending-translation">
+${header(langId, ui, (item) => (item.id === "zh" || item.id === "vi" ? `/guide/ezway/${item.id}/` : `/guide/${item.id}/`))}
+<main id="main" class="guide-wrap">
+  <h1>EZ WAY</h1>
+  <p class="notice">${esc(ui.notReady)}</p>
+  <p><a href="/guide/ezway/zh/">繁體中文</a> · <a href="/guide/ezway/vi/">Tiếng Việt</a></p>
+  <p><a href="/guide/${langId}/">${esc(ui.hubName)}</a></p>
 </main>
-<script type="application/json" id="guide-config">${jsonScript({
-    language: "zh",
-    ga4MeasurementId: site.ga4_measurement_id || "",
-  })}</script>
-<script src="/assets/js/guide-track.js" defer></script>
-<script src="/assets/js/go.js" defer></script>
+${footer(langId, ui)}
+${configScript(langId, {})}
 </body>
 </html>
 `;
@@ -554,16 +525,19 @@ ${header(lang, ui, hrefFor)}
   <p><button type="button" class="button button-quiet" id="share-page">${esc(ui.share)}</button></p>
   <nav class="guide-section" id="toc"><h2>${esc(ui.toc)}</h2><ol class="toc-list">${toc}</ol></nav>
   <section class="guide-section" id="audience"><h2>${esc(ui.audience)}</h2><p>${esc(article.audience || "")}</p></section>
-  ${article.sections && article.sections.length ? article.sections.map((section) => renderSection(section)).join("\n") : `
+  ${article.sections && article.sections.length ? article.sections.map((section) => {
+    const slot = section.id === "prepare" ? productBlocks(lang, article, products, "preparation") : section.id === "reader" ? productBlocks(lang, article, products, "reader") : "";
+    return `${renderSection(section)}\n${slot}`;
+  }).join("\n") : `
   <section class="guide-section" id="preparation"><h2>${esc(ui.preparation)}</h2><ul>${(article.preparation || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ul></section>
+  ${productBlocks(lang, article, products, "preparation")}
   <section class="guide-section" id="steps"><h2>${esc(ui.steps)}</h2>${steps}</section>`}
-  ${productBlocks(lang, article, products)}
   <section class="guide-section" id="free-help"><h2>${esc(ui.freeHelp)}</h2><p>${esc(article.free_help || "")}</p></section>
   <section class="guide-section" id="faq"><h2>${esc(ui.faq)}</h2>${faq}</section>
   ${serviceBlock(lang, article)}
   ${related ? `<section class="guide-section" id="related"><h2>${esc(ui.related)}</h2><ul>${related}</ul></section>` : ""}
   <section class="guide-section" id="sources"><h2>${esc(ui.sources)}</h2><ul class="source-list">${sources}</ul></section>
-  ${productBlocks(lang, article, products) && site.affiliate_disclosure_enabled ? `<p class="disclosure">${esc(lang === "vi" ? uiAll.vi.disclosure : lang === "zh" ? uiAll.zh.disclosure : ui.disclosure)}</p>` : ""}
+  ${productBlocks(lang, article, products, "article-bottom")}
   <div id="article-end"></div>
 </main>
 ${footer(lang, ui)}
@@ -686,7 +660,7 @@ function privacyPage(langId) {
     description: copy.description,
     canonical,
     hreflang: hreflangPrivacy(),
-    robots: "",
+    robots: site.hub_review_enabled === true ? "" : "noindex,nofollow",
     jsonLd: {
       "@context": "https://schema.org",
       "@type": "WebPage",
@@ -755,11 +729,6 @@ function buildPublic() {
     write(`guide/${lang.id}/index.html`, hubPage(lang.id, listed, products));
   }
 
-  for (const product of products) {
-    if (!product.affiliate_url || !product.go_slug) continue;
-    write(`go/${product.go_slug}/index.html`, goPage(product));
-  }
-
   write(
     "privacy/index.html",
     chooserPage({
@@ -800,8 +769,13 @@ function buildPublic() {
     for (const article of group) {
         write(
         `guide/${article.slug}/${siteLang(article.language)}/index.html`,
-        articlePage(article, articles, publicProducts(products), articlePublic(article) ? "" : "noindex,nofollow"),
+        articlePage(article, articles, products, articlePublic(article) ? "" : "noindex,nofollow"),
       );
+    }
+    if (slug === "ezway") {
+      for (const langId of ["th", "en", "id"]) {
+        if (!langs.includes(langId)) write(`guide/ezway/${langId}/index.html`, pendingTranslationPage(langId));
+      }
     }
   }
 }

@@ -658,7 +658,7 @@ writeFileSync(
 );
 writeFileSync(
   join(root, "robots.txt"),
-  `User-agent: *\nAllow: /\nDisallow: /docs/plans/\nDisallow: /guide/_preview/\nDisallow: /tests/\nDisallow: /go/\n\nSitemap: ${catalog.siteUrl}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\nDisallow: /docs/plans/\nDisallow: /guide/_preview/\nDisallow: /tests/\n\nSitemap: ${catalog.siteUrl}/sitemap.xml\n`,
 );
 writeFileSync(
   join(root, "favicon.svg"),

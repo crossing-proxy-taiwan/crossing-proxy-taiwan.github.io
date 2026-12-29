@@ -31,7 +31,8 @@
 - 聯盟連結使用 `rel="sponsored nofollow noopener"`，只在使用者點擊後開啟。
 - `data/services.json` 與 `ezway_service_enabled`：旗標為 `false` 時，只顯示 LINE 詢問，不顯示價格或縣市。
 - 知識庫與文章的 LINE 按鈕使用經營者指定的 `https://lin.ee/Z81XgjRe`。首頁仍保留原本的 `https://lin.ee/SQbAREU`。lin.ee 不支援預填文字，所以頁面提供複製詢問文字，不使用 oaMessage。
-- 社群貼文若要連到蝦皮，使用 `/go/card-reader/`。商品狀態不是 `active` 時，這個頁面只連回說明與 LINE，不會轉去分潤網址。`/go/` 不進 sitemap。
+- 社群貼文直接連到文章頁，例如 `/guide/ezway/zh/`。文章裡的讀卡機按鈕只在訪客點擊後打開 `https://s.shopee.tw/5LEcXtMqcL`，不改這個短網址，也不做自動跳轉。
+- 上線開關：把 `hub_review_enabled` 改成 `true` 後執行 `npm run build`。這會拿掉知識庫與 review 文章的 noindex，把它們加入 sitemap 與首頁導覽。`guide/_preview/` 仍保持 noindex。這個開關目前維持 `false`。
 
 ## 本機預覽模板
 
@@ -44,4 +45,4 @@ npm run build:preview
 
 ## 統計
 
-`ga4_measurement_id` 目前是空字串。沒有評估 ID 時，不會載入 GA4。既有語言頁仍使用 GoatCounter。不要新增另一組 GA4 資源，除非經營者提供 ID。
+`ga4_measurement_id` 目前是空字串。沒有評估 ID 時，不會載入 GA4。知識庫頁會把同樣的點擊事件送到既有 GoatCounter 網站代碼 `crossingproxy`。事件只帶文章、語言、商品、位置與通過檢查的 utm，不送個人資料。

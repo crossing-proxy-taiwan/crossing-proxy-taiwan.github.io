@@ -50,7 +50,11 @@
 
   document.querySelectorAll("[data-affiliate]").forEach((link) => {
     link.addEventListener("click", () => {
-      track("affiliate_click", { product_id: link.dataset.affiliate || "", placement: "product-block" });
+      track("affiliate_click", {
+        product_id: link.dataset.affiliate || "",
+        article_id: document.body.dataset.articleId || "",
+        placement: link.dataset.placement || "product-block",
+      });
     });
   });
 
