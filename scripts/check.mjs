@@ -423,6 +423,12 @@ for (const lang of ["zh", "vi", "th", "en", "id"]) {
     errors.push(`${lang} product link attributes`);
   }
   if (!html.includes("一般型晶片讀卡機")) errors.push(`${lang} missing official reader criterion`);
+  for (const needle of ["step-01", "step-11", "step-15", "https://gov.tw/Zr7", "https://gov.tw/999", "會員註冊", "待插卡驗證", "海關實名委任", "出倉處理"]) {
+    if (!html.includes(needle)) errors.push(`${lang} missing PDF guide text ${needle}`);
+  }
+  if (!html.includes("step-03.webp") || !html.includes("step-08.webp") || !html.includes("step-12.webp")) {
+    errors.push(`${lang} missing PDF step images`);
+  }
   if (!html.includes("02-7735-2812") || !html.includes("https://lin.ee/Z81XgjRe")) errors.push(`${lang} missing official phone or LINE`);
   if (!html.includes("「會員註冊」") && !html.includes("會員註冊")) errors.push(`${lang} missing Chinese UI label`);
   if (html.includes("<iframe") || html.includes('http-equiv="refresh"') || html.includes("/go/card-reader")) {

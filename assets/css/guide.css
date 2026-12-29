@@ -21,7 +21,11 @@
 }
 .chip-row, .article-list, .source-list, .toc-list { display: grid; gap: 0.6rem; padding: 0; margin: 0.6rem 0 0; list-style: none; }
 .article-figure { margin: 0.8rem 0; }
-.article-figure img { display: block; width: min(100%, 28rem); height: auto; border-radius: 12px; background: white; }
+.article-figure { max-width: 100%; }
+.article-figure img { display: block; width: min(100%, 28rem); max-width: 100%; height: auto; border-radius: 12px; background: white; }
+.guide-step { background: white; border: 1px solid var(--line); border-radius: var(--radius); padding: 0.9rem 1rem; margin: 0.8rem 0; max-width: 100%; overflow-wrap: anywhere; }
+.guide-step h3 { margin: 0.35rem 0; color: var(--navy); font-size: 1.05rem; }
+.guide-step img { display: block; max-width: 100%; height: auto; }
 .article-figure figcaption { margin-top: 0.4rem; color: var(--muted); font-size: 0.92rem; }
 .guide-section ol, .guide-section ul { padding-left: 1.2rem; }
 .chip-row { grid-template-columns: 1fr; }

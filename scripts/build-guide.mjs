@@ -390,6 +390,16 @@ function renderSection(section) {
       if (block.type === "ul") return `<ul>${(block.items || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ul>`;
       if (block.type === "ol") return `<ol>${(block.items || []).map((item) => `<li>${esc(item)}</li>`).join("")}</ol>`;
       if (block.type === "note") return `<p class="notice">${esc(block.text)}</p>`;
+      if (block.type === "warn") return `<p class="caution">${esc(block.text)}</p>`;
+      if (block.type === "step") {
+        const image = block.image
+          ? `<figure class="article-figure"><img src="${esc(block.image.src)}" alt="${esc(block.image.alt)}"><figcaption>${esc(block.image.caption || "")}</figcaption></figure>`
+          : "";
+        const extra = (block.images || [])
+          .map((item) => `<figure class="article-figure"><img src="${esc(item.src)}" alt="${esc(item.alt)}"><figcaption>${esc(item.caption || "")}</figcaption></figure>`)
+          .join("");
+        return `<article class="guide-step" id="step-${esc(block.no)}"><p class="step-no">${esc(block.no)}</p><h3>${esc(block.title)}</h3><p>${esc(block.text)}</p>${image}${extra}</article>`;
+      }
       if (block.type === "table") {
         const head = (block.headers || []).map((cell) => `<th>${esc(cell)}</th>`).join("");
         const rows = (block.rows || [])
