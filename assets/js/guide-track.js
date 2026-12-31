@@ -66,6 +66,24 @@
     if (window.__cpGuideEvents.length < 20) window.__cpGuideEvents.push(event);
   }
 
+  function safeUtm(value) {
+    return typeof value === "string" && /^[A-Za-z0-9._~-]{1,64}$/.test(value) && !/\d{6,}/.test(value);
+  }
+
+  function sanitizeGuideSearch() {
+    const current = new URL(location.href);
+    const keep = new URLSearchParams();
+    ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach((key) => {
+      const value = current.searchParams.get(key);
+      if (safeUtm(value)) keep.set(key, value);
+    });
+    const search = keep.toString();
+    const next = `${current.pathname}${search ? `?${search}` : ""}${current.hash}`;
+    if (`${current.pathname}${current.search}${current.hash}` !== next) {
+      history.replaceState(null, "", next);
+    }
+  }
+
   function loadGoatCounter() {
     fetch("/data/analytics.json")
       .then((response) => (response.ok ? response.json() : null))
@@ -73,6 +91,7 @@
         const site = data && typeof data.site === "string" ? data.site.trim() : "";
         if (!data || data.provider !== "goatcounter" || !/^[a-z0-9](?:[a-z0-9-]{0,28}[a-z0-9])?$/.test(site)) return;
         if (document.querySelector("script[data-goatcounter]")) return;
+        sanitizeGuideSearch();
         const script = document.createElement("script");
         script.async = true;
         script.src = "https://gc.zgo.at/count.js";

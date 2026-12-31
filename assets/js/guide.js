@@ -31,8 +31,16 @@
   }
 
   document.querySelectorAll("[data-lang-switch]").forEach((link) => {
-    link.addEventListener("click", () => {
+    link.addEventListener("click", (event) => {
       track("language_switch", { language: link.getAttribute("hreflang") || "", placement: "lang-menu" });
+      const hash = window.location.hash;
+      if (!hash || !/^#[A-Za-z][\w:-]*$/.test(hash)) return;
+      const onArticle = document.body.dataset.guidePage === "article";
+      if (!onArticle) return;
+      event.preventDefault();
+      const targetUrl = new URL(link.href, window.location.origin);
+      targetUrl.hash = hash;
+      window.location.href = targetUrl.toString();
     });
   });
 

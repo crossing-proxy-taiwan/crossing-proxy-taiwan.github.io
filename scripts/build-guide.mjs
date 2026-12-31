@@ -112,12 +112,25 @@ function serviceFactsHtml(lang) {
   const ui = uiAll[lang] || uiAll.en;
   if (site.ezway_service_enabled !== true) return "";
   const phone = site.customer_service_phone || "";
+  const areas = ui.areasValue || (site.service_areas || []).join("、");
+  const travel = ui.travelValue || site.service_travel_fee_outside_taipei_metro || "";
+  const hours = ui.hoursValue || site.service_hours || "";
+  const pay = ui.payValue || (site.service_payment_methods || []).join("、");
   const priceLine = site.service_price_published === true
-    ? `<p class="price-quote">${esc(ui.priceApproved || "")}</p>`
+    ? `<p class="price-quote">${esc(ui.priceApproved || "")}</p>
+    <p class="line-discount-text">${esc(ui.lineDiscountText || "")}</p>`
     : `<p class="price-quote">${esc(ui.priceQuote || "私訊報價")}</p>`;
   return `${priceLine}
+    <ul class="service-terms">
+      <li>${esc(ui.areasLabel)}：${esc(areas)}</li>
+      <li>${esc(ui.travelLabel)}：${esc(travel)}</li>
+      <li>${esc(hours)}</li>
+      <li>${esc(ui.failLabel)}：${esc(ui.failValue)}</li>
+      <li>${esc(ui.payLabel)}：${esc(pay)}</li>
+    </ul>
     <p class="line-discount"><a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="line-discount" target="_blank" rel="noopener noreferrer">LINE</a></p>
     <p>${esc(ui.privacyService)}</p>
+    <p class="caution privacy-warn">${esc(ui.privacyNeverSend || "")}</p>
     ${phone ? `<p>${esc(ui.phoneLabel)}：<a href="tel:${esc(phone)}">${esc(phone)}</a></p>` : ""}`;
 }
 

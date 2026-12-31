@@ -12,7 +12,8 @@
   "affiliate_enabled": true,
   "ezway_service_enabled": true,
   "service_areas": [
-    "雙北",
+    "台北市",
+    "新北市",
     "新竹",
     "台中"
   ],

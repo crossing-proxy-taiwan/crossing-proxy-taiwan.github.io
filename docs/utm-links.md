@@ -200,3 +200,42 @@ YouTube 影片若對得到每日文案的某一列，活動名稱用 `reposition
 - b3：https://crossing-proxy-taiwan.github.io/zh/?country=TW&utm_source=facebook&utm_medium=social&utm_campaign=repositioning-2026-12-post-r143-b3
 - t2：https://crossing-proxy-taiwan.github.io/zh/?country=TW&utm_source=threads&utm_medium=social&utm_campaign=repositioning-2026-12-post-rt12-t2
 - t3：https://crossing-proxy-taiwan.github.io/zh/?country=TW&utm_source=threads&utm_medium=social&utm_campaign=repositioning-2026-12-post-rt12-t3
+
+## EZ WAY 教學 V2
+
+這一段只給 `/guide/ezway/zh/` 與 `/guide/ezway/vi/`。canonical 仍是不含查詢字串的教學網址。GoatCounter 會讀取通過檢查的 UTM 與參照網址。不要把姓名、電話、證件號或日期長串寫進 UTM。
+
+| 欄位 | 填法 |
+| --- | --- |
+| `utm_source` | `facebook`、`instagram`、`tiktok`、`threads`、`line`、`dm` |
+| `utm_medium` | 社群用 `social`；LINE 與私訊用 `chat` |
+| `utm_campaign` | 固定 `ezway_v2` |
+| `utm_content` | 影片版本占位：`a-15`、`a-30`、`b-15`、`b-30`、`c-15`、`c-30`。把字母換成實際版本，把數字換成秒數 |
+
+下面先用 `a-15` 當占位。換影片時只改 `utm_content`。
+
+### 繁體中文 `/guide/ezway/zh/`
+
+| 來源 | medium | 連結 |
+| --- | --- | --- |
+| Facebook | social | https://crossing-proxy-taiwan.github.io/guide/ezway/zh/?utm_source=facebook&utm_medium=social&utm_campaign=ezway_v2&utm_content=a-15 |
+| Instagram | social | https://crossing-proxy-taiwan.github.io/guide/ezway/zh/?utm_source=instagram&utm_medium=social&utm_campaign=ezway_v2&utm_content=a-15 |
+| TikTok | social | https://crossing-proxy-taiwan.github.io/guide/ezway/zh/?utm_source=tiktok&utm_medium=social&utm_campaign=ezway_v2&utm_content=a-15 |
+| Threads | social | https://crossing-proxy-taiwan.github.io/guide/ezway/zh/?utm_source=threads&utm_medium=social&utm_campaign=ezway_v2&utm_content=a-15 |
+| LINE | chat | https://crossing-proxy-taiwan.github.io/guide/ezway/zh/?utm_source=line&utm_medium=chat&utm_campaign=ezway_v2&utm_content=a-15 |
+| 私訊 | chat | https://crossing-proxy-taiwan.github.io/guide/ezway/zh/?utm_source=dm&utm_medium=chat&utm_campaign=ezway_v2&utm_content=a-15 |
+
+### Tiếng Việt `/guide/ezway/vi/`
+
+| 來源 | medium | 連結 |
+| --- | --- | --- |
+| Facebook | social | https://crossing-proxy-taiwan.github.io/guide/ezway/vi/?utm_source=facebook&utm_medium=social&utm_campaign=ezway_v2&utm_content=a-15 |
+| Instagram | social | https://crossing-proxy-taiwan.github.io/guide/ezway/vi/?utm_source=instagram&utm_medium=social&utm_campaign=ezway_v2&utm_content=a-15 |
+| TikTok | social | https://crossing-proxy-taiwan.github.io/guide/ezway/vi/?utm_source=tiktok&utm_medium=social&utm_campaign=ezway_v2&utm_content=a-15 |
+| Threads | social | https://crossing-proxy-taiwan.github.io/guide/ezway/vi/?utm_source=threads&utm_medium=social&utm_campaign=ezway_v2&utm_content=a-15 |
+| LINE | chat | https://crossing-proxy-taiwan.github.io/guide/ezway/vi/?utm_source=line&utm_medium=chat&utm_campaign=ezway_v2&utm_content=a-15 |
+| 私訊 | chat | https://crossing-proxy-taiwan.github.io/guide/ezway/vi/?utm_source=dm&utm_medium=chat&utm_campaign=ezway_v2&utm_content=a-15 |
+
+其他影片占位只改最後一段，例如繁中 Facebook 的 30 秒 B 版：
+
+https://crossing-proxy-taiwan.github.io/guide/ezway/zh/?utm_source=facebook&utm_medium=social&utm_campaign=ezway_v2&utm_content=b-30

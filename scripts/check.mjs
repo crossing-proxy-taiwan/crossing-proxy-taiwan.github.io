@@ -371,7 +371,7 @@ if (siteConfig.hub_review_enabled !== false) errors.push("hub review flag should
 if (siteConfig.service_price_published !== true) errors.push("owner confirmed the on-site help prices");
 if (siteConfig.ezway_service_enabled !== true) errors.push("ezway service should follow the owner setting");
 if (siteConfig.customer_service_phone !== "0923870421") errors.push("customer service phone");
-if (JSON.stringify(siteConfig.service_areas) !== JSON.stringify(["雙北", "新竹", "台中"])) errors.push("service areas");
+if (JSON.stringify(siteConfig.service_areas) !== JSON.stringify(["台北市", "新北市", "新竹", "台中"])) errors.push("service areas");
 if (!siteConfig.service_price || siteConfig.service_price.one_person !== 350 || siteConfig.service_price.two_or_more !== 300 || siteConfig.service_price.two_or_more_discount !== 50 || siteConfig.service_price.line_friend_discount !== 50) {
   errors.push("service price table");
 }
@@ -402,12 +402,15 @@ if (hub.includes("https://lin.ee/SQbAREU") || hub.includes("oaMessage") || hub.i
   errors.push("hub must use the owner LINE short link without oaMessage");
 }
 if (!hub.includes("https://lin.ee/Z81XgjRe")) errors.push("hub missing owner LINE link");
-if (!hub.includes("單人 NT$350，兩人以上每人 NT$300，加 LINE 好友折 NT$50") || !hub.includes("0923870421")) {
+if (!hub.includes("單人 NT$350，兩人以上每人 NT$300") || !hub.includes("加入 LINE 好友折 NT$50") || !hub.includes("0923870421")) {
   errors.push("hub missing approved price wording or phone");
 }
 if (/NT\$500|NT\$450|NT\$400/.test(hub)) errors.push("hub still shows an old service price");
-if (hub.includes("雙北") || hub.includes("USDT") || hub.includes("預約制") || hub.includes("不收費")) {
-  errors.push("hub shows a service term that was not approved for this launch");
+for (const needle of ["台北市", "新北市", "新竹", "台中", "雙北以外交通費", "預約制", "認證失敗", "不收費", "現金", "銀行轉帳", "LINE Pay", "USDT", "請勿透過社群媒體或客服聊天傳送居留證資料、健保卡密碼或驗證碼"]) {
+  if (!hub.includes(needle)) errors.push(`hub missing confirmed service term ${needle}`);
+}
+if (hub.includes("加 LINE 好友折 NT$50") || /每人再折|即每人 NT\$/.test(hub)) {
+  errors.push("hub still shows an old or computed LINE discount");
 }
 if (hub.includes("https://s.shopee.tw/5LEcXtMqcL")) errors.push("hub should not show the product button");
 if (sitemap.includes("/go/") || !sitemap.includes("/guide/ezway/zh/") || !sitemap.includes("/guide/ezway/vi/") || sitemap.includes("/guide/ezway/th/") || sitemap.includes("/guide/ezway/en/") || sitemap.includes("/guide/ezway/id/")) {
@@ -433,7 +436,12 @@ for (const lang of ["zh", "vi", "th", "en", "id"]) {
   if (!html.includes("affiliate-note")) errors.push(`${lang} missing affiliate disclosure`);
   if (!html.includes("data-zoom-src=")) errors.push(`${lang} missing tap-to-zoom images`);
   if (!html.includes("NT$350") || !html.includes("NT$300") || !html.includes("NT$50")) errors.push(`${lang} missing approved service price`);
-  if (html.includes("雙北") || html.includes("USDT") || html.includes("預約制")) errors.push(`${lang} shows a service term that was not approved for this launch`);
+  if (!html.includes("USDT") || !html.includes("LINE Pay")) errors.push(`${lang} missing confirmed payment methods`);
+  if (!html.includes('class="caution privacy-warn"')) errors.push(`${lang} missing the no-send-secrets warning`);
+  if (/3 個工作天|3 ngày làm việc|3 working days|3 hari kerja|3 วันทำการ/.test(html)) {
+    errors.push(`${lang} still states an unverified three-working-day review time`);
+  }
+  if (html.includes("Cục Bảo hiểm Y tế")) errors.push(`${lang} still uses the old Vietnamese NHIA name`);
   if (!html.includes("一般型晶片讀卡機")) errors.push(`${lang} missing official reader criterion`);
   for (const needle of ["step-01", "step-11", "step-15", "https://gov.tw/Zr7", "https://gov.tw/999", "會員註冊", "待插卡驗證", "海關實名委任", "出倉處理"]) {
     if (!html.includes(needle)) errors.push(`${lang} missing PDF guide text ${needle}`);
@@ -463,6 +471,14 @@ const ezwayZh = readFileSync(join(root, "guide/ezway/zh/index.html"), "utf8");
 const ezwayVi = readFileSync(join(root, "guide/ezway/vi/index.html"), "utf8");
 if (!ezwayZh.includes("請洽官方客服")) errors.push("zh article missing official-help wording");
 if (!ezwayVi.includes("vui lòng liên hệ tổng đài chính thức")) errors.push("vi article missing official-help wording");
+if (!ezwayVi.includes("Cơ quan Bảo hiểm Y tế (健保署)")) errors.push("vi article missing the glossary NHIA name");
+if (!ezwayZh.includes("加入 LINE 好友折 NT$50")) errors.push("zh article missing the LINE discount phrase");
+if (!ezwayZh.includes('<link rel="canonical" href="https://crossing-proxy-taiwan.github.io/guide/ezway/zh/">')) {
+  errors.push("zh article canonical must stay clean");
+}
+if (!ezwayVi.includes('<link rel="canonical" href="https://crossing-proxy-taiwan.github.io/guide/ezway/vi/">')) {
+  errors.push("vi article canonical must stay clean");
+}
 if (!ezwayZh.includes("前往蝦皮購買讀卡機")) errors.push("zh missing Shopee button label");
 if (!ezwayVi.includes("Mua đầu đọc thẻ trên Shopee")) errors.push("vi missing Shopee button label");
 if (/momo\.tw|pchome\.com|books\.com\.tw/i.test(ezwayZh + ezwayVi)) errors.push("article must not link other ecommerce platforms");
@@ -471,8 +487,12 @@ if (ezwayZh.includes('"@type":"FAQPage"') && ezwayZh.includes("沒有健保卡�
 }
 const privacy = readFileSync(join(root, "privacy/zh/index.html"), "utf8");
 if (!privacy.includes("不是政府機關網站")) errors.push("privacy missing non-government notice");
-if (!privacy.includes("單人 NT$350，兩人以上每人 NT$300，加 LINE 好友折 NT$50")) errors.push("privacy missing approved price wording");
-if (privacy.includes("雙北") || privacy.includes("USDT")) errors.push("privacy shows a service term that was not approved for this launch");
+if (!privacy.includes("單人 NT$350，兩人以上每人 NT$300") || !privacy.includes("加入 LINE 好友折 NT$50")) {
+  errors.push("privacy missing approved price wording");
+}
+for (const needle of ["台北市", "新北市", "新竹", "台中", "USDT", "預約制", "認證失敗不收費", "請勿透過社群媒體或客服聊天傳送居留證資料、健保卡密碼或驗證碼"]) {
+  if (!privacy.includes(needle)) errors.push(`privacy missing confirmed service term ${needle}`);
+}
 for (const lang of catalog.langs) {
   const page = readFileSync(join(root, "privacy", lang.id, "index.html"), "utf8");
   const home = readFileSync(join(root, lang.id, "index.html"), "utf8");

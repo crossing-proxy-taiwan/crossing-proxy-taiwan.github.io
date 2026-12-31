@@ -295,7 +295,7 @@
             },
             {
               "type": "tip",
-              "text": "外籍人士註冊健保卡網路服務時，需輸入晶片居留證核發日期、居留期限及背面流水號。",
+              "text": "外籍人士註冊健保卡網路服務時，需輸入晶片居留證核發日期、居留期限及背面流水號。永久居留證的居留期限請填申請當日日期，不要填 2099-12-31。",
               "links": [
                 {
                   "label": "健保卡網路註冊問答集",
@@ -346,7 +346,7 @@
             },
             {
               "type": "tip",
-              "text": "MI52 頁面欄位名稱為「通訊門號」「身分證字號」。外籍人士分別填 EZ WAY 註冊的手機門號與居留證統一證號。插卡送出後，關務署審查約 3 個工作天，通過會寄 Email。若 APP 尚未顯示「已認證」，請先等待通知。",
+              "text": "MI52 頁面欄位名稱為「通訊門號」「身分證字號」。外籍人士分別填 EZ WAY 註冊的手機門號與居留證統一證號。插卡送出後，請等待 APP 或官方通知。若 APP 尚未顯示「已認證」，請先等待通知。",
               "links": [
                 {
                   "label": "MI52 健保卡驗證",
@@ -517,7 +517,7 @@
       "queried_at": "2026-12-29",
       "review_status": "published",
       "audience": "Người nước ngoài có thẻ cư trú gắn chip còn hiệu lực tại Đài Loan.",
-      "disclaimer": "Đây là trang của Crossing Proxy（越境代辦）, không phải trang của cơ quan nhà nước, không liên quan đến Cơ quan Quản lý Hải quan（關務署）hay Cục Bảo hiểm Y tế（健保署）. Nội dung theo thông tin chính thức ngày 29/12/2026; nếu quy định thay đổi, hãy theo thông báo mới nhất.",
+      "disclaimer": "Đây là trang của Crossing Proxy（越境代辦）, không phải trang của cơ quan nhà nước, không liên quan đến Cơ quan Quản lý Hải quan（關務署）hay Cơ quan Bảo hiểm Y tế (健保署). Nội dung theo thông tin chính thức ngày 29/12/2026; nếu quy định thay đổi, hãy theo thông báo mới nhất.",
       "lead": "Áp dụng cho người nước ngoài có thẻ cư trú gắn chip còn hiệu lực tại Đài Loan. Từ 3/12/2026: người đăng ký mới dùng thẻ cư trú gắn chip và xác thực bằng SMS còn phải hoàn tất xác minh cắm thẻ BHYT. Người dùng cũ xác thực bằng SMS làm theo hướng dẫn sau khi nhận thông báo.",
       "dated_notice": "",
       "related_products": [
@@ -655,7 +655,7 @@
             },
             {
               "type": "tip",
-              "text": "Cục Bảo hiểm Y tế（健保署）cho biết chỉ cần dùng「一般型晶片讀卡機」(đầu đọc thẻ chip loại thông thường).",
+              "text": "Cơ quan Bảo hiểm Y tế (健保署) cho biết chỉ cần dùng「一般型晶片讀卡機」(đầu đọc thẻ chip loại thông thường).",
               "links": [
                 {
                   "label": "Hỏi đáp đăng ký trực tuyến thẻ BHYT",
@@ -781,19 +781,19 @@
               "image": {
                 "src": "/assets/images/ezway/step-08.webp",
                 "alt": "Trang đăng nhập đăng ký dịch vụ trực tuyến thẻ BHYT",
-                "caption": "Hình: trang thật của Cục Bảo hiểm Y tế do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+                "caption": "Hình: trang thật của Cơ quan Bảo hiểm Y tế (健保署) do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
               },
               "images": [
                 {
                   "src": "/assets/images/ezway/step-08-register.webp",
                   "alt": "Phóng to trang đăng ký thẻ BHYT; lần đầu hãy bấm đăng ký",
-                  "caption": "Hình: trang thật của Cục Bảo hiểm Y tế do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+                  "caption": "Hình: trang thật của Cơ quan Bảo hiểm Y tế (健保署) do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
                 }
               ]
             },
             {
               "type": "tip",
-              "text": "Khi người nước ngoài đăng ký dịch vụ trực tuyến thẻ BHYT, cần nhập ngày cấp, thời hạn cư trú và số sê-ri mặt sau của thẻ cư trú gắn chip.",
+              "text": "Khi người nước ngoài đăng ký dịch vụ trực tuyến thẻ BHYT, cần nhập ngày cấp, thời hạn cư trú và số sê-ri mặt sau của thẻ cư trú gắn chip. Với thẻ cư trú vĩnh viễn, thời hạn cư trú điền ngày nộp đơn, không điền 2099-12-31.",
               "links": [
                 {
                   "label": "Hỏi đáp đăng ký trực tuyến thẻ BHYT",
@@ -844,7 +844,7 @@
             },
             {
               "type": "tip",
-              "text": "Tên các ô trên trang MI52 là「通訊門號」(số điện thoại liên lạc) và「身分證字號」(số giấy tờ tùy thân). Người nước ngoài lần lượt điền số điện thoại đã đăng ký EZ WAY và số thống nhất trên thẻ cư trú. Sau khi gửi xác minh cắm thẻ, Hải quan xét duyệt khoảng 3 ngày làm việc; khi đạt sẽ gửi Email. Nếu ứng dụng chưa hiện「已認證」(đã xác thực), hãy chờ thông báo trước.",
+              "text": "Tên các ô trên trang MI52 là「通訊門號」(số điện thoại liên lạc) và「身分證字號」(số giấy tờ tùy thân). Người nước ngoài lần lượt điền số điện thoại đã đăng ký EZ WAY và số thống nhất trên thẻ cư trú. Sau khi gửi xác minh cắm thẻ, hãy chờ thông báo trên ứng dụng hoặc thông báo chính thức. Nếu ứng dụng chưa hiện「已認證」(đã xác thực), hãy chờ thông báo trước.",
               "links": [
                 {
                   "label": "Xác minh thẻ BHYT MI52",
@@ -922,7 +922,7 @@
             },
             {
               "type": "p",
-              "text": "Nguồn dữ liệu và hình: thông báo của Hải quan về xác minh cắm thẻ tháng 12/2026, hình đăng ký người nước ngoài công khai năm 2021 của 營養新知, cùng trang Cục Bảo hiểm Y tế, cửa sổ duy nhất và hình APP chung do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+              "text": "Nguồn dữ liệu và hình: thông báo của Hải quan về xác minh cắm thẻ tháng 12/2026, hình đăng ký người nước ngoài công khai năm 2021 của 營養新知, cùng trang Cơ quan Bảo hiểm Y tế (健保署), cửa sổ duy nhất và hình APP chung do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
             }
           ]
         }
@@ -930,7 +930,7 @@
       "faq": [
         {
           "q": "Không có thẻ BHYT thì làm sao?",
-          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cục Bảo hiểm Y tế 0800-030-598 hoặc 02-4128-678. Xác minh cắm thẻ cần thẻ BHYT bản vật lý của chính bạn. Cách thay thế khi không có thẻ chưa được nguồn chính thức nêu trong lần tra cứu này.",
+          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cơ quan Bảo hiểm Y tế (健保署) 0800-030-598 hoặc 02-4128-678. Xác minh cắm thẻ cần thẻ BHYT bản vật lý của chính bạn. Cách thay thế khi không có thẻ chưa được nguồn chính thức nêu trong lần tra cứu này.",
           "verified": false
         },
         {
@@ -945,7 +945,7 @@
         },
         {
           "q": "Nhập sai số thẻ cư trú thì sao?",
-          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cục Bảo hiểm Y tế 0800-030-598 hoặc 02-4128-678.",
+          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cơ quan Bảo hiểm Y tế (健保署) 0800-030-598 hoặc 02-4128-678.",
           "verified": false
         },
         {
@@ -965,7 +965,7 @@
         },
         {
           "q": "Đổi số điện thoại thì sao?",
-          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cục Bảo hiểm Y tế 0800-030-598 hoặc 02-4128-678.",
+          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cơ quan Bảo hiểm Y tế (健保署) 0800-030-598 hoặc 02-4128-678.",
           "verified": false
         },
         {
@@ -985,7 +985,7 @@
         },
         {
           "q": "Có thể làm trực tiếp tại cơ quan nhà nước không?",
-          "a": "Có thể thao tác xác minh cắm thẻ tại trung tâm dịch vụ tầng 1 của Hải quan; đăng ký dịch vụ trực tuyến thẻ BHYT có thể làm trực tiếp tại Cục Bảo hiểm Y tế.",
+          "a": "Có thể thao tác xác minh cắm thẻ tại trung tâm dịch vụ tầng 1 của Hải quan; đăng ký dịch vụ trực tuyến thẻ BHYT có thể làm trực tiếp tại Cơ quan Bảo hiểm Y tế (健保署).",
           "verified": true
         },
         {
@@ -1292,7 +1292,7 @@
             },
             {
               "type": "tip",
-              "text": "เมื่อชาวต่างชาติลงทะเบียนบริการออนไลน์บัตรประกันสุขภาพ ต้องกรอกวันออกบัตร ระยะเวลาถิ่นที่อยู่ และหมายเลขลำดับด้านหลังของใบอนุญาตถิ่นที่อยู่แบบชิป",
+              "text": "เมื่อชาวต่างชาติลงทะเบียนบริการออนไลน์บัตรประกันสุขภาพ ต้องกรอกวันออกบัตร ระยะเวลาถิ่นที่อยู่ และหมายเลขลำดับด้านหลังของใบอนุญาตถิ่นที่อยู่แบบชิป ผู้มีถิ่นที่อยู่ถาวรให้กรอกระยะเวลาถิ่นที่อยู่เป็นวันที่สมัคร อย่ากรอก 2099-12-31",
               "links": [
                 {
                   "label": "คำถามที่พบบ่อยการลงทะเบียนออนไลน์บัตรประกันสุขภาพ",
@@ -1343,7 +1343,7 @@
             },
             {
               "type": "tip",
-              "text": "ชื่อช่องในหน้า MI52 คือ「通訊門號」(หมายเลขโทรศัพท์ติดต่อ) และ「身分證字號」(หมายเลขเอกสารประจำตัว) ชาวต่างชาติให้กรอกหมายเลขโทรศัพท์ที่ลงทะเบียน EZ WAY และเลขประจำตัวบนใบอนุญาตถิ่นที่อยู่ตามลำดับ หลังส่งการยืนยันด้วยการเสียบบัตร กรมศุลกากรจะตรวจสอบประมาณ 3 วันทำการ หากผ่านจะส่ง Email หากแอปยังไม่แสดง「已認證」(ยืนยันแล้ว) ให้รอการแจ้งเตือนก่อน",
+              "text": "ชื่อช่องในหน้า MI52 คือ「通訊門號」(หมายเลขโทรศัพท์ติดต่อ) และ「身分證字號」(หมายเลขเอกสารประจำตัว) ชาวต่างชาติให้กรอกหมายเลขโทรศัพท์ที่ลงทะเบียน EZ WAY และเลขประจำตัวบนใบอนุญาตถิ่นที่อยู่ตามลำดับ หลังส่งการยืนยันด้วยการเสียบบัตร ให้รอการแจ้งในแอปหรือการแจ้งอย่างเป็นทางการ หากแอปยังไม่แสดง「已認證」(ยืนยันแล้ว) ให้รอการแจ้งเตือนก่อน",
               "links": [
                 {
                   "label": "การยืนยันบัตรประกันสุขภาพ MI52",
@@ -1791,7 +1791,7 @@
             },
             {
               "type": "tip",
-              "text": "When a foreign national registers for NHI card online services, enter the chip residence certificate issue date, residence period, and serial number on the back.",
+              "text": "When a foreign national registers for NHI card online services, enter the chip residence certificate issue date, residence period, and serial number on the back. For a permanent residence certificate, enter the application date as the residence period, not 2099-12-31.",
               "links": [
                 {
                   "label": "NHI card online registration Q&A",
@@ -1842,7 +1842,7 @@
             },
             {
               "type": "tip",
-              "text": "The MI52 page field names are「通訊門號」(contact mobile number) and「身分證字號」(ID number). Foreign nationals enter the mobile number registered with EZ WAY and the residence-certificate unified ID number, respectively. After the card verification is submitted, Customs review takes about 3 working days, and an Email is sent if it passes. If the app does not yet show「已認證」(authenticated), wait for the notice first.",
+              "text": "The MI52 page field names are「通訊門號」(contact mobile number) and「身分證字號」(ID number). Foreign nationals enter the mobile number registered with EZ WAY and the residence-certificate unified ID number, respectively. After the card verification is submitted, wait for the app or official notice. If the app does not yet show「已認證」(authenticated), wait for the notice first.",
               "links": [
                 {
                   "label": "MI52 NHI card verification",
@@ -2290,7 +2290,7 @@
             },
             {
               "type": "tip",
-              "text": "Saat warga asing mendaftar layanan online kartu NHI, masukkan tanggal penerbitan, masa tinggal, dan nomor seri di bagian belakang kartu izin tinggal berchip.",
+              "text": "Saat warga asing mendaftar layanan online kartu NHI, masukkan tanggal penerbitan, masa tinggal, dan nomor seri di bagian belakang kartu izin tinggal berchip. Untuk izin tinggal permanen, isi masa tinggal dengan tanggal pengajuan, jangan 2099-12-31.",
               "links": [
                 {
                   "label": "Tanya jawab pendaftaran online kartu NHI",
@@ -2341,7 +2341,7 @@
             },
             {
               "type": "tip",
-              "text": "Nama kolom di halaman MI52 adalah「通訊門號」(nomor ponsel kontak) dan「身分證字號」(nomor identitas). Warga asing masing-masing mengisi nomor ponsel yang didaftarkan di EZ WAY dan nomor identitas terpadu pada kartu izin tinggal. Setelah verifikasi kartu dikirim, pemeriksaan Kepabeanan sekitar 3 hari kerja, dan Email dikirim jika lulus. Jika aplikasi belum menampilkan「已認證」(sudah terautentikasi), tunggu pemberitahuan terlebih dahulu.",
+              "text": "Nama kolom di halaman MI52 adalah「通訊門號」(nomor ponsel kontak) dan「身分證字號」(nomor identitas). Warga asing masing-masing mengisi nomor ponsel yang didaftarkan di EZ WAY dan nomor identitas terpadu pada kartu izin tinggal. Setelah verifikasi kartu dikirim, tunggu pemberitahuan di aplikasi atau pemberitahuan resmi. Jika aplikasi belum menampilkan「已認證」(sudah terautentikasi), tunggu pemberitahuan terlebih dahulu.",
               "links": [
                 {
                   "label": "Verifikasi kartu NHI MI52",
