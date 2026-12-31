@@ -76,7 +76,10 @@
     "goArticle": "查看相關說明",
     "priceOne": "1 人：每人 NT${one}",
     "priceGroup": "2 人以上：每人再折 NT${discount}，即每人 NT${group}",
-    "lineFriendDiscount": "加入 LINE 好友可折 NT${line}"
+    "lineFriendDiscount": "加入 LINE 好友可折 NT${line}",
+    "priceQuote": "私訊報價",
+    "imageZoom": "點圖可放大",
+    "imageClose": "關閉放大圖片"
   },
   "vi": {
     "hubName": "Cẩm nang cuộc sống",
@@ -155,7 +158,10 @@
     "goArticle": "Xem hướng dẫn liên quan",
     "priceOne": "1 người: NT${one} mỗi người",
     "priceGroup": "Từ 2 người trở lên: giảm thêm NT${discount} mỗi người, tức NT${group} mỗi người",
-    "lineFriendDiscount": "Kết bạn LINE được giảm NT${line}"
+    "lineFriendDiscount": "Kết bạn LINE được giảm NT${line}",
+    "priceQuote": "Báo giá qua tin nhắn",
+    "imageZoom": "Chạm vào hình để phóng to",
+    "imageClose": "Đóng ảnh phóng to"
   },
   "en": {
     "hubName": "Life Guide",
@@ -234,7 +240,10 @@
     "goArticle": "Read the related guide",
     "priceOne": "1 person: NT${one} per person",
     "priceGroup": "2 or more people: NT${discount} off per person, that is NT${group} per person",
-    "lineFriendDiscount": "Add LINE as a friend to get NT${line} off"
+    "lineFriendDiscount": "Add LINE as a friend to get NT${line} off",
+    "priceQuote": "Ask for the price in a message",
+    "imageZoom": "Tap the image to enlarge",
+    "imageClose": "Close enlarged image"
   },
   "id": {
     "hubName": "Panduan Kehidupan",
@@ -312,7 +321,10 @@
     "goArticle": "Lihat panduan terkait",
     "priceOne": "1 orang: NT${one} per orang",
     "priceGroup": "2 orang atau lebih: potongan lagi NT${discount} per orang, yaitu NT${group} per orang",
-    "lineFriendDiscount": "Tambah teman LINE bisa dapat potongan NT${line}"
+    "lineFriendDiscount": "Tambah teman LINE bisa dapat potongan NT${line}",
+    "priceQuote": "Tanya harga lewat pesan",
+    "imageZoom": "Ketuk gambar untuk memperbesar",
+    "imageClose": "Tutup gambar yang diperbesar"
   },
   "th": {
     "hubName": "คู่มือการใช้ชีวิต",
@@ -390,7 +402,10 @@
     "goArticle": "ดูคำอธิบายที่เกี่ยวข้อง",
     "priceOne": "1 คน: คนละ NT${one}",
     "priceGroup": "2 คนขึ้นไป: ลดเพิ่มคนละ NT${discount} คือคนละ NT${group}",
-    "lineFriendDiscount": "เพิ่มเพื่อน LINE ลดได้ NT${line}"
+    "lineFriendDiscount": "เพิ่มเพื่อน LINE ลดได้ NT${line}",
+    "priceQuote": "สอบถามราคาทางข้อความ",
+    "imageZoom": "แตะรูปเพื่อขยาย",
+    "imageClose": "ปิดรูปที่ขยาย"
   },
   "fil": {
     "hubName": "Gabay sa Pamumuhay",
@@ -468,6 +483,9 @@
     "goArticle": "Basahin ang kaugnay na gabay",
     "priceOne": "1 tao: NT${one} bawat tao",
     "priceGroup": "2 tao pataas: bawas pa ng NT${discount} bawat tao, ibig sabihin NT${group} bawat tao",
-    "lineFriendDiscount": "Mag-add ng LINE friend para makakuha ng NT${line} off"
+    "lineFriendDiscount": "Mag-add ng LINE friend para makakuha ng NT${line} off",
+    "priceQuote": "Magtanong ng presyo sa mensahe",
+    "imageZoom": "I-tap ang larawan para palakihin",
+    "imageClose": "Isara ang pinalaking larawan"
   }
 }

@@ -12,12 +12,14 @@ test.beforeAll(() => {
   if (built.status !== 0) throw new Error(built.stderr || built.stdout || "preview build failed");
 });
 
-test("homepage language pages still render and keep hub nav hidden", async ({ page }) => {
+test("homepage language pages still render and show the knowledge hub nav", async ({ page }) => {
   const errors = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await page.goto("/zh/?country=TW");
   await expect(page.locator("h1")).toBeVisible();
-  await expect(page.locator('[data-nav="guide"]')).toBeHidden();
+  if (await page.locator(".fold-button").isVisible()) await page.locator(".fold-button").click();
+  await expect(page.locator('[data-nav="guide"]')).toBeVisible();
+  await expect(page.locator('[data-nav="guide"]')).toHaveAttribute("href", "/guide/zh/");
   if (await page.locator(".fold-button").isVisible()) await page.locator(".fold-button").click();
   await page.locator(".lang-toggle").click();
   await expect(page.locator("#lang-menu")).toBeVisible();
@@ -26,21 +28,20 @@ test("homepage language pages still render and keep hub nav hidden", async ({ pa
   expect(errors).toEqual([]);
 });
 
-test("public hub has search, no unpublished articles, and no product buttons", async ({ page }) => {
+test("public hub lists the published EZ WAY guide and hides prices", async ({ page }) => {
   await page.goto("/guide/zh/");
   await expect(page.locator("h1")).toHaveText("生活知識庫");
   await expect(page.locator("#guide-search")).toBeVisible();
-  await expect(page.locator("[data-article-card]")).toHaveCount(0);
-  await expect(page.getByText("目前還沒有已審核並公開的教學。")).toBeVisible();
+  await expect(page.locator("[data-article-card]")).toHaveCount(1);
+  await expect(page.getByRole("link", { name: "EZ WAY 外籍人士實名認證圖文教學" }).first()).toBeVisible();
   await expect(page.getByText("前往蝦皮購買讀卡機")).toHaveCount(0);
   await expect(page.locator('a[href="https://lin.ee/Z81XgjRe"]').first()).toBeVisible();
-  await expect(page.getByText("1 人：每人 NT$350")).toBeVisible();
-  await expect(page.getByText("2 人以上：每人再折 NT$50，即每人 NT$300")).toBeVisible();
-  await expect(page.getByText("加入 LINE 好友可折 NT$50")).toBeVisible();
+  await expect(page.getByText("私訊報價")).toBeVisible();
+  await expect(page.getByText("NT$350")).toHaveCount(0);
+  await expect(page.getByText("NT$300")).toHaveCount(0);
   await expect(page.locator(".line-discount a[href='https://lin.ee/Z81XgjRe']")).toBeVisible();
-  await expect(page.getByText("NT$500")).toHaveCount(0);
   await expect(page.locator('a[href="tel:0923870421"]')).toBeVisible();
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
+  await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
   await page.locator("#guide-search").fill("EZ WAY");
   await expect(page.locator("#search-empty")).toBeHidden();
 });
@@ -55,8 +56,8 @@ test("preview template renders required blocks and hides inactive products", asy
   await expect(page.getByText("前往蝦皮購買讀卡機")).toHaveCount(0);
   await expect(page.getByText("預約到府協助實名認證")).toBeVisible();
   await expect(page.locator('a[data-service-booking]')).toHaveAttribute("href", "https://lin.ee/Z81XgjRe");
-  await expect(page.getByText("1 人：每人 NT$350")).toBeVisible();
-  await expect(page.getByText("加入 LINE 好友可折 NT$50")).toBeVisible();
+  await expect(page.getByText("私訊報價")).toBeVisible();
+  await expect(page.getByText("NT$350")).toHaveCount(0);
   await expect(page.locator("#booking-message")).toHaveValue("您好，我想預約到府協助 EZ WAY 實名認證。");
   await page.locator("#faq summary").click();
   await expect(page.locator("#faq details")).toHaveAttribute("open", "");
@@ -73,13 +74,13 @@ test("preview hub search and category filter work", async ({ page }) => {
   await expect(page.locator("[data-article-card]")).toBeVisible();
 });
 
-test("review EZ WAY articles render verified content and stay out of the public hub", async ({ page }) => {
+test("published EZ WAY articles render verified content", async ({ page }) => {
   await page.goto("/guide/zh/");
-  await expect(page.locator("[data-article-card]")).toHaveCount(0);
+  await expect(page.locator("[data-article-card]")).toHaveCount(1);
   await page.goto("/guide/ezway/zh/");
   await expect(page.locator("h1")).toContainText("EZ WAY");
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex,nofollow");
-  await expect(page.locator("#maintenance")).toContainText("2026-12-31");
+  await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
+  await expect(page.locator("#maintenance")).toHaveCount(0);
   await expect(page.getByText("一般型晶片讀卡機").first()).toBeVisible();
   await expect(page.getByText("請洽官方客服").first()).toBeVisible();
   await expect(page.locator("#step-01")).toBeVisible();
@@ -94,17 +95,19 @@ test("review EZ WAY articles render verified content and stay out of the public 
   await expect(page.locator("#step-11 + .tip")).toContainText("身分證字號");
   await expect(page.locator("#step-08 + .tip")).not.toContainText("2026-12-31");
   await expect(page.locator(".tip")).toHaveCount(4);
-  await expect(page.getByText("1 人：每人 NT$350")).toBeVisible();
-  await expect(page.getByText("加入 LINE 好友可折 NT$50")).toBeVisible();
-  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
-  await expect(page.getByText("推薦商品：健保卡讀卡機（一般型晶片讀卡機）")).toBeVisible();
-  await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]')).toHaveAttribute("rel", "sponsored nofollow noopener");
-  await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]')).toHaveAttribute("target", "_blank");
+  await expect(page.getByText("私訊報價")).toBeVisible();
+  await expect(page.getByText("NT$350")).toHaveCount(0);
+  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(0);
+  await page.locator("[data-zoom-src]").first().click();
+  await expect(page.locator(".image-lightbox")).toBeVisible();
+  await page.locator("[data-zoom-close]").click();
+  await expect(page.locator(".image-lightbox")).toBeHidden();
   await expect(page.getByText("本網站部分商品連結為聯盟行銷連結")).toHaveCount(0);
   await page.goto("/guide/ezway/vi/");
   await expect(page.locator("h1")).toContainText("EZ WAY");
+  await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
   await expect(page.getByText("vui lòng liên hệ tổng đài chính thức").first()).toBeVisible();
-  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
+  await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(0);
   await expect(page.getByText("Một số liên kết sản phẩm trên trang web này là liên kết tiếp thị liên kết")).toHaveCount(0);
   await expect(page.locator('link[rel="alternate"][hreflang="zh-Hant"]')).toHaveAttribute("href", /\/guide\/ezway\/zh\/$/);
   await expect(page.locator('link[rel="alternate"][hreflang="th"]')).toHaveAttribute("href", /\/guide\/ezway\/th\/$/);
@@ -131,11 +134,10 @@ test("removed go page is gone and translated review articles stay noindex", asyn
     await expect(page.locator("#step-04 + .tip")).toContainText("2099-12-31");
     await expect(page.locator("#step-11 + .tip")).toContainText("通訊門號");
     await expect(page.locator("#stage3 img").first()).toBeVisible();
-    await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(1);
-    await expect(page.locator('a[data-affiliate="ezway-card-reader-001"]')).toHaveAttribute("rel", "sponsored nofollow noopener");
+    await expect(page.locator('a[href="https://s.shopee.tw/5LEcXtMqcL"]')).toHaveCount(0);
     await expect(page.locator('a[href="https://lin.ee/Z81XgjRe"]').first()).toBeVisible();
-    await expect(page.getByText("NT$350").first()).toBeVisible();
-    await expect(page.getByText("NT$300").first()).toBeVisible();
+    await expect(page.getByText("NT$350")).toHaveCount(0);
+    await expect(page.getByText("NT$300")).toHaveCount(0);
     await expect(page.locator(".line-discount a[href='https://lin.ee/Z81XgjRe']")).toBeVisible();
     await expect(page.getByText(/NT\$500|NT\$450|NT\$400/)).toHaveCount(0);
     await expect(page.locator("#sources a").first()).toBeVisible();

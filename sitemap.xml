@@ -140,4 +140,54 @@
     <xhtml:link rel="alternate" hreflang="fil" href="https://crossing-proxy-taiwan.github.io/fil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://crossing-proxy-taiwan.github.io/"/>
   </url>
+  <url>
+    <loc>https://crossing-proxy-taiwan.github.io/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://crossing-proxy-taiwan.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://crossing-proxy-taiwan.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://crossing-proxy-taiwan.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://crossing-proxy-taiwan.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://crossing-proxy-taiwan.github.io/th/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://crossing-proxy-taiwan.github.io/fil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://crossing-proxy-taiwan.github.io/"/>
+  </url>
+  <url>
+    <loc>https://crossing-proxy-taiwan.github.io/guide/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://crossing-proxy-taiwan.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://crossing-proxy-taiwan.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://crossing-proxy-taiwan.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://crossing-proxy-taiwan.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://crossing-proxy-taiwan.github.io/th/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://crossing-proxy-taiwan.github.io/fil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://crossing-proxy-taiwan.github.io/"/>
+  </url>
+  <url>
+    <loc>https://crossing-proxy-taiwan.github.io/guide/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://crossing-proxy-taiwan.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://crossing-proxy-taiwan.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://crossing-proxy-taiwan.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://crossing-proxy-taiwan.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://crossing-proxy-taiwan.github.io/th/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://crossing-proxy-taiwan.github.io/fil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://crossing-proxy-taiwan.github.io/"/>
+  </url>
+  <url>
+    <loc>https://crossing-proxy-taiwan.github.io/guide/ezway/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://crossing-proxy-taiwan.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://crossing-proxy-taiwan.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://crossing-proxy-taiwan.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://crossing-proxy-taiwan.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://crossing-proxy-taiwan.github.io/th/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://crossing-proxy-taiwan.github.io/fil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://crossing-proxy-taiwan.github.io/"/>
+  </url>
+  <url>
+    <loc>https://crossing-proxy-taiwan.github.io/guide/ezway/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://crossing-proxy-taiwan.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://crossing-proxy-taiwan.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://crossing-proxy-taiwan.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://crossing-proxy-taiwan.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://crossing-proxy-taiwan.github.io/th/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://crossing-proxy-taiwan.github.io/fil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://crossing-proxy-taiwan.github.io/"/>
+  </url>
 </urlset>

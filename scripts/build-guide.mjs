@@ -112,18 +112,19 @@ function serviceFactsHtml(lang) {
   const ui = uiAll[lang] || uiAll.en;
   if (site.ezway_service_enabled !== true) return "";
   const price = site.service_price || {};
-  const fill = (template) =>
-    String(template || "")
-      .replaceAll("{one}", String(price.one_person ?? ""))
-      .replaceAll("{discount}", String(price.two_or_more_discount ?? ""))
-      .replaceAll("{group}", String(price.two_or_more ?? ""))
-      .replaceAll("{line}", String(price.line_friend_discount ?? ""));
   const areas = (site.service_areas || []).join(lang === "zh" ? "、" : ", ");
   const pay = (site.service_payment_methods || []).join(lang === "zh" ? "、" : ", ");
   const phone = site.customer_service_phone || "";
-  return `<p>${esc(fill(ui.priceOne))}</p>
-    <p>${esc(fill(ui.priceGroup))}</p>
-    <p class="line-discount">${esc(fill(ui.lineFriendDiscount))} <a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="line-discount" target="_blank" rel="noopener noreferrer">LINE</a></p>
+  const quote = site.service_price_published === true
+    ? ""
+    : `<p class="price-quote">${esc(ui.priceQuote || "私訊報價")}</p>`;
+  const publishedPrices = site.service_price_published === true
+    ? `<p>${esc(String(ui.priceOne || "").replaceAll("{one}", String(price.one_person ?? "")))}</p>
+    <p>${esc(String(ui.priceGroup || "").replaceAll("{discount}", String(price.two_or_more_discount ?? "")).replaceAll("{group}", String(price.two_or_more ?? "")))}</p>
+    <p class="line-discount">${esc(String(ui.lineFriendDiscount || "").replaceAll("{line}", String(price.line_friend_discount ?? "")))} <a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="line-discount" target="_blank" rel="noopener noreferrer">LINE</a></p>`
+    : `<p class="line-discount"><a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="line-discount" target="_blank" rel="noopener noreferrer">LINE</a></p>`;
+  return `${quote}
+    ${publishedPrices}
     <p>${esc(ui.areasLabel)}：${esc(areas)}</p>
     <p>${esc(ui.hoursLabel)}：${esc(site.service_hours || "")}</p>
     <p>${esc(ui.travelLabel)}：${esc(site.service_travel_fee_outside_taipei_metro || "")}</p>
@@ -253,6 +254,8 @@ function configScript(lang, extra) {
     ga4MeasurementId: site.ga4_measurement_id || "",
     copied: ui.copied,
     copyFailed: ui.copyFailed,
+    imageZoom: ui.imageZoom || "",
+    imageClose: ui.imageClose || "",
     ...extra,
   })}</script>
 <script src="/assets/js/guide-track.js" defer></script>
@@ -399,10 +402,10 @@ function renderSection(section) {
       }
       if (block.type === "step") {
         const image = block.image
-          ? `<figure class="article-figure"><img src="${esc(block.image.src)}" alt="${esc(block.image.alt)}"><figcaption>${esc(block.image.caption || "")}</figcaption></figure>`
+          ? `<figure class="article-figure"><button type="button" class="image-zoom" data-zoom-src="${esc(block.image.src)}" data-zoom-alt="${esc(block.image.alt)}"><img src="${esc(block.image.src)}" alt="${esc(block.image.alt)}"></button><figcaption>${esc(block.image.caption || "")}</figcaption></figure>`
           : "";
         const extra = (block.images || [])
-          .map((item) => `<figure class="article-figure"><img src="${esc(item.src)}" alt="${esc(item.alt)}"><figcaption>${esc(item.caption || "")}</figcaption></figure>`)
+          .map((item) => `<figure class="article-figure"><button type="button" class="image-zoom" data-zoom-src="${esc(item.src)}" data-zoom-alt="${esc(item.alt)}"><img src="${esc(item.src)}" alt="${esc(item.alt)}"></button><figcaption>${esc(item.caption || "")}</figcaption></figure>`)
           .join("");
         return `<article class="guide-step" id="step-${esc(block.no)}"><p class="step-no">${esc(block.no)}</p><h3>${esc(block.title)}</h3><p>${esc(block.text)}</p>${image}${extra}</article>`;
       }
@@ -582,7 +585,7 @@ function hubPage(langId, articles, products) {
         .toLowerCase();
       return `<article class="article-card" data-article-card data-category="${esc(article.category)}" data-search="${esc(search)}">
         <p>${esc(ui.categories[article.category] || article.category)}</p>
-        <h3><a href="/guide/${esc(article.slug)}/${langId}/">${esc(article.title)}</a></h3>
+        <h3><a href="/guide/${esc(article.slug)}/${langId}/">${esc(article.hub_title || article.title)}</a></h3>
         <p>${esc(article.description)}</p>
         <p>${esc(ui.updated)} ${esc(article.updated_at || "")}</p>
       </article>`;
@@ -591,7 +594,7 @@ function hubPage(langId, articles, products) {
   const latest = [...langArticles]
     .sort((a, b) => String(b.updated_at || "").localeCompare(String(a.updated_at || "")))
     .slice(0, 5)
-    .map((article) => `<li><a href="/guide/${esc(article.slug)}/${langId}/">${esc(article.title)}</a></li>`)
+    .map((article) => `<li><a href="/guide/${esc(article.slug)}/${langId}/">${esc(article.hub_title || article.title)}</a></li>`)
     .join("");
   const visibleProducts = publicProducts(products).filter((product) =>
     langArticles.some((article) => (article.related_products || []).includes(product.product_id)),
@@ -821,9 +824,9 @@ export function sitemapExtra() {
   ];
   if (articles.length && (site.hub_nav_enabled || site.hub_review_enabled)) {
     urls.push(`${site.website_url}/guide/`);
-    for (const lang of catalog.langs) urls.push(`${site.website_url}/guide/${lang.id}/`);
+    const langs = [...new Set(articles.map((article) => siteLang(article.language)))];
+    for (const lang of langs) urls.push(`${site.website_url}/guide/${lang}/`);
     for (const article of articles) {
-      urls.push(`${site.website_url}/guide/${article.slug}/`);
       urls.push(`${site.website_url}/guide/${article.slug}/${siteLang(article.language)}/`);
     }
   }

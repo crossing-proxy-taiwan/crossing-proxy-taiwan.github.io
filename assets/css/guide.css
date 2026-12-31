@@ -23,6 +23,11 @@
 .article-figure { margin: 0.8rem 0; }
 .article-figure { max-width: 100%; }
 .article-figure img { display: block; width: min(100%, 28rem); max-width: 100%; height: auto; border-radius: 12px; background: white; }
+.image-zoom { display: block; padding: 0; border: 0; background: transparent; cursor: zoom-in; max-width: 100%; }
+.image-lightbox { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 1rem; background: rgba(15, 39, 66, 0.88); }
+.image-lightbox[hidden] { display: none; }
+.image-lightbox img { max-width: 100%; max-height: 86vh; width: auto; height: auto; border-radius: 12px; background: white; }
+.image-lightbox button { position: absolute; top: 0.8rem; right: 0.8rem; }
 .guide-step { background: white; border: 1px solid var(--line); border-radius: var(--radius); padding: 0.9rem 1rem; margin: 0.8rem 0; max-width: 100%; overflow-wrap: anywhere; }
 .guide-step h3 { margin: 0.35rem 0; color: var(--navy); font-size: 1.05rem; }
 .guide-step img { display: block; max-width: 100%; height: auto; }

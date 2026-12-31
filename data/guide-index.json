@@ -1,4 +1,39 @@
 {
-  "generated_at": "2026-12-29",
-  "articles": []
+  "generated_at": "2026-12-31",
+  "articles": [
+    {
+      "article_id": "ezway-zh",
+      "category": "ezway",
+      "language": "zh",
+      "title": "EZ WAY 易利委外籍人士實名認證",
+      "slug": "ezway",
+      "description": "依越境代辦 2026-12-29 中文教學整理：準備清單、手機註冊、健保卡插卡，以及認證後的包裹報關委任。本站不是政府網站。",
+      "keywords": [
+        "EZ WAY 外籍人士實名認證",
+        "外籍人士 EZ WAY 註冊",
+        "EZ WAY 健保卡驗證",
+        "EZ WAY 讀卡機",
+        "EZ WAY 健保卡認證 沒有讀卡機"
+      ],
+      "updated_at": "2026-12-31",
+      "url": "/guide/ezway/zh/"
+    },
+    {
+      "article_id": "ezway-vi",
+      "category": "ezway",
+      "language": "vi",
+      "title": "Xác thực danh tính EZ WAY 易利委 cho người nước ngoài",
+      "slug": "ezway",
+      "description": "Theo hướng dẫn tiếng Trung của Crossing Proxy ngày 29/12/2026: danh sách chuẩn bị, đăng ký trên điện thoại, cắm thẻ BHYT, và ủy quyền khai báo bưu kiện sau khi xác thực. Đây không phải trang của cơ quan nhà nước.",
+      "keywords": [
+        "Cách đăng ký EZ WAY tại Đài Loan",
+        "Xác thực EZ WAY cho người nước ngoài",
+        "Cách xác thực EZ WAY bằng thẻ BHYT",
+        "Không có đầu đọc thẻ EZ WAY",
+        "ez way là gì"
+      ],
+      "updated_at": "2026-12-31",
+      "url": "/guide/ezway/vi/"
+    }
+  ]
 }

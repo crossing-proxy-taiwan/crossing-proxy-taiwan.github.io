@@ -9,9 +9,13 @@
   "homepage_line_official_url": "https://lin.ee/SQbAREU",
   "customer_service_phone": "0923870421",
   "ga4_measurement_id": "",
-  "affiliate_enabled": true,
+  "affiliate_enabled": false,
   "ezway_service_enabled": true,
-  "service_areas": ["雙北", "新竹", "台中"],
+  "service_areas": [
+    "雙北",
+    "新竹",
+    "台中"
+  ],
   "service_price": {
     "currency": "TWD",
     "unit": "per_person",
@@ -23,16 +27,43 @@
   "service_travel_fee_outside_taipei_metro": "請洽客服",
   "service_hours": "預約制",
   "service_no_charge_if_verification_fails": true,
-  "service_payment_methods": ["現金", "銀行轉帳", "LINE Pay", "USDT"],
-  "supported_languages": ["zh-tw", "vi", "th", "en", "id"],
-  "hub_nav_enabled": false,
+  "service_payment_methods": [
+    "現金",
+    "銀行轉帳",
+    "LINE Pay",
+    "USDT"
+  ],
+  "supported_languages": [
+    "zh-tw",
+    "vi",
+    "th",
+    "en",
+    "id"
+  ],
+  "hub_nav_enabled": true,
   "hub_review_enabled": false,
-  "hub_updated_at": "2026-12-29",
+  "hub_updated_at": "2026-12-31",
   "socials": [
-    { "id": "facebook", "url": "https://www.facebook.com/profile.php?id=61595889143256" },
-    { "id": "instagram", "url": "https://www.instagram.com/crossing_proxy/" },
-    { "id": "tiktok", "url": "https://www.tiktok.com/@crossingproxy" },
-    { "id": "threads", "url": "https://www.threads.com/@crossing_proxy" },
-    { "id": "youtube", "url": "https://www.youtube.com/channel/UCC0W0egZj1RLAWIOV0upZcA" }
-  ]
+    {
+      "id": "facebook",
+      "url": "https://www.facebook.com/profile.php?id=61595889143256"
+    },
+    {
+      "id": "instagram",
+      "url": "https://www.instagram.com/crossing_proxy/"
+    },
+    {
+      "id": "tiktok",
+      "url": "https://www.tiktok.com/@crossingproxy"
+    },
+    {
+      "id": "threads",
+      "url": "https://www.threads.com/@crossing_proxy"
+    },
+    {
+      "id": "youtube",
+      "url": "https://www.youtube.com/channel/UCC0W0egZj1RLAWIOV0upZcA"
+    }
+  ],
+  "service_price_published": false
 }

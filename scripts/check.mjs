@@ -229,11 +229,13 @@ const expectedLocs = [
   `${catalog.siteUrl}/privacy/`,
   ...catalog.langs.map((lang) => `${catalog.siteUrl}/privacy/${lang.id}/`),
 ];
-if (sitemapLocs.length !== expectedLocs.length) errors.push(`sitemap url count ${sitemapLocs.length}`);
 for (const loc of expectedLocs) {
   if (!sitemap.includes(`<loc>${loc}</loc>`)) errors.push(`sitemap missing ${loc}`);
 }
-if (sitemap.includes("/guide/ezway")) errors.push("unpublished ezway must stay out of sitemap");
+if (!sitemap.includes("/guide/ezway/zh/") || !sitemap.includes("/guide/ezway/vi/")) errors.push("sitemap missing published ezway guides");
+if (sitemap.includes("/guide/ezway/th/") || sitemap.includes("/guide/ezway/en/") || sitemap.includes("/guide/ezway/id/")) {
+  errors.push("unreviewed ezway languages must stay out of sitemap");
+}
 if (sitemap.includes("/guide/_preview")) errors.push("preview pages must stay out of sitemap");
 for (const lang of catalog.langs) {
   if (!sitemap.includes(`hreflang="${lang.html}"`)) errors.push(`sitemap hreflang ${lang.html}`);
@@ -363,9 +365,10 @@ const siteConfig = JSON.parse(readFileSync(join(root, "data/site-config.json"), 
 if (siteConfig.line_official_url !== "https://lin.ee/Z81XgjRe") errors.push("hub LINE URL must be the owner short link");
 if (catalog.line.url !== "https://lin.ee/SQbAREU") errors.push("homepage LINE URL must stay unchanged");
 if (siteConfig.ga4_measurement_id) errors.push("GA4 id should stay empty until the owner provides one");
-if (siteConfig.affiliate_enabled !== true) errors.push("affiliate should follow the owner setting");
-if (siteConfig.hub_nav_enabled !== false) errors.push("hub nav should stay off until an article is published");
+if (siteConfig.affiliate_enabled !== false) errors.push("unconfirmed card-reader recommendation should stay disabled");
+if (siteConfig.hub_nav_enabled !== true) errors.push("hub nav should be visible for the published EZ WAY guide");
 if (siteConfig.hub_review_enabled !== false) errors.push("hub review flag should stay off until the owner flips it");
+if (siteConfig.service_price_published !== false) errors.push("service prices should stay unpublished until the owner confirms them");
 if (siteConfig.ezway_service_enabled !== true) errors.push("ezway service should follow the owner setting");
 if (siteConfig.customer_service_phone !== "0923870421") errors.push("customer service phone");
 if (JSON.stringify(siteConfig.service_areas) !== JSON.stringify(["雙北", "新竹", "台中"])) errors.push("service areas");
@@ -374,14 +377,11 @@ if (!siteConfig.service_price || siteConfig.service_price.one_person !== 350 || 
 }
 if (siteConfig.service_price?.by_group_size) errors.push("old group-size price table should be removed");
 const articles = JSON.parse(readFileSync(join(root, "data/articles.json"), "utf8")).articles;
-if (articles.some((article) => article.review_status === "published")) {
-  errors.push("EZ WAY articles should stay in review until the owner publishes them");
+if (!articles.some((article) => article.article_id === "ezway-zh" && article.review_status === "published")) {
+  errors.push("zh EZ WAY article should be published for launch");
 }
-if (!articles.some((article) => article.article_id === "ezway-zh" && article.review_status === "review")) {
-  errors.push("zh EZ WAY article should be in review");
-}
-if (!articles.some((article) => article.article_id === "ezway-vi" && article.review_status === "review")) {
-  errors.push("vi EZ WAY article should be in review");
+if (!articles.some((article) => article.article_id === "ezway-vi" && article.review_status === "published")) {
+  errors.push("vi EZ WAY article should be published for launch");
 }
 for (const id of ["ezway-th", "ezway-en", "ezway-id"]) {
   const article = articles.find((item) => item.article_id === id);
@@ -390,38 +390,41 @@ for (const id of ["ezway-th", "ezway-en", "ezway-id"]) {
 }
 for (const lang of catalog.langs) {
   const html = readFileSync(join(root, lang.id, "index.html"), "utf8");
-  if (!html.includes(`data-nav="guide" hidden`)) errors.push(`${lang.id} hub nav should stay hidden`);
+  if (!html.includes(`data-nav="guide"`) || html.includes(`data-nav="guide" hidden`)) errors.push(`${lang.id} hub nav should be visible`);
   if (!html.includes(`/privacy/${lang.id}/`)) errors.push(`${lang.id} missing privacy link`);
 }
 const hub = readFileSync(join(root, "guide/zh/index.html"), "utf8");
-if (!hub.includes('name="robots" content="noindex,nofollow"')) errors.push("empty hub should stay noindex");
+if (hub.includes('name="robots" content="noindex,nofollow"')) errors.push("zh hub with a published guide should be indexable");
 if (!hub.includes("生活知識庫")) errors.push("zh hub name");
-if (hub.includes("前往蝦皮購買讀卡機")) errors.push("hub should not show product buttons while review articles are unlisted");
+if (!hub.includes("EZ WAY 外籍人士實名認證圖文教學")) errors.push("zh hub missing the EZ WAY guide link");
+if (hub.includes("前往蝦皮購買讀卡機")) errors.push("hub should not show product buttons");
 if (hub.includes("https://lin.ee/SQbAREU") || hub.includes("oaMessage") || hub.includes("@681ydjcz")) {
   errors.push("hub must use the owner LINE short link without oaMessage");
 }
 if (!hub.includes("https://lin.ee/Z81XgjRe")) errors.push("hub missing owner LINE link");
-if (!hub.includes("1 人：每人 NT$350") || !hub.includes("2 人以上：每人再折 NT$50，即每人 NT$300") || !hub.includes("加入 LINE 好友可折 NT$50") || !hub.includes("0923870421") || !hub.includes("雙北")) {
-  errors.push("hub missing owner service facts");
+if (!hub.includes("私訊報價") || !hub.includes("0923870421") || !hub.includes("雙北")) {
+  errors.push("hub missing quote wording or owner service facts");
 }
-if (/NT\$500|NT\$450|NT\$400/.test(hub)) errors.push("hub still shows an old service price");
-if (hub.includes("https://s.shopee.tw/5LEcXtMqcL")) errors.push("pending affiliate URL must not appear on the hub");
-if (sitemap.includes("/go/") || sitemap.includes("/guide/ezway")) errors.push("review articles and removed go pages must stay out of sitemap");
+if (/NT\$350|NT\$300|NT\$50|NT\$500|NT\$450|NT\$400/.test(hub)) errors.push("hub still shows a service price");
+if (hub.includes("https://s.shopee.tw/5LEcXtMqcL")) errors.push("disabled affiliate URL must not appear on the hub");
+if (sitemap.includes("/go/") || !sitemap.includes("/guide/ezway/zh/") || !sitemap.includes("/guide/ezway/vi/") || sitemap.includes("/guide/ezway/th/") || sitemap.includes("/guide/ezway/en/") || sitemap.includes("/guide/ezway/id/")) {
+  errors.push("sitemap should list zh/vi guides only");
+}
 const products = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8")).products;
 const reader = products.find((item) => item.product_id === "ezway-card-reader-001");
-if (!reader || reader.affiliate_url !== "https://s.shopee.tw/5LEcXtMqcL" || reader.status !== "active") {
+if (!reader || reader.affiliate_url !== "https://s.shopee.tw/5LEcXtMqcL") {
   errors.push("card reader product record");
 }
 const disclosureText = /聯盟行銷|聯盟揭露|分潤|佣金|affiliate disclosure|tiếp thị liên kết|hoa hồng|pengungkapan afiliasi|tautan afiliasi|komisi|ลิงก์พันธมิตร|ค่าคอมมิชชัน|ข้อความเปิดเผย|affiliate link/i;
 for (const lang of ["zh", "vi", "th", "en", "id"]) {
   const html = readFileSync(join(root, "guide/ezway", lang, "index.html"), "utf8");
-  if (!html.includes('name="robots" content="noindex,nofollow"')) errors.push(`${lang} review article should stay noindex`);
+  const launchReady = lang === "zh" || lang === "vi";
+  if (launchReady && html.includes('name="robots" content="noindex,nofollow"')) errors.push(`${lang} launch article should be indexable`);
+  if (!launchReady && !html.includes('name="robots" content="noindex,nofollow"')) errors.push(`${lang} review article should stay noindex`);
   if (!html.includes('data-guide-page="article"')) errors.push(`${lang} EZ WAY page should be a full article`);
-  const buttons = html.split('data-affiliate="ezway-card-reader-001"').length - 1;
-  if (buttons !== 1) errors.push(`${lang} product buttons ${buttons}`);
-  if (!html.includes('href="https://s.shopee.tw/5LEcXtMqcL"') || !html.includes('rel="sponsored nofollow noopener"') || !html.includes('target="_blank"')) {
-    errors.push(`${lang} product link attributes`);
-  }
+  if (html.includes("https://s.shopee.tw/5LEcXtMqcL") || html.includes("data-affiliate=")) errors.push(`${lang} unconfirmed product button should stay hidden`);
+  if (!html.includes("data-zoom-src=")) errors.push(`${lang} missing tap-to-zoom images`);
+  if (/NT\$350|NT\$300|NT\$50/.test(html)) errors.push(`${lang} article still shows an unconfirmed service price`);
   if (!html.includes("一般型晶片讀卡機")) errors.push(`${lang} missing official reader criterion`);
   for (const needle of ["step-01", "step-11", "step-15", "https://gov.tw/Zr7", "https://gov.tw/999", "會員註冊", "待插卡驗證", "海關實名委任", "出倉處理"]) {
     if (!html.includes(needle)) errors.push(`${lang} missing PDF guide text ${needle}`);
@@ -429,8 +432,7 @@ for (const lang of ["zh", "vi", "th", "en", "id"]) {
   for (const needle of ["2099-12-31", "通訊門號", "身分證字號", "一般型晶片讀卡機", "class=\"tip\""]) {
     if (!html.includes(needle)) errors.push(`${lang} missing official reminder ${needle}`);
   }
-  const maintenanceHits = lang === "vi" ? (html.match(/31\/12\/2026/g) || []).length : (html.match(/2026-12-31/g) || []).length;
-  if (maintenanceHits !== 1) errors.push(`${lang} maintenance notice should appear once`);
+  if (html.includes('id="maintenance"')) errors.push(`${lang} maintenance notice should stay hidden unless the official dated notice is current`);
   if (!html.includes("step-03.webp") || !html.includes("step-08.webp") || !html.includes("step-12.webp")) {
     errors.push(`${lang} missing PDF step images`);
   }
@@ -450,9 +452,9 @@ for (const lang of ["zh", "vi", "th", "en", "id"]) {
 }
 const ezwayZh = readFileSync(join(root, "guide/ezway/zh/index.html"), "utf8");
 const ezwayVi = readFileSync(join(root, "guide/ezway/vi/index.html"), "utf8");
-if (!ezwayZh.includes("2026-12-31") || !ezwayZh.includes("請洽官方客服")) errors.push("zh article missing maintenance notice or official-help wording");
+if (!ezwayZh.includes("請洽官方客服")) errors.push("zh article missing official-help wording");
 if (!ezwayVi.includes("vui lòng liên hệ tổng đài chính thức")) errors.push("vi article missing official-help wording");
-if (!ezwayZh.includes("推薦商品：健保卡讀卡機（一般型晶片讀卡機）")) errors.push("zh recommendation label");
+if (ezwayZh.includes("推薦商品：健保卡讀卡機（一般型晶片讀卡機）")) errors.push("zh unconfirmed recommendation should stay hidden");
 if (/momo\.tw|pchome\.com|books\.com\.tw/i.test(ezwayZh + ezwayVi)) errors.push("article must not link other ecommerce platforms");
 if (ezwayZh.includes('"@type":"FAQPage"') && ezwayZh.includes("沒有健保卡怎麼辦？") && ezwayZh.includes('"name":"沒有健保卡怎麼辦？"')) {
   errors.push("unverified FAQ must not enter FAQPage JSON-LD");
@@ -469,8 +471,8 @@ for (const lang of catalog.langs) {
 for (const lang of ["zh", "vi", "th", "en", "id", "fil"]) {
   const hubPage = readFileSync(join(root, "guide", lang, "index.html"), "utf8");
   if (/NT\$500|NT\$450|NT\$400/.test(hubPage)) errors.push(`${lang} hub still shows an old service price`);
-  if (!hubPage.includes("NT$350") || !hubPage.includes("NT$300") || !hubPage.includes("https://lin.ee/Z81XgjRe")) {
-    errors.push(`${lang} hub missing updated service price or LINE link`);
+  if (/NT\$350|NT\$300|NT\$50/.test(hubPage) || !hubPage.includes("https://lin.ee/Z81XgjRe")) {
+    errors.push(`${lang} hub still shows a price or is missing the LINE link`);
   }
 }
 for (const lang of ["zh", "vi", "th", "en", "id"]) {

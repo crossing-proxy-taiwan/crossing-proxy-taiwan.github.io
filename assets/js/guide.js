@@ -110,6 +110,34 @@
     });
   });
 
+  const zoomButtons = [...document.querySelectorAll("[data-zoom-src]")];
+  if (zoomButtons.length) {
+    const lightbox = document.createElement("div");
+    lightbox.className = "image-lightbox";
+    lightbox.hidden = true;
+    lightbox.innerHTML = `<button type="button" class="button button-quiet" data-zoom-close>${config.imageClose || "Close"}</button><img alt="">`;
+    document.body.append(lightbox);
+    const zoomImage = lightbox.querySelector("img");
+    const closeZoom = () => {
+      lightbox.hidden = true;
+      zoomImage.removeAttribute("src");
+    };
+    zoomButtons.forEach((button) => {
+      button.setAttribute("aria-label", config.imageZoom || button.querySelector("img")?.alt || "");
+      button.addEventListener("click", () => {
+        zoomImage.src = button.dataset.zoomSrc || "";
+        zoomImage.alt = button.dataset.zoomAlt || "";
+        lightbox.hidden = false;
+      });
+    });
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox || event.target.closest("[data-zoom-close]")) closeZoom();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !lightbox.hidden) closeZoom();
+    });
+  }
+
   const copyButton = document.getElementById("copy-booking");
   const copyField = document.getElementById("booking-message");
   const copyStatus = document.getElementById("copy-status");
