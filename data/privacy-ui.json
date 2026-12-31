@@ -1,0 +1,146 @@
+{
+  "zh": {
+    "title": "隱私與非官方聲明｜越境代辦",
+    "description": "越境代辦網站如何處理瀏覽資料，以及本站不是政府機關的說明。本頁只寫目前已確認的事實。",
+    "h1": "隱私與非官方聲明",
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "h2": "這不是政府網站",
+        "p": "本站由越境代辦 CROSSING PROXY 經營，不是政府機關網站，也不使用政府標誌。教學若提到政府流程，仍以主管機關最新公告為準。"
+      },
+      {
+        "h2": "我們不在網站收集證件資料",
+        "p": "本站不要求、也不提供上傳欄位來收集身分證、居留證、健保卡影像、一次性密碼或帳號密碼。初步詢問請不要把這些資料貼到公開網址。"
+      },
+      {
+        "h2": "瀏覽統計",
+        "p": "既有語言頁在 GoatCounter 網站代碼有效時會載入該工具。代碼留空時不會載入。本站目前沒有 Google Analytics 評估 ID，因此不會載入 GA4。知識庫頁的事件追蹤也只在日後填入評估 ID 後才會送出。"
+      },
+      {
+        "h2": "服務費用與地區",
+        "p": "到府協助費用：單人 NT$350，兩人以上每人 NT$300，加 LINE 好友折 NT$50。顧客自行輸入密碼與 OTP。我們不收取身分證或健保卡照片。"
+      }
+    ]
+  },
+  "vi": {
+    "title": "Quyền riêng tư và tuyên bố không thuộc nhà nước｜CROSSING PROXY",
+    "description": "Cách trang CROSSING PROXY xử lý dữ liệu xem trang và tư cách không thuộc nhà nước. Trang này chỉ ghi sự việc đã xác nhận.",
+    "h1": "Quyền riêng tư và tuyên bố không thuộc nhà nước",
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "h2": "Đây không phải trang của nhà nước",
+        "p": "Trang này do CROSSING PROXY vận hành, không phải cơ quan nhà nước và không dùng biểu trưng chính phủ. Nếu bài viết nhắc quy trình nhà nước, hãy theo thông báo mới nhất của cơ quan có thẩm quyền."
+      },
+      {
+        "h2": "Chúng tôi không thu giấy tờ trên trang",
+        "p": "Trang không yêu cầu và không có ô tải lên để lấy ảnh căn cước, thẻ cư trú, thẻ bảo hiểm y tế, mã OTP hay mật khẩu. Đừng dán các dữ liệu đó lên địa chỉ công khai."
+      },
+      {
+        "h2": "Thống kê xem trang",
+        "p": "Các trang ngôn ngữ hiện có sẽ tải GoatCounter khi mã trang hợp lệ. Nếu để trống thì không tải. Hiện chưa có mã Google Analytics nên không tải GA4. Sự kiện trên cẩm nang cũng chỉ gửi khi sau này có mã đo lường."
+      },
+      {
+        "h2": "Phí và khu vực dịch vụ",
+        "p": "Phí hỗ trợ tận nhà: Một người NT$350, từ hai người trở lên mỗi người NT$300, kết bạn LINE giảm NT$50. Khách tự nhập mật khẩu và OTP. Chúng tôi không lấy ảnh căn cước hoặc thẻ bảo hiểm y tế."
+      }
+    ]
+  },
+  "en": {
+    "title": "Privacy and non-government notice｜CROSSING PROXY",
+    "description": "How the CROSSING PROXY site handles visit data and its non-government status. This page only states confirmed facts.",
+    "h1": "Privacy and non-government notice",
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "h2": "This is not a government website",
+        "p": "CROSSING PROXY runs this site. It is not a government website and it does not use government logos. If a guide mentions a government process, follow the latest notice from the authority in charge."
+      },
+      {
+        "h2": "We do not collect ID data on this site",
+        "p": "The site does not ask for, and does not provide an upload field for, ID cards, ARC cards, NHI card images, one-time passwords, or account passwords. Do not paste that data into a public URL."
+      },
+      {
+        "h2": "Visit statistics",
+        "p": "Existing language pages load GoatCounter when the site code is valid. An empty code loads nothing. There is no Google Analytics measurement ID, so GA4 is not loaded. Guide events are sent only if a measurement ID is added later."
+      },
+      {
+        "h2": "Fees and service areas",
+        "p": "On-site help fee: One person NT$350, two or more people NT$300 each, add LINE as a friend for NT$50 off. The customer types their own password and OTP. We never take ID or NHI card photos."
+      }
+    ]
+  },
+  "id": {
+    "title": "Privasi dan pernyataan non-pemerintah｜CROSSING PROXY",
+    "description": "Cara situs CROSSING PROXY menangani data kunjungan dan status non-pemerintah. Halaman ini hanya menulis fakta yang sudah dikonfirmasi.",
+    "h1": "Privasi dan pernyataan non-pemerintah",
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "h2": "Ini bukan situs pemerintah",
+        "p": "Situs ini dijalankan CROSSING PROXY. Ini bukan situs pemerintah dan tidak memakai logo pemerintah. Jika panduan menyebut proses pemerintah, ikuti pengumuman terbaru dari otoritas terkait."
+      },
+      {
+        "h2": "Kami tidak mengumpulkan data identitas di situs ini",
+        "p": "Situs tidak meminta dan tidak menyediakan unggahan untuk KTP, kartu ARC, gambar kartu asuransi kesehatan, kode OTP, atau kata sandi. Jangan menempel data itu ke URL publik."
+      },
+      {
+        "h2": "Statistik kunjungan",
+        "p": "Halaman bahasa yang ada memuat GoatCounter jika kode situs valid. Kode kosong tidak memuat apa pun. Belum ada ID pengukuran Google Analytics, jadi GA4 tidak dimuat. Peristiwa panduan hanya dikirim jika ID itu ditambahkan nanti."
+      },
+      {
+        "h2": "Biaya dan wilayah layanan",
+        "p": "Biaya bantuan di tempat: Satu orang NT$350, dua orang atau lebih masing-masing NT$300, tambah teman LINE potongan NT$50. Pelanggan mengetik sendiri kata sandi dan OTP. Kami tidak mengambil foto KTP atau kartu asuransi kesehatan."
+      }
+    ]
+  },
+  "th": {
+    "title": "ความเป็นส่วนตัวและการแจ้งว่าไม่ใช่หน่วยงานรัฐ｜CROSSING PROXY",
+    "description": "เว็บ CROSSING PROXY จัดการข้อมูลการเข้าชม และสถานะที่ไม่ใช่หน่วยงานรัฐอย่างไร หน้านี้เขียนเฉพาะข้อเท็จจริงที่ยืนยันแล้ว",
+    "h1": "ความเป็นส่วนตัวและการแจ้งว่าไม่ใช่หน่วยงานรัฐ",
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "h2": "เว็บนี้ไม่ใช่เว็บหน่วยงานรัฐ",
+        "p": "เว็บนี้ดำเนินการโดย CROSSING PROXY ไม่ใช่หน่วยงานรัฐ และไม่ใช้ตราสัญลักษณ์ของรัฐ หากคู่มือกล่าวถึงขั้นตอนของรัฐ ให้ยึดประกาศล่าสุดของหน่วยงานที่เกี่ยวข้อง"
+      },
+      {
+        "h2": "เราไม่เก็บข้อมูลบัตรบนเว็บนี้",
+        "p": "เว็บไม่ขอและไม่มีช่องอัปโหลดสำหรับบัตรประชาชน บัตร ARC ภาพบัตรประกันสุขภาพ รหัส OTP หรือรหัสผ่าน อย่าวางข้อมูลเหล่านี้ในที่อยู่สาธารณะ"
+      },
+      {
+        "h2": "สถิติการเข้าชม",
+        "p": "หน้าภาษาที่มีอยู่จะโหลด GoatCounter เมื่อรหัสเว็บใช้ได้ หากรหัสว่างจะไม่โหลด ขณะนี้ยังไม่มีรหัส Google Analytics จึงไม่โหลด GA4 เหตุการณ์ในคู่มือจะส่งก็ต่อเมื่อใส่รหัสวัดผลในภายหลัง"
+      },
+      {
+        "h2": "ค่าบริการและพื้นที่",
+        "p": "ค่าช่วยถึงที่: คนเดียว NT$350 สองคนขึ้นไปคนละ NT$300 เพิ่มเพื่อน LINE ลด NT$50 ลูกค้ากรอกรหัสผ่านและ OTP เอง เราไม่รับรูปบัตรประชาชนหรือบัตรประกันสุขภาพ"
+      }
+    ]
+  },
+  "fil": {
+    "title": "Privacy at pahayag na hindi gobyerno｜CROSSING PROXY",
+    "description": "Paano hinahawakan ng site ng CROSSING PROXY ang datos ng pagbisita at katayuang hindi gobyerno. Mga kumpirmadong katotohanan lang ang nakasulat dito.",
+    "h1": "Privacy at pahayag na hindi gobyerno",
+    "updated": "2026-12-29",
+    "sections": [
+      {
+        "h2": "Hindi ito website ng gobyerno",
+        "p": "Pinapatakbo ng CROSSING PROXY ang site na ito. Hindi ito website ng gobyerno at hindi gumagamit ng logo ng gobyerno. Kung may gabay na banggit sa proseso ng gobyerno, sundin ang pinakabagong abiso ng kinauukulang ahensya."
+      },
+      {
+        "h2": "Hindi kami kumukuha ng ID data sa site na ito",
+        "p": "Hindi humihingi ang site, at walang upload field, para sa ID, ARC, larawan ng NHI card, OTP, o password. Huwag idikit ang datos na iyon sa pampublikong URL."
+      },
+      {
+        "h2": "Estadistika ng pagbisita",
+        "p": "Ilo-load ng umiiral na language page ang GoatCounter kapag valid ang site code. Kapag blangko, walang ilo-load. Walang Google Analytics measurement ID, kaya hindi ilo-load ang GA4. Ipapadala lang ang guide event kung may ID sa hinaharap."
+      },
+      {
+        "h2": "Bayad at lugar ng serbisyo",
+        "p": "Bayad sa tulong sa bahay: Isang tao NT$350, dalawa o higit pa NT$300 bawat isa, mag-add ng LINE friend para sa NT$50 off. Ang customer ang magta-type ng password at OTP. Hindi kami kukuha ng larawan ng ID o NHI card."
+      }
+    ]
+  }
+}

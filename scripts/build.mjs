@@ -1,5 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { spawnSync } from "node:child_process";
+import { hubNavVisible, sitemapExtra } from "./build-guide.mjs";
 
 const root = join(import.meta.dirname, "..");
 const catalog = JSON.parse(readFileSync(join(root, "data/catalog.json"), "utf8"));
@@ -120,7 +122,7 @@ const skipText = {
   fil: "Lumaktaw sa pangunahing nilalaman",
 };
 
-function nav(ui) {
+function nav(ui, langId) {
   const items = [
     ["services", "services"],
     ["steps", "steps"],
@@ -128,6 +130,7 @@ function nav(ui) {
     ["about", "about"],
     ["faq", "faq"],
   ];
+  const hubHidden = hubNavVisible() ? "" : " hidden";
   return `<nav class="nav" aria-label="${esc(ui.primaryNav.menu)}">
     ${items
       .map(([key, id]) => {
@@ -135,6 +138,7 @@ function nav(ui) {
         return `<a href="#${id}" data-nav="${id}"${hidden}>${esc(ui.primaryNav[key])}</a>`;
       })
       .join("")}
+    <a href="/guide/${esc(langId)}/" data-nav="guide"${hubHidden}>${esc(ui.primaryNav.guide)}</a>
   </nav>`;
 }
 
@@ -375,7 +379,9 @@ ${alternates}
 <meta property="og:title" content="${esc(ui.metaTitle)}">
 <meta property="og:description" content="${esc(ui.metaDescription)}">
 <meta property="og:url" content="${canonical}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="${catalog.siteUrl}/assets/images/og-share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${catalog.siteUrl}/assets/images/og-share.png">
 <meta name="theme-color" content="#0F2742">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/css/site.css">
@@ -406,7 +412,7 @@ try {
   </a>
   <button type="button" class="fold-button" aria-expanded="false" aria-controls="menu"><span></span><span class="visually-hidden">${esc(ui.primaryNav.menu)}</span></button>
   <div id="menu" class="menu">
-    ${nav(ui)}
+    ${nav(ui, lang.id)}
     <div class="tools">
       ${langMenu(lang.id, ui)}
       <a class="line-link" href="${esc(catalog.line.url)}" data-channel="line" target="_blank" rel="noopener noreferrer">LINE ${esc(catalog.line.id)}</a>
@@ -523,6 +529,7 @@ try {
   <p class="fine">${lang.id === "zh" ? `${esc(catalog.brand.zh)} · ${esc(catalog.brand.en)}` : esc(catalog.brand.en)} · ${esc(catalog.tagline)}</p>
   <p class="fine">CROSSING PROXY WEBSITE V2.0</p>
   <p class="fine">${esc(ui.footerNote)}</p>
+  <p class="fine"><a href="/privacy/${esc(lang.id)}/">${esc(ui.privacyLink)}</a></p>
 </footer>
 <a class="float-line button button-line" href="${esc(catalog.line.url)}" data-channel="line" target="_blank" rel="noopener noreferrer">${esc(ui.floatLabel)}</a>
 <div class="mobile-bar">
@@ -642,7 +649,7 @@ const alternates = [
   ),
   `    <xhtml:link rel="alternate" hreflang="x-default" href="${catalog.siteUrl}/"/>`,
 ].join("\n");
-const urls = [catalog.siteUrl + "/", ...catalog.langs.map((lang) => `${catalog.siteUrl}/${lang.id}/`)];
+const urls = [catalog.siteUrl + "/", ...catalog.langs.map((lang) => `${catalog.siteUrl}/${lang.id}/`), ...sitemapExtra()];
 writeFileSync(
   join(root, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls
@@ -651,11 +658,14 @@ writeFileSync(
 );
 writeFileSync(
   join(root, "robots.txt"),
-  `User-agent: *\nAllow: /\nDisallow: /docs/plans/\n\nSitemap: ${catalog.siteUrl}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\nDisallow: /docs/plans/\nDisallow: /guide/_preview/\nDisallow: /tests/\n\nSitemap: ${catalog.siteUrl}/sitemap.xml\n`,
 );
 writeFileSync(
   join(root, "favicon.svg"),
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0F2742"/><text x="16" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#C5A572">CP</text></svg>\n`,
 );
+
+const guideBuild = spawnSync(process.execPath, [join(root, "scripts/build-guide.mjs")], { stdio: "inherit" });
+if (guideBuild.status !== 0) process.exit(guideBuild.status || 1);
 
 console.log(`Built CROSSING PROXY WEBSITE V2.0: ${catalog.langs.length} language pages plus the language gate.`);

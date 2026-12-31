@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
+    "build:preview": "node scripts/build-guide.mjs --preview",
     "check": "node scripts/check.mjs",
     "test:e2e": "playwright test"
   },

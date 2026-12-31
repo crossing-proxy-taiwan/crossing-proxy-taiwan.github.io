@@ -1,0 +1,69 @@
+{
+  "brand_name": "CROSSING PROXY",
+  "brand_name_zh": "越境代辦",
+  "website_url": "https://crossing-proxy-taiwan.github.io",
+  "default_language": "zh",
+  "default_language_note": "Do not change the live site default. The public homepage remains the language chooser at /. Language pages stay /zh/, /en/, /vi/, /id/, /th/, /fil/. Hub URLs reuse those same ids. zh-tw in supported_languages maps to the existing zh pages.",
+  "line_official_url": "https://lin.ee/Z81XgjRe",
+  "line_official_id": "",
+  "homepage_line_official_url": "https://lin.ee/SQbAREU",
+  "customer_service_phone": "0923870421",
+  "ga4_measurement_id": "",
+  "affiliate_enabled": true,
+  "ezway_service_enabled": true,
+  "service_areas": [
+    "雙北",
+    "新竹",
+    "台中"
+  ],
+  "service_price": {
+    "currency": "TWD",
+    "unit": "per_person",
+    "one_person": 350,
+    "two_or_more_discount": 50,
+    "two_or_more": 300,
+    "line_friend_discount": 50
+  },
+  "service_travel_fee_outside_taipei_metro": "請洽客服",
+  "service_hours": "預約制",
+  "service_no_charge_if_verification_fails": true,
+  "service_payment_methods": [
+    "現金",
+    "銀行轉帳",
+    "LINE Pay",
+    "USDT"
+  ],
+  "supported_languages": [
+    "zh-tw",
+    "vi",
+    "th",
+    "en",
+    "id"
+  ],
+  "hub_nav_enabled": true,
+  "hub_review_enabled": false,
+  "hub_updated_at": "2026-12-31",
+  "socials": [
+    {
+      "id": "facebook",
+      "url": "https://www.facebook.com/profile.php?id=61595889143256"
+    },
+    {
+      "id": "instagram",
+      "url": "https://www.instagram.com/crossing_proxy/"
+    },
+    {
+      "id": "tiktok",
+      "url": "https://www.tiktok.com/@crossingproxy"
+    },
+    {
+      "id": "threads",
+      "url": "https://www.threads.com/@crossing_proxy"
+    },
+    {
+      "id": "youtube",
+      "url": "https://www.youtube.com/channel/UCC0W0egZj1RLAWIOV0upZcA"
+    }
+  ],
+  "service_price_published": true
+}

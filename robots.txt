@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /docs/plans/
+Disallow: /guide/_preview/
+Disallow: /tests/
 
 Sitemap: https://crossing-proxy-taiwan.github.io/sitemap.xml

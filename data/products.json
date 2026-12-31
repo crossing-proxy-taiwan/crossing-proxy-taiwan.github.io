@@ -1,0 +1,30 @@
+{
+  "products": [
+    {
+      "product_id": "ezway-card-reader-001",
+      "category": "ezway",
+      "title_zh": "健保卡讀卡機（一般型晶片讀卡機）",
+      "title_vi": "Đầu đọc thẻ BHYT (đầu đọc thẻ chip loại thông thường)",
+      "title_en": "NHI card reader (standard chip card reader)",
+      "title_th": "เครื่องอ่านบัตรประกันสุขภาพ (เครื่องอ่านบัตรชิปแบบทั่วไป)",
+      "title_id": "Pembaca kartu NHI (pembaca kartu chip standar)",
+      "description_zh": "購買前請確認是一般型晶片讀卡機，並能搭配健保卡元件使用。",
+      "description_vi": "Trước khi mua, hãy xác nhận đây là đầu đọc thẻ chip loại thông thường（一般型晶片讀卡機）và dùng được với thành phần đọc thẻ BHYT.",
+      "description_en": "Before buying, confirm it is a standard chip card reader（一般型晶片讀卡機）that works with the NHI card component.",
+      "description_th": "ก่อนซื้อ ให้ยืนยันว่าเป็นเครื่องอ่านบัตรชิปแบบทั่วไป（一般型晶片讀卡機）และใช้กับส่วนประกอบอ่านบัตรประกันสุขภาพได้",
+      "description_id": "Sebelum membeli, pastikan ini pembaca kartu chip standar（一般型晶片讀卡機）yang dapat dipakai dengan komponen kartu NHI.",
+      "image_url": "",
+      "affiliate_url": "https://s.shopee.tw/5LEcXtMqcL",
+      "compatibility": "一般型晶片讀卡機",
+      "related_articles": [
+        "ezway-zh",
+        "ezway-vi",
+        "ezway-th",
+        "ezway-en",
+        "ezway-id"
+      ],
+      "status": "active",
+      "last_verified": null
+    }
+  ]
+}

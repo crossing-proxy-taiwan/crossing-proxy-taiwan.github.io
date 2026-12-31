@@ -1,0 +1,2497 @@
+{
+  "articles": [
+    {
+      "article_id": "ezway-zh",
+      "category": "ezway",
+      "language": "zh",
+      "title": "EZ WAY 易利委外籍人士實名認證",
+      "slug": "ezway",
+      "description": "依越境代辦 2026-12-29 中文教學整理：準備清單、手機註冊、健保卡插卡，以及認證後的包裹報關委任。本站不是政府網站。",
+      "keywords": [
+        "EZ WAY 外籍人士實名認證",
+        "外籍人士 EZ WAY 註冊",
+        "EZ WAY 健保卡驗證",
+        "EZ WAY 讀卡機",
+        "EZ WAY 健保卡認證 沒有讀卡機"
+      ],
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "queried_at": "2026-12-29",
+      "review_status": "published",
+      "audience": "持有效台灣晶片居留證的外籍人士。",
+      "disclaimer": "本網站為越境代辦經營的非政府網站，與財政部關務署、健保署無關。內容依 2026-12-29 官方資料整理，若官方規定變更，以官方最新公告為準。",
+      "lead": "適用持有效台灣晶片居留證的外籍人士。2026 年 12 月 3 日起：持晶片居留證採簡訊認證的新註冊者，須再完成健保卡實體插卡驗證。原有簡訊認證用戶收到通知後依指示補辦。",
+      "dated_notice": "",
+      "related_products": [
+        "ezway-card-reader-001"
+      ],
+      "related_services": [
+        "ezway-home"
+      ],
+      "related_articles": [
+        "ezway-vi",
+        "ezway-th",
+        "ezway-en",
+        "ezway-id"
+      ],
+      "official_sources": [
+        {
+          "name": "關務署新聞稿：EZ WAY APP 12月3日起擴大實施健保卡實體驗證措施",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=ffcdaf1ecc6141d280a9308a30d18998",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署英文 FAQ：SMS Verification",
+          "url": "https://web.customs.gov.tw/en/singlehtml/1865?cntId=2361043fe07b407c8c490df7a2e8f368",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署新聞稿：114年10月28日起增加實體健保卡驗證",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f5a49b30c5414ee28072cc53df4ce66b",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署：開放持有居留證外籍人士使用",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f8e93dfe1a2d4c9386af48a6975bc211",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "移民署 FAQ：新式統號",
+          "url": "https://www.immigration.gov.tw/5385/12162/238449/240434/",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署常見問題",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署簡介與操作說明",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1471",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署民眾應注意事項",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1149",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署下載連結",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Google Play EZ WAY",
+          "url": "https://play.google.com/store/apps/details?id=com.tradevan.android.forms",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "App Store EZ WAY",
+          "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "實名認證APP版使用手冊 114.10.21",
+          "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "居留證實名認證操作手冊（中文版）",
+          "url": "https://web.customs.gov.tw/download/45461384fba646728446967a13ab71e5",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "MI52 健保卡驗證",
+          "url": "https://portal.sw.nat.gov.tw/APGW/MI52",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "健保卡網路服務註冊",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/mlogin.aspx",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "健保卡網路服務註冊使用說明",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/System/SMC/Document/健保卡網路服務註冊使用說明.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "健保卡網路註冊問答集",
+          "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "讀取健保卡錯誤說明",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/SMC/nhicardDesc.htm",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "關務署全面實施預先委任",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=e507d33802614cc18a49c9a6d73b10b2",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "外籍人士參加健保宣導單張",
+          "url": "https://www.nhi.gov.tw/ch/dl-72723-0ccb796ac8204cb8adb08afe40d99f22-1.pdf",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "preparation": [],
+      "steps": [],
+      "free_help": "請洽官方客服。需要協助？EZ WAY APP：02-7735-2812。關港貿單一窗口：0800-299-889。沒有讀卡機，可借用、詢問圖書館，或至關務署一樓（台北市大同區塔城街 13 號）。沒有健保卡或僅持護照，先詢問客服／報關業者。",
+      "sections": [
+        {
+          "id": "prepare",
+          "title": "準備清單",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "本人居留證",
+                "本人健保卡",
+                "台灣手機門號",
+                "電子郵件信箱",
+                "電腦",
+                "晶片讀卡機"
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "健保署說明：使用「一般型晶片讀卡機」即可。",
+              "links": [
+                {
+                  "label": "健保卡網路註冊問答集",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage1",
+          "title": "第一階段｜手機註冊",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "01",
+              "title": "下載並註冊",
+              "text": "在手機商店搜尋「EZ WAY 易利委」，安裝後開啟，點選「會員註冊」。",
+              "image": {
+                "src": "/assets/images/ezway/step-01.webp",
+                "alt": "EZ WAY 舊版會員註冊畫面，國籍選項包含非中華民國",
+                "caption": "圖片：營養新知（2021 年外籍註冊公開圖）。舊版畫面，實際依 APP 現行選項。"
+              }
+            },
+            {
+              "type": "step",
+              "no": "02",
+              "title": "選擇外籍身分",
+              "text": "選「非中華民國」→「居留證」。越南、泰國、印尼、菲律賓等選「其他國家」，再點「開始」。"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "官方 APP 下載連結",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "左圖為公開的外籍人士註冊舊版畫面。請依目前 APP 選項操作。"
+            },
+            {
+              "type": "step",
+              "no": "03",
+              "title": "拍攝居留證",
+              "text": "分別拍攝居留證正面及反面，避免反光、裁切或遮住文字。確認後點右下角箭頭。使用本人有效證件，確認資料與證件一致。",
+              "image": {
+                "src": "/assets/images/ezway/step-03.webp",
+                "alt": "EZ WAY 舊版拍攝居留證畫面，證件上的照片、姓名與號碼已遮罩",
+                "caption": "圖片：營養新知（2021 年外籍註冊公開圖）。舊版畫面，實際依 APP 現行選項。"
+              }
+            },
+            {
+              "type": "step",
+              "no": "04",
+              "title": "核對個人資料",
+              "text": "核對英文姓名、居留證號、有效期限與出生日期。其他國家居留證中文姓名可不填。往下填寫帳號、密碼、手機門號及電子郵件，其他欄位與同意事項依 APP 指示完成。",
+              "image": {
+                "src": "/assets/images/ezway/step-04.webp",
+                "alt": "EZ WAY 舊版核對個人資料畫面，姓名與證件號碼已遮罩",
+                "caption": "圖片：營養新知（2021 年外籍註冊公開圖）。舊版畫面，實際依 APP 現行選項。"
+              }
+            },
+            {
+              "type": "tip",
+              "text": "永久居留者，居留期限請填 2099-12-31。關務署常見問題寫作「居留證有效日期」。",
+              "links": [
+                {
+                  "label": "關務署常見問題",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "圖中為公開證件樣本。實際欄位可能因 APP 版本而異。"
+            },
+            {
+              "type": "step",
+              "no": "05",
+              "title": "輸入驗證碼",
+              "text": "輸入簡訊驗證碼後按「驗證」。沒有收到簡訊，確認門號後可重新發送。輸入自己的手機收到的驗證碼。",
+              "image": {
+                "src": "/assets/images/ezway/step-05.webp",
+                "alt": "EZ WAY 舊版輸入簡訊驗證碼畫面，門號已遮罩",
+                "caption": "圖片：營養新知（2021 年舊版公開圖）。舊版畫面，實際依 APP 現行選項。"
+              }
+            },
+            {
+              "type": "step",
+              "no": "06",
+              "title": "確認認證狀態",
+              "text": "右圖是舊版「已認證」完成狀態。新註冊者請完成下頁插卡驗證，再回 APP 確認。",
+              "image": {
+                "src": "/assets/images/ezway/step-06.webp",
+                "alt": "EZ WAY 舊版首頁，標示已認證狀態",
+                "caption": "圖片：營養新知（2021 年舊版公開圖）。舊版畫面，實際依 APP 現行選項。"
+              }
+            },
+            {
+              "type": "warn",
+              "text": "簡訊驗證不等於認證完成！若 APP 顯示「待插卡驗證」，請接著使用電腦及健保卡。不要將驗證碼交給他人。"
+            }
+          ]
+        },
+        {
+          "id": "stage2",
+          "title": "第二階段｜健保卡插卡",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "07",
+              "title": "連接讀卡機與健保卡",
+              "text": "將晶片讀卡機接上電腦，再插入本人健保卡。若網站要求安裝讀卡元件，請依官方指示安裝。"
+            },
+            {
+              "type": "step",
+              "no": "08",
+              "title": "開啟健保卡網路服務註冊",
+              "text": "開啟 https://gov.tw/Zr7。初次使用：點「註冊」依網頁指示設定密碼、完成驗證。已註冊：使用原密碼；忘記密碼可點「忘記註冊密碼」。",
+              "image": {
+                "src": "/assets/images/ezway/step-08.webp",
+                "alt": "健保卡網路服務註冊登入頁",
+                "caption": "圖片：使用者提供的健保署實際網頁。介面以官方最新版為準。"
+              },
+              "images": [
+                {
+                  "src": "/assets/images/ezway/step-08-register.webp",
+                  "alt": "健保卡網路服務註冊頁放大，初次使用請點選註冊",
+                  "caption": "圖片：使用者提供的健保署實際網頁。介面以官方最新版為準。"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "外籍人士註冊健保卡網路服務時，需輸入晶片居留證核發日期、居留期限及背面流水號。",
+              "links": [
+                {
+                  "label": "健保卡網路註冊問答集",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "text": "下一步需用健保卡註冊密碼，不是 EZ WAY 登入密碼。"
+            },
+            {
+              "type": "step",
+              "no": "09",
+              "title": "開啟關港貿單一窗口",
+              "text": "開啟 https://gov.tw/999。依序選擇「通關服務」→「免證申辦服務（簡易申辦）」→「一般進口」。",
+              "image": {
+                "src": "/assets/images/ezway/step-09.webp",
+                "alt": "關港貿單一窗口選單，路徑為通關服務、免證申辦服務與一般進口",
+                "caption": "圖片：使用者提供的關港貿單一窗口實際網頁。介面以官方最新版為準。"
+              }
+            },
+            {
+              "type": "step",
+              "no": "10",
+              "title": "選擇 MI52",
+              "text": "點「實名認證平臺健保卡驗證（須插卡）」。也可直接開啟 MI52 驗證服務。",
+              "image": {
+                "src": "/assets/images/ezway/step-10.webp",
+                "alt": "關港貿單一窗口清單中的 MI52 實名認證平臺健保卡驗證",
+                "caption": "圖片：使用者提供的關港貿單一窗口實際網頁。介面以官方最新版為準。"
+              }
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "直接開啟 MI52 驗證服務",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                }
+              ]
+            },
+            {
+              "type": "step",
+              "no": "11",
+              "title": "插卡並完成驗證",
+              "text": "確認 APP 顯示待插卡驗證。插入健保卡，依 MI52 網頁指示，核對手機門號及居留證統一證號，輸入健保卡註冊密碼。完成後回到 APP 查看是否「已認證」。本頁以真實網站選單為圖示，未取得驗證表單截圖。"
+            },
+            {
+              "type": "tip",
+              "text": "MI52 頁面欄位名稱為「通訊門號」「身分證字號」。外籍人士分別填 EZ WAY 註冊的手機門號與居留證統一證號。插卡送出後，關務署審查約 3 個工作天，通過會寄 Email。若 APP 尚未顯示「已認證」，請先等待通知。",
+              "links": [
+                {
+                  "label": "MI52 健保卡驗證",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "實名認證APP版使用手冊",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage3",
+          "title": "第三階段｜包裹報關委任",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "12",
+              "title": "海關實名委任",
+              "text": "收到 APP 委任通知後，開啟「海關實名委任」，選擇尚未回覆的包裹。以下是認證後的共通操作畫面。",
+              "image": {
+                "src": "/assets/images/ezway/step-12.webp",
+                "alt": "EZ WAY 海關實名委任入口，通知中的分號已遮罩",
+                "caption": "圖片：使用者提供的 EZ WAY 共通操作導覽。介面以官方最新版為準。"
+              }
+            },
+            {
+              "type": "step",
+              "no": "13",
+              "title": "核對申報資料",
+              "text": "核對貨物品項、金額與單號。正確才按「申報相符」；有誤或非本人貨物按「申報不符」。",
+              "image": {
+                "src": "/assets/images/ezway/step-13.webp",
+                "alt": "EZ WAY 核對申報資料畫面，報關號碼與分提單號碼已遮罩",
+                "caption": "圖片：使用者提供的 EZ WAY 共通操作導覽。介面以官方最新版為準。"
+              }
+            },
+            {
+              "type": "warn",
+              "text": "每筆包裹仍須依通知核對申報資料；不要代替陌生人確認包裹。遇到申報不符，請聯絡報關業者。"
+            },
+            {
+              "type": "step",
+              "no": "14",
+              "title": "查詢貨物通關進度",
+              "text": "進入「查詢貨物通關進度」。",
+              "image": {
+                "src": "/assets/images/ezway/step-14.webp",
+                "alt": "EZ WAY 查詢貨物通關進度按鈕，單號已遮罩",
+                "caption": "圖片：使用者提供的 EZ WAY 共通操作導覽。介面以官方最新版為準。"
+              }
+            },
+            {
+              "type": "step",
+              "no": "15",
+              "title": "確認處理狀況",
+              "text": "若顯示「出倉處理」，代表清關階段完成，仍須等待物流配送。",
+              "image": {
+                "src": "/assets/images/ezway/step-15.webp",
+                "alt": "EZ WAY 通關進度顯示出倉處理",
+                "caption": "圖片：使用者提供的 EZ WAY 共通操作導覽。介面以官方最新版為準。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "help",
+          "title": "需要協助？",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "請洽官方客服。需要協助？EZ WAY APP：02-7735-2812。關港貿單一窗口：0800-299-889。沒有讀卡機，可借用、詢問圖書館，或至關務署一樓（台北市大同區塔城街 13 號）。沒有健保卡或僅持護照，先詢問客服／報關業者。"
+            },
+            {
+              "type": "p",
+              "text": "資料與圖片來源：關務署 2026 年 12 月插卡驗證新制公告、營養新知 2021 年外籍人士註冊公開圖、健保署與關港貿網頁及共通 APP 圖（使用者提供）。介面以官方最新版為準。"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "沒有健保卡怎麼辦？",
+          "a": "請洽官方客服：EZ WAY 客服 02-7735-2812；關港貿單一窗口 0800-299-889；健保署市話 0800-030-598 或 02-4128-678。 插卡驗證需要本人實體健保卡。沒有健保卡時的替代方式，本次未查到官方說明。",
+          "verified": false
+        },
+        {
+          "q": "沒有讀卡機怎麼辦？",
+          "a": "可向親友借用、利用公立圖書館等提供相關設備的場所，或至關務署 1 樓服務中心（臺北市大同區塔城街 13 號）操作。",
+          "verified": true
+        },
+        {
+          "q": "手機號碼不是本人申請怎麼辦？",
+          "a": "外籍人士本來就屬簡訊認證對象；門號非本人名下者也屬簡訊認證對象。",
+          "verified": true
+        },
+        {
+          "q": "居留證號碼輸入錯誤怎麼辦？",
+          "a": "請洽官方客服：EZ WAY 客服 02-7735-2812；關港貿單一窗口 0800-299-889；健保署市話 0800-030-598 或 02-4128-678。",
+          "verified": false
+        },
+        {
+          "q": "健保卡無法讀取怎麼辦？",
+          "a": "可重新插卡、改插後端 USB、確認驅動程式，必要時更換讀卡機或健保卡。",
+          "verified": true
+        },
+        {
+          "q": "電腦無法安裝驗證元件怎麼辦？",
+          "a": "以管理者權限安裝，安裝後重新開機；元件過舊時移除舊版再安裝；瀏覽器不支援時改用其他瀏覽器。",
+          "verified": true
+        },
+        {
+          "q": "手機收不到簡訊怎麼辦？",
+          "a": "確認門號正確且未阻擋廣告簡訊，再重新發送驗證碼。",
+          "verified": true
+        },
+        {
+          "q": "更換手機號碼怎麼辦？",
+          "a": "請洽官方客服：EZ WAY 客服 02-7735-2812；關港貿單一窗口 0800-299-889；健保署市話 0800-030-598 或 02-4128-678。",
+          "verified": false
+        },
+        {
+          "q": "更換居留證或換成新統一證號怎麼辦？",
+          "a": "官方說明新舊式統號皆可註冊。換證後是否需重新認證：請洽官方客服。",
+          "verified": false
+        },
+        {
+          "q": "已經認證過是否需要重新認證？",
+          "a": "原有簡訊認證用戶會分批收到 APP 推播，依指示補驗證後即可繼續使用。",
+          "verified": true
+        },
+        {
+          "q": "是否有免費借用讀卡機的管道？",
+          "a": "官方提到可向親友借用或到提供設備的場所辦理。可帶回家的免費借用服務：請洽官方客服。",
+          "verified": false
+        },
+        {
+          "q": "是否可以到政府服務據點辦理？",
+          "a": "插卡驗證可至關務署 1 樓服務中心操作；健保卡網路服務註冊可至健保署各地聯合服務中心或聯絡辦公室臨櫃辦理。",
+          "verified": true
+        },
+        {
+          "q": "認證失敗是否影響海外包裹？",
+          "a": "外籍新註冊者須完成驗證才能使用 APP。未經實名認證且沒有委任文件時，海關不受理報關，至補正為止。2026 年 3 月 1 日起全面實施預先委任。仍可依規定使用紙本委任。個別包裹仍以報關業者與海關為準。",
+          "verified": true
+        }
+      ],
+      "hub_title": "EZ WAY 外籍人士實名認證圖文教學"
+    },
+    {
+      "article_id": "ezway-vi",
+      "category": "ezway",
+      "language": "vi",
+      "title": "Xác thực danh tính EZ WAY 易利委 cho người nước ngoài",
+      "slug": "ezway",
+      "description": "Theo hướng dẫn tiếng Trung của Crossing Proxy ngày 29/12/2026: danh sách chuẩn bị, đăng ký trên điện thoại, cắm thẻ BHYT, và ủy quyền khai báo bưu kiện sau khi xác thực. Đây không phải trang của cơ quan nhà nước.",
+      "keywords": [
+        "Cách đăng ký EZ WAY tại Đài Loan",
+        "Xác thực EZ WAY cho người nước ngoài",
+        "Cách xác thực EZ WAY bằng thẻ BHYT",
+        "Không có đầu đọc thẻ EZ WAY",
+        "ez way là gì"
+      ],
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "queried_at": "2026-12-29",
+      "review_status": "published",
+      "audience": "Người nước ngoài có thẻ cư trú gắn chip còn hiệu lực tại Đài Loan.",
+      "disclaimer": "Đây là trang của Crossing Proxy（越境代辦）, không phải trang của cơ quan nhà nước, không liên quan đến Cơ quan Quản lý Hải quan（關務署）hay Cục Bảo hiểm Y tế（健保署）. Nội dung theo thông tin chính thức ngày 29/12/2026; nếu quy định thay đổi, hãy theo thông báo mới nhất.",
+      "lead": "Áp dụng cho người nước ngoài có thẻ cư trú gắn chip còn hiệu lực tại Đài Loan. Từ 3/12/2026: người đăng ký mới dùng thẻ cư trú gắn chip và xác thực bằng SMS còn phải hoàn tất xác minh cắm thẻ BHYT. Người dùng cũ xác thực bằng SMS làm theo hướng dẫn sau khi nhận thông báo.",
+      "dated_notice": "",
+      "related_products": [
+        "ezway-card-reader-001"
+      ],
+      "related_services": [
+        "ezway-home"
+      ],
+      "related_articles": [
+        "ezway-zh",
+        "ezway-th",
+        "ezway-en",
+        "ezway-id"
+      ],
+      "official_sources": [
+        {
+          "name": "Thông báo Hải quan: từ 3/12 mở rộng xác minh cắm thẻ BHYT",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=ffcdaf1ecc6141d280a9308a30d18998",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "FAQ tiếng Anh của Hải quan: SMS Verification",
+          "url": "https://web.customs.gov.tw/en/singlehtml/1865?cntId=2361043fe07b407c8c490df7a2e8f368",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Thông báo Hải quan: từ 28/10/2025 thêm xác minh thẻ BHYT",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f5a49b30c5414ee28072cc53df4ce66b",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: mở cho người nước ngoài có thẻ cư trú",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f8e93dfe1a2d4c9386af48a6975bc211",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "FAQ Sở Di dân: số thống nhất kiểu mới",
+          "url": "https://www.immigration.gov.tw/5385/12162/238449/240434/",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "FAQ Hải quan",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: giới thiệu và hướng dẫn",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1471",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: lưu ý cho người dân",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1149",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: liên kết tải ứng dụng",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Google Play EZ WAY",
+          "url": "https://play.google.com/store/apps/details?id=com.tradevan.android.forms",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "App Store EZ WAY",
+          "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Sổ tay ứng dụng xác thực danh tính 114.10.21",
+          "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Sổ tay thẻ cư trú (tiếng Trung)",
+          "url": "https://web.customs.gov.tw/download/45461384fba646728446967a13ab71e5",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "MI52 xác minh thẻ BHYT",
+          "url": "https://portal.sw.nat.gov.tw/APGW/MI52",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Đăng ký dịch vụ trực tuyến thẻ BHYT",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/mlogin.aspx",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hướng dẫn đăng ký dịch vụ trực tuyến thẻ BHYT",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/System/SMC/Document/健保卡網路服務註冊使用說明.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hỏi đáp đăng ký trực tuyến thẻ BHYT",
+          "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Giải thích lỗi đọc thẻ BHYT",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/SMC/nhicardDesc.htm",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hải quan: áp dụng toàn diện ủy quyền trước",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=e507d33802614cc18a49c9a6d73b10b2",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Tờ rơi tham gia bảo hiểm y tế cho người nước ngoài",
+          "url": "https://www.nhi.gov.tw/ch/dl-72723-0ccb796ac8204cb8adb08afe40d99f22-1.pdf",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "preparation": [],
+      "steps": [],
+      "free_help": "Vui lòng liên hệ tổng đài chính thức. Cần hỗ trợ? Ứng dụng EZ WAY: 02-7735-2812. Cửa sổ duy nhất: 0800-299-889. Nếu không có đầu đọc thẻ, có thể mượn, hỏi thư viện, hoặc đến tầng 1 của Hải quan（台北市大同區塔城街 13 號）. Nếu không có thẻ BHYT hoặc chỉ có hộ chiếu, hãy hỏi tổng đài hoặc đơn vị khai báo trước.",
+      "sections": [
+        {
+          "id": "prepare",
+          "title": "Danh sách chuẩn bị",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "Thẻ cư trú của chính bạn",
+                "Thẻ BHYT của chính bạn",
+                "Số điện thoại Đài Loan",
+                "Hộp thư điện tử",
+                "Máy tính",
+                "Đầu đọc thẻ chip"
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Cục Bảo hiểm Y tế（健保署）cho biết chỉ cần dùng「一般型晶片讀卡機」(đầu đọc thẻ chip loại thông thường).",
+              "links": [
+                {
+                  "label": "Hỏi đáp đăng ký trực tuyến thẻ BHYT",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage1",
+          "title": "Giai đoạn 1｜Đăng ký trên điện thoại",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "01",
+              "title": "Tải và đăng ký",
+              "text": "Tìm「EZ WAY 易利委」trên cửa hàng điện thoại, cài đặt rồi mở ứng dụng, chọn「會員註冊」(đăng ký thành viên).",
+              "image": {
+                "src": "/assets/images/ezway/step-01.webp",
+                "alt": "Màn hình đăng ký thành viên bản cũ của EZ WAY, có lựa chọn quốc tịch không phải Trung Hoa Dân Quốc",
+                "caption": "Hình: 營養新知 (hình đăng ký người nước ngoài công khai năm 2021). Màn hình bản cũ; hãy theo lựa chọn hiện có trên ứng dụng."
+              }
+            },
+            {
+              "type": "step",
+              "no": "02",
+              "title": "Chọn thân phận người nước ngoài",
+              "text": "Chọn「非中華民國」(không phải Trung Hoa Dân Quốc) →「居留證」(thẻ cư trú). Người Việt Nam, Thái Lan, Indonesia, Philippines và các nước khác chọn「其他國家」(nước khác), rồi bấm「開始」(bắt đầu)."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Liên kết tải ứng dụng chính thức",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Hình bên trái là màn hình đăng ký cũ đã được công khai cho người nước ngoài. Hãy làm theo lựa chọn hiện có trên ứng dụng."
+            },
+            {
+              "type": "step",
+              "no": "03",
+              "title": "Chụp thẻ cư trú",
+              "text": "Chụp riêng mặt trước và mặt sau thẻ cư trú, tránh lóa, cắt mất hoặc che chữ. Sau khi xác nhận, bấm mũi tên góc dưới bên phải. Dùng giấy tờ còn hiệu lực của chính bạn và kiểm tra dữ liệu khớp với giấy tờ.",
+              "image": {
+                "src": "/assets/images/ezway/step-03.webp",
+                "alt": "Màn hình bản cũ chụp thẻ cư trú; ảnh, họ tên và số trên giấy tờ đã được che",
+                "caption": "Hình: 營養新知 (hình đăng ký người nước ngoài công khai năm 2021). Màn hình bản cũ; hãy theo lựa chọn hiện có trên ứng dụng."
+              }
+            },
+            {
+              "type": "step",
+              "no": "04",
+              "title": "Đối chiếu thông tin cá nhân",
+              "text": "Đối chiếu họ tên tiếng Anh, số thẻ cư trú, thời hạn hiệu lực và ngày sinh. Thẻ cư trú của nước khác có thể không điền họ tên tiếng Trung. Điền tiếp tài khoản, mật khẩu, số điện thoại và email; các ô khác và mục đồng ý làm theo hướng dẫn của ứng dụng.",
+              "image": {
+                "src": "/assets/images/ezway/step-04.webp",
+                "alt": "Màn hình bản cũ đối chiếu thông tin cá nhân; họ tên và số giấy tờ đã được che",
+                "caption": "Hình: 營養新知 (hình đăng ký người nước ngoài công khai năm 2021). Màn hình bản cũ; hãy theo lựa chọn hiện có trên ứng dụng."
+              }
+            },
+            {
+              "type": "tip",
+              "text": "Người cư trú vĩnh viễn hãy điền thời hạn cư trú là 2099-12-31. Câu hỏi thường gặp của Hải quan ghi là「居留證有效日期」(ngày hết hạn thẻ cư trú).",
+              "links": [
+                {
+                  "label": "Câu hỏi thường gặp của Hải quan",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Trong hình là mẫu giấy tờ công khai. Các ô thực tế có thể khác tùy phiên bản ứng dụng."
+            },
+            {
+              "type": "step",
+              "no": "05",
+              "title": "Nhập mã xác minh",
+              "text": "Nhập mã xác minh trong tin nhắn rồi bấm「驗證」(xác minh). Nếu không nhận được tin nhắn, kiểm tra số điện thoại rồi gửi lại. Nhập mã mà chính điện thoại của bạn nhận được.",
+              "image": {
+                "src": "/assets/images/ezway/step-05.webp",
+                "alt": "Màn hình bản cũ nhập mã tin nhắn; số điện thoại đã được che",
+                "caption": "Hình: 營養新知 (hình công khai bản cũ năm 2021). Màn hình bản cũ; hãy theo lựa chọn hiện có trên ứng dụng."
+              }
+            },
+            {
+              "type": "step",
+              "no": "06",
+              "title": "Xác nhận trạng thái xác thực",
+              "text": "Hình bên phải là trạng thái hoàn tất「已認證」(đã xác thực) của bản cũ. Người đăng ký mới hãy hoàn tất xác minh cắm thẻ ở phần sau, rồi quay lại ứng dụng để xác nhận.",
+              "image": {
+                "src": "/assets/images/ezway/step-06.webp",
+                "alt": "Trang chủ bản cũ của EZ WAY, đánh dấu trạng thái đã xác thực",
+                "caption": "Hình: 營養新知 (hình công khai bản cũ năm 2021). Màn hình bản cũ; hãy theo lựa chọn hiện có trên ứng dụng."
+              }
+            },
+            {
+              "type": "warn",
+              "text": "Xác minh tin nhắn chưa có nghĩa là xác thực đã hoàn tất! Nếu ứng dụng hiện「待插卡驗證」(chờ xác minh cắm thẻ), hãy tiếp tục dùng máy tính và thẻ BHYT. Không đưa mã xác minh cho người khác."
+            }
+          ]
+        },
+        {
+          "id": "stage2",
+          "title": "Giai đoạn 2｜Cắm thẻ BHYT",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "07",
+              "title": "Kết nối đầu đọc thẻ và thẻ BHYT",
+              "text": "Cắm đầu đọc thẻ chip vào máy tính, rồi đưa thẻ BHYT của chính bạn vào. Nếu trang yêu cầu cài thành phần đọc thẻ, hãy cài theo hướng dẫn chính thức."
+            },
+            {
+              "type": "step",
+              "no": "08",
+              "title": "Mở đăng ký dịch vụ trực tuyến thẻ BHYT",
+              "text": "Mở https://gov.tw/Zr7. Lần đầu: bấm「註冊」(đăng ký), làm theo trang để đặt mật khẩu và hoàn tất xác minh. Đã đăng ký: dùng mật khẩu cũ; nếu quên mật khẩu có thể bấm「忘記註冊密碼」(quên mật khẩu đăng ký).",
+              "image": {
+                "src": "/assets/images/ezway/step-08.webp",
+                "alt": "Trang đăng nhập đăng ký dịch vụ trực tuyến thẻ BHYT",
+                "caption": "Hình: trang thật của Cục Bảo hiểm Y tế do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+              },
+              "images": [
+                {
+                  "src": "/assets/images/ezway/step-08-register.webp",
+                  "alt": "Phóng to trang đăng ký thẻ BHYT; lần đầu hãy bấm đăng ký",
+                  "caption": "Hình: trang thật của Cục Bảo hiểm Y tế do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Khi người nước ngoài đăng ký dịch vụ trực tuyến thẻ BHYT, cần nhập ngày cấp, thời hạn cư trú và số sê-ri mặt sau của thẻ cư trú gắn chip.",
+              "links": [
+                {
+                  "label": "Hỏi đáp đăng ký trực tuyến thẻ BHYT",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "text": "Bước tiếp theo cần mật khẩu đăng ký thẻ BHYT, không phải mật khẩu đăng nhập EZ WAY."
+            },
+            {
+              "type": "step",
+              "no": "09",
+              "title": "Mở cửa sổ duy nhất hải quan, cảng và thương mại",
+              "text": "Mở https://gov.tw/999. Lần lượt chọn「通關服務」(dịch vụ thông quan) →「免證申辦服務（簡易申辦）」(dịch vụ làm thủ tục không cần giấy tờ, thủ tục đơn giản) →「一般進口」(nhập khẩu thông thường).",
+              "image": {
+                "src": "/assets/images/ezway/step-09.webp",
+                "alt": "Menu cửa sổ duy nhất, đường đi là dịch vụ thông quan, thủ tục đơn giản và nhập khẩu thông thường",
+                "caption": "Hình: trang thật của cửa sổ duy nhất hải quan, cảng và thương mại do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+              }
+            },
+            {
+              "type": "step",
+              "no": "10",
+              "title": "Chọn MI52",
+              "text": "Bấm「實名認證平臺健保卡驗證（須插卡）」(xác minh thẻ BHYT trên nền tảng xác thực danh tính, phải cắm thẻ). Cũng có thể mở thẳng dịch vụ xác minh MI52.",
+              "image": {
+                "src": "/assets/images/ezway/step-10.webp",
+                "alt": "Mục MI52 xác minh thẻ BHYT trong danh sách cửa sổ duy nhất",
+                "caption": "Hình: trang thật của cửa sổ duy nhất hải quan, cảng và thương mại do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+              }
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "直接開啟 MI52 驗證服務 (mở thẳng dịch vụ xác minh MI52)",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                }
+              ]
+            },
+            {
+              "type": "step",
+              "no": "11",
+              "title": "Cắm thẻ và hoàn tất xác minh",
+              "text": "Xác nhận ứng dụng đang hiện chờ xác minh cắm thẻ. Cắm thẻ BHYT, làm theo trang MI52, đối chiếu số điện thoại và số thống nhất trên thẻ cư trú, rồi nhập mật khẩu đăng ký thẻ BHYT. Xong thì quay lại ứng dụng xem đã「已認證」(đã xác thực) chưa. Trang này dùng menu thật của website làm hình, chưa có ảnh chụp biểu mẫu xác minh."
+            },
+            {
+              "type": "tip",
+              "text": "Tên các ô trên trang MI52 là「通訊門號」(số điện thoại liên lạc) và「身分證字號」(số giấy tờ tùy thân). Người nước ngoài lần lượt điền số điện thoại đã đăng ký EZ WAY và số thống nhất trên thẻ cư trú. Sau khi gửi xác minh cắm thẻ, Hải quan xét duyệt khoảng 3 ngày làm việc; khi đạt sẽ gửi Email. Nếu ứng dụng chưa hiện「已認證」(đã xác thực), hãy chờ thông báo trước.",
+              "links": [
+                {
+                  "label": "Xác minh thẻ BHYT MI52",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "Sổ tay ứng dụng xác thực danh tính",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage3",
+          "title": "Giai đoạn 3｜Ủy quyền khai báo bưu kiện",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "12",
+              "title": "Ủy quyền danh tính với hải quan",
+              "text": "Sau khi nhận thông báo ủy quyền trên ứng dụng, mở「海關實名委任」(ủy quyền danh tính hải quan) và chọn bưu kiện chưa trả lời. Đây là màn hình thao tác chung sau khi đã xác thực.",
+              "image": {
+                "src": "/assets/images/ezway/step-12.webp",
+                "alt": "Lối vào ủy quyền danh tính hải quan trên EZ WAY; số vận đơn trong thông báo đã được che",
+                "caption": "Hình: hướng dẫn thao tác chung của EZ WAY do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+              }
+            },
+            {
+              "type": "step",
+              "no": "13",
+              "title": "Đối chiếu dữ liệu khai báo",
+              "text": "Đối chiếu mặt hàng, số tiền và số đơn. Đúng thì mới bấm「申報相符」(khai báo khớp); sai hoặc không phải hàng của mình thì bấm「申報不符」(khai báo không khớp).",
+              "image": {
+                "src": "/assets/images/ezway/step-13.webp",
+                "alt": "Màn hình đối chiếu dữ liệu khai báo; số tờ khai và số vận đơn đã được che",
+                "caption": "Hình: hướng dẫn thao tác chung của EZ WAY do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+              }
+            },
+            {
+              "type": "warn",
+              "text": "Mỗi bưu kiện vẫn phải đối chiếu dữ liệu khai báo theo thông báo; không xác nhận bưu kiện thay người lạ. Nếu khai báo không khớp, hãy liên hệ đơn vị khai báo."
+            },
+            {
+              "type": "step",
+              "no": "14",
+              "title": "Tra cứu tiến độ thông quan hàng hóa",
+              "text": "Vào「查詢貨物通關進度」(tra cứu tiến độ thông quan hàng hóa).",
+              "image": {
+                "src": "/assets/images/ezway/step-14.webp",
+                "alt": "Nút tra cứu tiến độ thông quan; số đơn đã được che",
+                "caption": "Hình: hướng dẫn thao tác chung của EZ WAY do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+              }
+            },
+            {
+              "type": "step",
+              "no": "15",
+              "title": "Xác nhận tình trạng xử lý",
+              "text": "Nếu hiện「出倉處理」(xử lý xuất kho), nghĩa là giai đoạn thông quan đã xong, vẫn phải chờ đơn vị logistics giao hàng.",
+              "image": {
+                "src": "/assets/images/ezway/step-15.webp",
+                "alt": "Tiến độ thông quan hiện xử lý xuất kho",
+                "caption": "Hình: hướng dẫn thao tác chung của EZ WAY do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+              }
+            }
+          ]
+        },
+        {
+          "id": "help",
+          "title": "Cần hỗ trợ?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Vui lòng liên hệ tổng đài chính thức. Cần hỗ trợ? Ứng dụng EZ WAY: 02-7735-2812. Cửa sổ duy nhất: 0800-299-889. Nếu không có đầu đọc thẻ, có thể mượn, hỏi thư viện, hoặc đến tầng 1 của Hải quan（台北市大同區塔城街 13 號）. Nếu không có thẻ BHYT hoặc chỉ có hộ chiếu, hãy hỏi tổng đài hoặc đơn vị khai báo trước."
+            },
+            {
+              "type": "p",
+              "text": "Nguồn dữ liệu và hình: thông báo của Hải quan về xác minh cắm thẻ tháng 12/2026, hình đăng ký người nước ngoài công khai năm 2021 của 營養新知, cùng trang Cục Bảo hiểm Y tế, cửa sổ duy nhất và hình APP chung do người dùng cung cấp. Giao diện theo bản chính thức mới nhất."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Không có thẻ BHYT thì làm sao?",
+          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cục Bảo hiểm Y tế 0800-030-598 hoặc 02-4128-678. Xác minh cắm thẻ cần thẻ BHYT bản vật lý của chính bạn. Cách thay thế khi không có thẻ chưa được nguồn chính thức nêu trong lần tra cứu này.",
+          "verified": false
+        },
+        {
+          "q": "Không có đầu đọc thẻ thì làm sao?",
+          "a": "Có thể mượn người thân bạn bè, dùng thư viện công lập hoặc nơi có thiết bị, hoặc đến trung tâm dịch vụ tầng 1 của Hải quan tại số 13 đường Tacheng, quận Datong, Đài Bắc.",
+          "verified": true
+        },
+        {
+          "q": "Số điện thoại không đứng tên tôi thì sao?",
+          "a": "Người nước ngoài vốn thuộc nhóm xác thực SMS; người dùng số không đứng tên mình cũng thuộc nhóm này.",
+          "verified": true
+        },
+        {
+          "q": "Nhập sai số thẻ cư trú thì sao?",
+          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cục Bảo hiểm Y tế 0800-030-598 hoặc 02-4128-678.",
+          "verified": false
+        },
+        {
+          "q": "Không đọc được thẻ BHYT thì sao?",
+          "a": "Cắm lại thẻ, đổi sang cổng USB phía sau, kiểm tra driver, khi cần thì đổi đầu đọc thẻ hoặc thẻ BHYT.",
+          "verified": true
+        },
+        {
+          "q": "Không cài được thành phần xác minh trên máy tính?",
+          "a": "Cài bằng quyền quản trị, khởi động lại máy; nếu thành phần quá cũ thì gỡ bản cũ rồi cài lại; nếu trình duyệt không hỗ trợ thì đổi trình duyệt.",
+          "verified": true
+        },
+        {
+          "q": "Không nhận được tin nhắn?",
+          "a": "Kiểm tra số điện thoại đúng và không chặn tin nhắn quảng cáo, rồi gửi lại mã.",
+          "verified": true
+        },
+        {
+          "q": "Đổi số điện thoại thì sao?",
+          "a": "Vui lòng liên hệ tổng đài chính thức: EZ WAY 02-7735-2812; Cửa sổ duy nhất 0800-299-889; Cục Bảo hiểm Y tế 0800-030-598 hoặc 02-4128-678.",
+          "verified": false
+        },
+        {
+          "q": "Đổi thẻ cư trú hoặc đổi sang số thống nhất kiểu mới?",
+          "a": "Nguồn chính thức cho biết số kiểu mới và kiểu cũ đều đăng ký được. Đổi thẻ có phải xác thực lại hay không: vui lòng liên hệ tổng đài chính thức.",
+          "verified": false
+        },
+        {
+          "q": "Đã xác thực rồi có phải xác thực lại không?",
+          "a": "Người dùng cũ xác thực SMS sẽ lần lượt nhận thông báo đẩy, làm theo hướng dẫn xác minh bổ sung là tiếp tục sử dụng được.",
+          "verified": true
+        },
+        {
+          "q": "Có nơi nào cho mượn đầu đọc thẻ miễn phí không?",
+          "a": "Thông báo chính thức nêu có thể mượn người thân bạn bè hoặc đến nơi có thiết bị. Dịch vụ cho mượn mang về nhà miễn phí: vui lòng liên hệ tổng đài chính thức.",
+          "verified": false
+        },
+        {
+          "q": "Có thể làm trực tiếp tại cơ quan nhà nước không?",
+          "a": "Có thể thao tác xác minh cắm thẻ tại trung tâm dịch vụ tầng 1 của Hải quan; đăng ký dịch vụ trực tuyến thẻ BHYT có thể làm trực tiếp tại Cục Bảo hiểm Y tế.",
+          "verified": true
+        },
+        {
+          "q": "Xác thực thất bại có ảnh hưởng đến bưu kiện từ nước ngoài không?",
+          "a": "Người nước ngoài đăng ký mới phải hoàn tất xác minh mới dùng được ứng dụng. Nếu chưa xác thực và không có giấy ủy quyền, hải quan không thụ lý khai báo cho đến khi bổ sung. Từ 1/3/2026 áp dụng ủy quyền trước. Vẫn có thể dùng giấy ủy quyền bản giấy theo quy định. Từng bưu kiện vẫn theo đại lý khai báo và hải quan.",
+          "verified": true
+        }
+      ],
+      "hub_title": "Hướng dẫn bằng hình EZ WAY cho người nước ngoài"
+    },
+    {
+      "article_id": "ezway-th",
+      "category": "ezway",
+      "language": "th",
+      "title": "การยืนยันตัวตน EZ WAY 易利委 สำหรับชาวต่างชาติ",
+      "slug": "ezway",
+      "description": "เรียบเรียงจากคู่มือภาษาจีนของ Crossing Proxy ที่อัปเดตเมื่อ 2026-12-29: รายการเตรียมของ ลงทะเบียนบนมือถือ เสียบบัตรประกันสุขภาพ และการมอบอำนาจพิธีการพัสดุหลังยืนยันตัวตน เว็บนี้ไม่ใช่เว็บหน่วยงานรัฐ",
+      "keywords": [
+        "ลงทะเบียน EZ WAY สำหรับชาวต่างชาติในไต้หวัน",
+        "ยืนยันตัวตน EZ WAY",
+        "ยืนยัน EZ WAY ด้วยบัตรประกันสุขภาพ",
+        "เครื่องอ่านบัตร EZ WAY",
+        "EZ WAY ไม่มีเครื่องอ่านบัตร"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-31",
+      "queried_at": "2026-12-29",
+      "review_status": "review",
+      "native_review": "待人工母語校稿",
+      "audience": "ชาวต่างชาติที่ถือใบอนุญาตถิ่นที่อยู่แบบมีชิปของไต้หวันที่ยังใช้ได้",
+      "disclaimer": "เว็บไซต์นี้เป็นเว็บไซต์ที่ไม่ใช่ของรัฐบาล ดำเนินการโดย Crossing Proxy (越境代辦) และไม่เกี่ยวข้องกับกรมศุลกากร กระทรวงการคลัง หรือสำนักงานประกันสุขภาพแห่งชาติ เนื้อหารวบรวมจากข้อมูลอย่างเป็นทางการ ณ วันที่เข้าดู 2026-12-29 หากกฎอย่างเป็นทางการเปลี่ยนแปลง ให้ยึดตามประกาศล่าสุดของหน่วยงานทางการ",
+      "lead": "ใช้กับชาวต่างชาติที่ถือใบอนุญาตถิ่นที่อยู่แบบมีชิปของไต้หวันที่ยังใช้ได้ ตั้งแต่วันที่ 3 ธันวาคม 2026 ผู้ลงทะเบียนใหม่ที่ใช้ใบอนุญาตถิ่นที่อยู่แบบมีชิปและยืนยันทาง SMS ต้องยืนยันด้วยการเสียบบัตรประกันสุขภาพเพิ่ม ผู้ใช้เดิมที่ยืนยันทาง SMS ให้ทำตามคำแนะนำหลังได้รับแจ้ง",
+      "dated_notice": "",
+      "related_products": [
+        "ezway-card-reader-001"
+      ],
+      "related_services": [
+        "ezway-home"
+      ],
+      "related_articles": [
+        "ezway-zh",
+        "ezway-vi",
+        "ezway-en",
+        "ezway-id"
+      ],
+      "official_sources": [
+        {
+          "name": "ข่าวประชาสัมพันธ์กรมศุลกากร: EZ WAY APP ขยายการยืนยันด้วยบัตรประกันสุขภาพแบบเสียบบัตรตั้งแต่ 3 ธันวาคม",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=ffcdaf1ecc6141d280a9308a30d18998",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "คำถามที่พบบ่อยภาษาอังกฤษของกรมศุลกากร: SMS Verification",
+          "url": "https://web.customs.gov.tw/en/singlehtml/1865?cntId=2361043fe07b407c8c490df7a2e8f368",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "ข่าวประชาสัมพันธ์กรมศุลกากร: เพิ่มการยืนยันด้วยบัตรประกันสุขภาพตั้งแต่ 28 ตุลาคม 2025",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f5a49b30c5414ee28072cc53df4ce66b",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "กรมศุลกากร: เปิดให้ชาวต่างชาติที่มีใบอนุญาตถิ่นที่อยู่ใช้งาน",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f8e93dfe1a2d4c9386af48a6975bc211",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "คำถามที่พบบ่อยของสำนักงานตรวจคนเข้าเมือง: เลขประจำตัวรูปแบบใหม่",
+          "url": "https://www.immigration.gov.tw/5385/12162/238449/240434/",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "คำถามที่พบบ่อยของกรมศุลกากร",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "กรมศุลกากร: แนะนำระบบและวิธีใช้งาน",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1471",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "กรมศุลกากร: ข้อควรทราบสำหรับประชาชน",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1149",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "กรมศุลกากร: ลิงก์ดาวน์โหลด",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Google Play EZ WAY",
+          "url": "https://play.google.com/store/apps/details?id=com.tradevan.android.forms",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "App Store EZ WAY",
+          "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "คู่มือแอปยืนยันตัวตน 114.10.21",
+          "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "คู่มือยืนยันตัวตนด้วยใบอนุญาตถิ่นที่อยู่ (ภาษาจีน)",
+          "url": "https://web.customs.gov.tw/download/45461384fba646728446967a13ab71e5",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "MI52 การยืนยันด้วยบัตรประกันสุขภาพ",
+          "url": "https://portal.sw.nat.gov.tw/APGW/MI52",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "การลงทะเบียนบริการออนไลน์บัตรประกันสุขภาพ",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/mlogin.aspx",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "วิธีลงทะเบียนบริการออนไลน์บัตรประกันสุขภาพ",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/System/SMC/Document/健保卡網路服務註冊使用說明.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "คำถามและคำตอบเกี่ยวกับการลงทะเบียนบัตรประกันสุขภาพออนไลน์",
+          "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "คำอธิบายข้อผิดพลาดในการอ่านบัตรประกันสุขภาพ",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/SMC/nhicardDesc.htm",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "กรมศุลกากร: บังคับใช้การมอบอำนาจล่วงหน้าอย่างเต็มรูปแบบ",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=e507d33802614cc18a49c9a6d73b10b2",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "ใบปลิวการเข้าร่วมประกันสุขภาพสำหรับชาวต่างชาติ",
+          "url": "https://www.nhi.gov.tw/ch/dl-72723-0ccb796ac8204cb8adb08afe40d99f22-1.pdf",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "preparation": [],
+      "steps": [],
+      "free_help": "กรุณาสอบถามศูนย์บริการลูกค้าอย่างเป็นทางการ ต้องการความช่วยเหลือ? แอป EZ WAY: 02-7735-2812 ระบบหน้าต่างเดียว: 0800-299-889 หากไม่มีเครื่องอ่านบัตร สามารถยืม สอบถามห้องสมุด หรือไปที่ชั้น 1 ของกรมศุลกากร（台北市大同區塔城街 13 號） หากไม่มีบัตรประกันสุขภาพหรือมีเพียงหนังสือเดินทาง ให้สอบถามฝ่ายบริการหรือผู้ดำเนินพิธีการก่อน",
+      "sections": [
+        {
+          "id": "prepare",
+          "title": "รายการเตรียมของ",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "ใบอนุญาตถิ่นที่อยู่ของตนเอง",
+                "บัตรประกันสุขภาพของตนเอง",
+                "หมายเลขโทรศัพท์ไต้หวัน",
+                "กล่องอีเมล",
+                "คอมพิวเตอร์",
+                "เครื่องอ่านบัตรชิป"
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "สำนักงานประกันสุขภาพแห่งชาติ（健保署）ระบุว่าใช้「一般型晶片讀卡機」(เครื่องอ่านบัตรชิปแบบทั่วไป) ได้",
+              "links": [
+                {
+                  "label": "คำถามที่พบบ่อยการลงทะเบียนออนไลน์บัตรประกันสุขภาพ",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage1",
+          "title": "ขั้นที่ 1｜ลงทะเบียนบนมือถือ",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "01",
+              "title": "ดาวน์โหลดและลงทะเบียน",
+              "text": "ค้นหา「EZ WAY 易利委」ในร้านแอปของมือถือ ติดตั้งแล้วเปิดแอป และกด「會員註冊」(ลงทะเบียนสมาชิก)",
+              "image": {
+                "src": "/assets/images/ezway/step-01.webp",
+                "alt": "หน้าจอลงทะเบียนสมาชิกฉบับเก่าของ EZ WAY มีตัวเลือกสัญชาติไม่ใช่สาธารณรัฐจีน",
+                "caption": "ภาพ: 營養新知 (ภาพลงทะเบียนชาวต่างชาติที่เปิดเผยในปี 2021) หน้าจอฉบับเก่า ให้ทำตามตัวเลือกในแอปปัจจุบัน"
+              }
+            },
+            {
+              "type": "step",
+              "no": "02",
+              "title": "เลือกสถานะชาวต่างชาติ",
+              "text": "เลือก「非中華民國」(ไม่ใช่สาธารณรัฐจีน) →「居留證」(ใบอนุญาตถิ่นที่อยู่) ผู้ที่มาจากเวียดนาม ไทย อินโดนีเซีย ฟิลิปปินส์ และประเทศอื่น ให้เลือก「其他國家」(ประเทศอื่น) แล้วกด「開始」(เริ่ม)"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "ลิงก์ดาวน์โหลดแอปอย่างเป็นทางการ",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "ภาพด้านซ้ายเป็นหน้าจอลงทะเบียนชาวต่างชาติฉบับเก่าที่เปิดเผยแล้ว ให้ทำตามตัวเลือกในแอปปัจจุบัน"
+            },
+            {
+              "type": "step",
+              "no": "03",
+              "title": "ถ่ายใบอนุญาตถิ่นที่อยู่",
+              "text": "ถ่ายด้านหน้าและด้านหลังของใบอนุญาตถิ่นที่อยู่แยกกัน หลีกเลี่ยงแสงสะท้อน การตัดขอบ หรือการบังตัวอักษร เมื่อยืนยันแล้วให้กดลูกศรมุมขวาล่าง ใช้เอกสารที่ยังใช้ได้ของตนเอง และตรวจว่าข้อมูลตรงกับเอกสาร",
+              "image": {
+                "src": "/assets/images/ezway/step-03.webp",
+                "alt": "หน้าจอฉบับเก่าสำหรับถ่ายใบอนุญาตถิ่นที่อยู่ รูป ชื่อ และหมายเลขบนเอกสารถูกปิดบังแล้ว",
+                "caption": "ภาพ: 營養新知 (ภาพลงทะเบียนชาวต่างชาติที่เปิดเผยในปี 2021) หน้าจอฉบับเก่า ให้ทำตามตัวเลือกในแอปปัจจุบัน"
+              }
+            },
+            {
+              "type": "step",
+              "no": "04",
+              "title": "ตรวจข้อมูลส่วนตัว",
+              "text": "ตรวจชื่อภาษาอังกฤษ หมายเลขใบอนุญาตถิ่นที่อยู่ วันหมดอายุ และวันเกิด ใบอนุญาตถิ่นที่อยู่ของประเทศอื่นไม่ต้องกรอกชื่อภาษาจีนก็ได้ กรอกบัญชี รหัสผ่าน หมายเลขโทรศัพท์ และอีเมลต่อ ช่องอื่นและรายการยินยอมให้ทำตามคำแนะนำของแอป",
+              "image": {
+                "src": "/assets/images/ezway/step-04.webp",
+                "alt": "หน้าจอฉบับเก่าสำหรับตรวจข้อมูลส่วนตัว ชื่อและหมายเลขเอกสารถูกปิดบังแล้ว",
+                "caption": "ภาพ: 營養新知 (ภาพลงทะเบียนชาวต่างชาติที่เปิดเผยในปี 2021) หน้าจอฉบับเก่า ให้ทำตามตัวเลือกในแอปปัจจุบัน"
+              }
+            },
+            {
+              "type": "tip",
+              "text": "ผู้มีถิ่นที่อยู่ถาวร ให้กรอกระยะเวลาถิ่นที่อยู่เป็น 2099-12-31 คำถามที่พบบ่อยของกรมศุลกากรใช้คำว่า「居留證有效日期」(วันหมดอายุของใบอนุญาตถิ่นที่อยู่)",
+              "links": [
+                {
+                  "label": "คำถามที่พบบ่อยของกรมศุลกากร",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "ในภาพเป็นตัวอย่างเอกสารที่เปิดเผย ช่องจริงอาจต่างกันตามเวอร์ชันของแอป"
+            },
+            {
+              "type": "step",
+              "no": "05",
+              "title": "กรอกรหัสยืนยัน",
+              "text": "กรอกรหัสยืนยันจาก SMS แล้วกด「驗證」(ยืนยัน) หากไม่ได้รับ SMS ให้ตรวจหมายเลขแล้วส่งใหม่ กรอกรหัสที่มือถือของตนเองได้รับ",
+              "image": {
+                "src": "/assets/images/ezway/step-05.webp",
+                "alt": "หน้าจอฉบับเก่าสำหรับกรอกรหัส SMS หมายเลขโทรศัพท์ถูกปิดบังแล้ว",
+                "caption": "ภาพ: 營養新知 (ภาพฉบับเก่าที่เปิดเผยในปี 2021) หน้าจอฉบับเก่า ให้ทำตามตัวเลือกในแอปปัจจุบัน"
+              }
+            },
+            {
+              "type": "step",
+              "no": "06",
+              "title": "ยืนยันสถานะการยืนยันตัวตน",
+              "text": "ภาพด้านขวาเป็นสถานะเสร็จสิ้น「已認證」(ยืนยันแล้ว) ของฉบับเก่า ผู้ลงทะเบียนใหม่ให้ทำการยืนยันด้วยการเสียบบัตรในขั้นถัดไป แล้วกลับมาตรวจในแอป",
+              "image": {
+                "src": "/assets/images/ezway/step-06.webp",
+                "alt": "หน้าแรกฉบับเก่าของ EZ WAY ที่ระบุสถานะยืนยันแล้ว",
+                "caption": "ภาพ: 營養新知 (ภาพฉบับเก่าที่เปิดเผยในปี 2021) หน้าจอฉบับเก่า ให้ทำตามตัวเลือกในแอปปัจจุบัน"
+              }
+            },
+            {
+              "type": "warn",
+              "text": "การยืนยันทาง SMS ไม่ได้แปลว่ายืนยันตัวตนเสร็จแล้ว! หากแอปแสดง「待插卡驗證」(รอการยืนยันด้วยการเสียบบัตร) ให้ใช้คอมพิวเตอร์และบัตรประกันสุขภาพต่อ อย่าให้รหัสยืนยันแก่ผู้อื่น"
+            }
+          ]
+        },
+        {
+          "id": "stage2",
+          "title": "ขั้นที่ 2｜เสียบบัตรประกันสุขภาพ",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "07",
+              "title": "เชื่อมเครื่องอ่านบัตรและบัตรประกันสุขภาพ",
+              "text": "ต่อเครื่องอ่านบัตรชิปเข้ากับคอมพิวเตอร์ แล้วเสียบบัตรประกันสุขภาพของตนเอง หากเว็บไซต์ให้ติดตั้งส่วนประกอบอ่านบัตร ให้ติดตั้งตามคำแนะนำอย่างเป็นทางการ"
+            },
+            {
+              "type": "step",
+              "no": "08",
+              "title": "เปิดหน้าลงทะเบียนบริการออนไลน์บัตรประกันสุขภาพ",
+              "text": "เปิด https://gov.tw/Zr7 ใช้ครั้งแรก: กด「註冊」(ลงทะเบียน) แล้วตั้งรหัสผ่านและยืนยันตามหน้าเว็บ หากลงทะเบียนแล้ว ให้ใช้รหัสเดิม หากลืมรหัส กด「忘記註冊密碼」(ลืมรหัสผ่านลงทะเบียน) ได้",
+              "image": {
+                "src": "/assets/images/ezway/step-08.webp",
+                "alt": "หน้าเข้าสู่ระบบลงทะเบียนบริการออนไลน์บัตรประกันสุขภาพ",
+                "caption": "ภาพ: หน้าเว็บจริงของสำนักงานประกันสุขภาพแห่งชาติที่ผู้ใช้จัดให้ อินเทอร์เฟซให้ยึดฉบับทางการล่าสุด"
+              },
+              "images": [
+                {
+                  "src": "/assets/images/ezway/step-08-register.webp",
+                  "alt": "ปุ่มลงทะเบียนบัตรประกันสุขภาพแบบขยาย ผู้ใช้ครั้งแรกให้กดลงทะเบียน",
+                  "caption": "ภาพ: หน้าเว็บจริงของสำนักงานประกันสุขภาพแห่งชาติที่ผู้ใช้จัดให้ อินเทอร์เฟซให้ยึดฉบับทางการล่าสุด"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "เมื่อชาวต่างชาติลงทะเบียนบริการออนไลน์บัตรประกันสุขภาพ ต้องกรอกวันออกบัตร ระยะเวลาถิ่นที่อยู่ และหมายเลขลำดับด้านหลังของใบอนุญาตถิ่นที่อยู่แบบชิป",
+              "links": [
+                {
+                  "label": "คำถามที่พบบ่อยการลงทะเบียนออนไลน์บัตรประกันสุขภาพ",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "text": "ขั้นถัดไปต้องใช้รหัสผ่านลงทะเบียนบัตรประกันสุขภาพ ไม่ใช่รหัสผ่านเข้าสู่ระบบ EZ WAY"
+            },
+            {
+              "type": "step",
+              "no": "09",
+              "title": "เปิดระบบหน้าต่างเดียวด้านศุลกากร ท่าเรือ และการค้า",
+              "text": "เปิด https://gov.tw/999 เลือกตามลำดับ「通關服務」(บริการพิธีการศุลกากร) →「免證申辦服務（簡易申辦）」(บริการยื่นแบบไม่ต้องใช้เอกสาร แบบย่อ) →「一般進口」(นำเข้าทั่วไป)",
+              "image": {
+                "src": "/assets/images/ezway/step-09.webp",
+                "alt": "เมนูระบบหน้าต่างเดียว ตามลำดับบริการพิธีการ แบบย่อ และการนำเข้าทั่วไป",
+                "caption": "ภาพ: หน้าเว็บจริงของระบบหน้าต่างเดียวด้านศุลกากร ท่าเรือ และการค้าที่ผู้ใช้จัดให้ อินเทอร์เฟซให้ยึดฉบับทางการล่าสุด"
+              }
+            },
+            {
+              "type": "step",
+              "no": "10",
+              "title": "เลือก MI52",
+              "text": "กด「實名認證平臺健保卡驗證（須插卡）」(ยืนยันบัตรประกันสุขภาพบนแพลตฟอร์มยืนยันตัวตน ต้องเสียบบัตร) หรือเปิดบริการยืนยัน MI52 โดยตรงก็ได้",
+              "image": {
+                "src": "/assets/images/ezway/step-10.webp",
+                "alt": "รายการ MI52 ยืนยันบัตรประกันสุขภาพในรายการของระบบหน้าต่างเดียว",
+                "caption": "ภาพ: หน้าเว็บจริงของระบบหน้าต่างเดียวด้านศุลกากร ท่าเรือ และการค้าที่ผู้ใช้จัดให้ อินเทอร์เฟซให้ยึดฉบับทางการล่าสุด"
+              }
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "直接開啟 MI52 驗證服務 (เปิดบริการยืนยัน MI52 โดยตรง)",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                }
+              ]
+            },
+            {
+              "type": "step",
+              "no": "11",
+              "title": "เสียบบัตรและยืนยันให้เสร็จ",
+              "text": "ตรวจว่าแอปแสดงสถานะรอการยืนยันด้วยการเสียบบัตร เสียบบัตรประกันสุขภาพ ทำตามหน้า MI52 ตรวจหมายเลขโทรศัพท์และเลขประจำตัวบนใบอนุญาตถิ่นที่อยู่ แล้วกรอกรหัสผ่านลงทะเบียนบัตรประกันสุขภาพ จากนั้นกลับไปที่แอปเพื่อดูว่าขึ้น「已認證」(ยืนยันแล้ว) หรือยัง หน้านี้ใช้เมนูจริงของเว็บไซต์เป็นภาพ และยังไม่มีภาพหน้าจอแบบฟอร์มยืนยัน"
+            },
+            {
+              "type": "tip",
+              "text": "ชื่อช่องในหน้า MI52 คือ「通訊門號」(หมายเลขโทรศัพท์ติดต่อ) และ「身分證字號」(หมายเลขเอกสารประจำตัว) ชาวต่างชาติให้กรอกหมายเลขโทรศัพท์ที่ลงทะเบียน EZ WAY และเลขประจำตัวบนใบอนุญาตถิ่นที่อยู่ตามลำดับ หลังส่งการยืนยันด้วยการเสียบบัตร กรมศุลกากรจะตรวจสอบประมาณ 3 วันทำการ หากผ่านจะส่ง Email หากแอปยังไม่แสดง「已認證」(ยืนยันแล้ว) ให้รอการแจ้งเตือนก่อน",
+              "links": [
+                {
+                  "label": "การยืนยันบัตรประกันสุขภาพ MI52",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "คู่มือแอปยืนยันตัวตน",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage3",
+          "title": "ขั้นที่ 3｜มอบอำนาจพิธีการพัสดุ",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "12",
+              "title": "มอบอำนาจตัวตนกับศุลกากร",
+              "text": "หลังได้รับแจ้งมอบอำนาจในแอป ให้เปิด「海關實名委任」(มอบอำนาจตัวตนกับศุลกากร) แล้วเลือกพัสดุที่ยังไม่ได้ตอบ ภาพด้านล่างเป็นหน้าจอใช้งานร่วมหลังยืนยันตัวตนแล้ว",
+              "image": {
+                "src": "/assets/images/ezway/step-12.webp",
+                "alt": "ทางเข้ามอบอำนาจตัวตนกับศุลกากรใน EZ WAY หมายเลขพัสดุในข้อความถูกปิดบังแล้ว",
+                "caption": "ภาพ: คู่มือการใช้งานร่วมของ EZ WAY ที่ผู้ใช้จัดให้ อินเทอร์เฟซให้ยึดฉบับทางการล่าสุด"
+              }
+            },
+            {
+              "type": "step",
+              "no": "13",
+              "title": "ตรวจข้อมูลการสำแดง",
+              "text": "ตรวจรายการสินค้า จำนวนเงิน และหมายเลขพัสดุ หากถูกต้องจึงกด「申報相符」(สำแดงตรงกัน) หากผิดหรือไม่ใช่สินค้าของตน ให้กด「申報不符」(สำแดงไม่ตรงกัน)",
+              "image": {
+                "src": "/assets/images/ezway/step-13.webp",
+                "alt": "หน้าจอตรวจข้อมูลการสำแดง หมายเลขสำแดงและหมายเลขใบตราส่งถูกปิดบังแล้ว",
+                "caption": "ภาพ: คู่มือการใช้งานร่วมของ EZ WAY ที่ผู้ใช้จัดให้ อินเทอร์เฟซให้ยึดฉบับทางการล่าสุด"
+              }
+            },
+            {
+              "type": "warn",
+              "text": "พัสดุแต่ละชิ้นยังต้องตรวจข้อมูลการสำแดงตามที่ได้รับแจ้ง อย่ายืนยันพัสดุแทนคนแปลกหน้า หากสำแดงไม่ตรงกัน ให้ติดต่อผู้ดำเนินพิธีการ"
+            },
+            {
+              "type": "step",
+              "no": "14",
+              "title": "ตรวจความคืบหน้าพิธีการสินค้า",
+              "text": "เข้า「查詢貨物通關進度」(ตรวจความคืบหน้าพิธีการสินค้า)",
+              "image": {
+                "src": "/assets/images/ezway/step-14.webp",
+                "alt": "ปุ่มตรวจความคืบหน้าพิธีการ หมายเลขเอกสารถูกปิดบังแล้ว",
+                "caption": "ภาพ: คู่มือการใช้งานร่วมของ EZ WAY ที่ผู้ใช้จัดให้ อินเทอร์เฟซให้ยึดฉบับทางการล่าสุด"
+              }
+            },
+            {
+              "type": "step",
+              "no": "15",
+              "title": "ยืนยันสถานะการดำเนินการ",
+              "text": "หากแสดง「出倉處理」(ดำเนินการออกจากคลัง) หมายความว่าขั้นตอนพิธีการเสร็จแล้ว แต่ยังต้องรอการจัดส่ง",
+              "image": {
+                "src": "/assets/images/ezway/step-15.webp",
+                "alt": "ความคืบหน้าพิธีการแสดงสถานะดำเนินการออกจากคลัง",
+                "caption": "ภาพ: คู่มือการใช้งานร่วมของ EZ WAY ที่ผู้ใช้จัดให้ อินเทอร์เฟซให้ยึดฉบับทางการล่าสุด"
+              }
+            }
+          ]
+        },
+        {
+          "id": "help",
+          "title": "ต้องการความช่วยเหลือ?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "กรุณาสอบถามศูนย์บริการลูกค้าอย่างเป็นทางการ ต้องการความช่วยเหลือ? แอป EZ WAY: 02-7735-2812 ระบบหน้าต่างเดียว: 0800-299-889 หากไม่มีเครื่องอ่านบัตร สามารถยืม สอบถามห้องสมุด หรือไปที่ชั้น 1 ของกรมศุลกากร（台北市大同區塔城街 13 號） หากไม่มีบัตรประกันสุขภาพหรือมีเพียงหนังสือเดินทาง ให้สอบถามฝ่ายบริการหรือผู้ดำเนินพิธีการก่อน"
+            },
+            {
+              "type": "p",
+              "text": "แหล่งข้อมูลและภาพ: ประกาศของกรมศุลกากรเรื่องการยืนยันด้วยการเสียบบัตรเดือนธันวาคม 2026 ภาพลงทะเบียนชาวต่างชาติที่เปิดเผยในปี 2021 ของ 營養新知 และหน้าสำนักงานประกันสุขภาพ ระบบหน้าต่างเดียว และภาพแอปที่ใช้ร่วมกันที่ผู้ใช้จัดให้ อินเทอร์เฟซให้ยึดฉบับทางการล่าสุด"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ถ้าไม่มีบัตรประกันสุขภาพต้องทำอย่างไร",
+          "a": "กรุณาสอบถามศูนย์บริการลูกค้าอย่างเป็นทางการ: EZ WAY โทร 02-7735-2812 หรือสำนักงานประกันสุขภาพแห่งชาติ โทร 0800-030-598 (โทรศัพท์บ้าน) หรือ 02-4128-678 (โทรศัพท์มือถือ) การยืนยันด้วยการเสียบบัตรต้องใช้บัตรประกันสุขภาพตัวจริงของตนเอง วิธีอื่นหากไม่มีบัตรประกันสุขภาพยังไม่พบในแหล่งข้อมูลอย่างเป็นทางการที่ตรวจในครั้งนี้",
+          "verified": false
+        },
+        {
+          "q": "ถ้าไม่มีเครื่องอ่านบัตรต้องทำอย่างไร",
+          "a": "สามารถยืมจากเพื่อนหรือญาติ ใช้ห้องสมุดสาธารณะหรือสถานที่อื่นที่มีอุปกรณ์ หรือไปที่ศูนย์บริการชั้น 1 ของกรมศุลกากร 臺北市大同區塔城街 13 號",
+          "verified": true
+        },
+        {
+          "q": "ถ้าหมายเลขโทรศัพท์ไม่ได้จดทะเบียนในชื่อของตนเองต้องทำอย่างไร",
+          "a": "ชาวต่างชาติต้องใช้การยืนยันทาง SMS อยู่แล้ว และหมายเลขที่ไม่ได้จดทะเบียนในชื่อตนเองก็ใช้การยืนยันทาง SMS เช่นกัน",
+          "verified": true
+        },
+        {
+          "q": "ถ้ากรอกหมายเลขใบอนุญาตถิ่นที่อยู่ผิดต้องทำอย่างไร",
+          "a": "กรุณาสอบถามศูนย์บริการลูกค้าอย่างเป็นทางการ EZ WAY โทร 02-7735-2812",
+          "verified": false
+        },
+        {
+          "q": "ถ้าอ่านบัตรประกันสุขภาพไม่ได้ต้องทำอย่างไร",
+          "a": "เสียบบัตรใหม่ เสียบเครื่องอ่านบัตรเข้ากับพอร์ต USB ด้านหลัง ตรวจสอบไดรเวอร์ และเปลี่ยนเครื่องอ่านบัตรหรือบัตรประกันสุขภาพหากจำเป็น",
+          "verified": true
+        },
+        {
+          "q": "ถ้าคอมพิวเตอร์ติดตั้งโปรแกรมส่วนประกอบสำหรับยืนยันไม่ได้ต้องทำอย่างไร",
+          "a": "ติดตั้งด้วยสิทธิ์ผู้ดูแลระบบแล้วรีสตาร์ตเครื่อง หากโปรแกรมส่วนประกอบเก่าเกินไป ให้ลบเวอร์ชันเก่าแล้วติดตั้งใหม่ หากเบราว์เซอร์ไม่รองรับ ให้เปลี่ยนไปใช้เบราว์เซอร์อื่น",
+          "verified": true
+        },
+        {
+          "q": "ถ้าโทรศัพท์ไม่ได้รับ SMS ต้องทำอย่างไร",
+          "a": "ตรวจสอบว่าหมายเลขโทรศัพท์ถูกต้องและไม่ได้บล็อก SMS โฆษณา แล้วส่งรหัสยืนยันอีกครั้ง",
+          "verified": true
+        },
+        {
+          "q": "ถ้าเปลี่ยนหมายเลขโทรศัพท์ต้องทำอย่างไร",
+          "a": "สำหรับขั้นตอนปัจจุบันของชาวต่างชาติที่เปลี่ยนหมายเลขโทรศัพท์ กรุณาสอบถามศูนย์บริการลูกค้าอย่างเป็นทางการ EZ WAY โทร 02-7735-2812",
+          "verified": false
+        },
+        {
+          "q": "ถ้าเปลี่ยนใบอนุญาตถิ่นที่อยู่หรือเปลี่ยนเป็นเลขประจำตัวรูปแบบใหม่ต้องทำอย่างไร",
+          "a": "ข้อมูลอย่างเป็นทางการระบุว่า ทั้งเลขประจำตัวรูปแบบใหม่และรูปแบบเดิมสามารถใช้ลงทะเบียนได้ หลังจากเปลี่ยนบัตรแล้วต้องยืนยันตัวตนใหม่หรือไม่ กรุณาสอบถามศูนย์บริการลูกค้าอย่างเป็นทางการ EZ WAY โทร 02-7735-2812",
+          "verified": false
+        },
+        {
+          "q": "ถ้ายืนยันตัวตนแล้ว ต้องทำใหม่อีกหรือไม่",
+          "a": "ผู้ใช้เดิมที่ยืนยันทาง SMS จะได้รับการแจ้งเตือนจากแอปเป็นลำดับ และใช้งานต่อได้หลังจากยืนยันเพิ่มเติมตามคำแนะนำ",
+          "verified": true
+        },
+        {
+          "q": "มีที่ให้ยืมเครื่องอ่านบัตรฟรีหรือไม่",
+          "a": "หน่วยงานทางการแนะนำให้ยืมจากเพื่อนหรือญาติ หรือไปยังสถานที่ที่มีอุปกรณ์ การบริการยืมเครื่องอ่านบัตรฟรีเพื่อนำกลับบ้าน กรุณาสอบถามศูนย์บริการลูกค้าอย่างเป็นทางการของศุลกากร โทร 0800-005-055",
+          "verified": false
+        },
+        {
+          "q": "สามารถไปทำที่หน่วยงานบริการของรัฐได้หรือไม่",
+          "a": "การเสียบบัตรเพื่อยืนยันทำได้ที่ศูนย์บริการชั้น 1 ของกรมศุลกากร ส่วนการลงทะเบียนบริการออนไลน์บัตรประกันสุขภาพทำได้ที่เคาน์เตอร์ของศูนย์บริการร่วมหรือสำนักงานประสานงานของสำนักงานประกันสุขภาพแห่งชาติ",
+          "verified": true
+        },
+        {
+          "q": "ถ้ายืนยันตัวตนไม่สำเร็จ จะส่งผลต่อพัสดุจากต่างประเทศหรือไม่",
+          "a": "ชาวต่างชาติที่ลงทะเบียนใหม่ต้องยืนยันให้เสร็จก่อนใช้แอป หากไม่ได้ยืนยันตัวตนและไม่มีเอกสารมอบอำนาจ ศุลกากรจะไม่รับการยื่นใบขนสินค้าจนกว่าจะดำเนินการให้ครบ ตั้งแต่วันที่ 1 มีนาคม 2026 มีการบังคับใช้การมอบอำนาจล่วงหน้าอย่างเต็มรูปแบบ ยังคงใช้หนังสือมอบอำนาจฉบับกระดาษได้ตามกฎ",
+          "verified": true
+        }
+      ],
+      "hub_title": "คู่มือภาพ EZ WAY สำหรับชาวต่างชาติ"
+    },
+    {
+      "article_id": "ezway-en",
+      "category": "ezway",
+      "language": "en",
+      "title": "EZ WAY 易利委 real-name authentication for foreign nationals",
+      "slug": "ezway",
+      "description": "Based on the Crossing Proxy Chinese guide updated on 2026-12-29: preparation list, phone registration, NHI card insertion, and parcel customs authorization after authentication. This is not a government website.",
+      "keywords": [
+        "EZ WAY registration for foreigners in Taiwan",
+        "EZ WAY real-name authentication",
+        "EZ WAY NHI card verification",
+        "EZ WAY card reader",
+        "EZ WAY without a card reader"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-31",
+      "queried_at": "2026-12-29",
+      "review_status": "review",
+      "native_review": "待人工母語校稿",
+      "audience": "Foreign nationals holding a valid Taiwan chip residence certificate.",
+      "disclaimer": "This website is a non-government website operated by Crossing Proxy (越境代辦) and is not affiliated with the Customs Administration, Ministry of Finance, or the National Health Insurance Administration. The content is based on official information accessed on 2026-12-29. If official rules change, the latest official announcements prevail.",
+      "lead": "This guide is for foreign nationals holding a valid Taiwan chip residence certificate. From 3 December 2026, newly registering users who hold a chip residence certificate and use SMS verification must also complete physical NHI card verification. Existing SMS verification users should follow the instructions after receiving a notice.",
+      "dated_notice": "",
+      "related_products": [
+        "ezway-card-reader-001"
+      ],
+      "related_services": [
+        "ezway-home"
+      ],
+      "related_articles": [
+        "ezway-zh",
+        "ezway-vi",
+        "ezway-th",
+        "ezway-id"
+      ],
+      "official_sources": [
+        {
+          "name": "Customs Administration press release: EZ WAY APP expands physical NHI card verification from 3 December",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=ffcdaf1ecc6141d280a9308a30d18998",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Customs Administration English FAQ: SMS Verification",
+          "url": "https://web.customs.gov.tw/en/singlehtml/1865?cntId=2361043fe07b407c8c490df7a2e8f368",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Customs Administration press release: physical NHI card verification added from 28 October 2025",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f5a49b30c5414ee28072cc53df4ce66b",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Customs Administration: service opened to foreign nationals with residence certificates",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f8e93dfe1a2d4c9386af48a6975bc211",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "National Immigration Agency FAQ: new unified ID numbers",
+          "url": "https://www.immigration.gov.tw/5385/12162/238449/240434/",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Customs Administration FAQ",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Customs Administration overview and operating instructions",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1471",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Customs Administration notes for the public",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1149",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Customs Administration download links",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Google Play EZ WAY",
+          "url": "https://play.google.com/store/apps/details?id=com.tradevan.android.forms",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "App Store EZ WAY",
+          "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Real-name authentication app user manual 114.10.21",
+          "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Residence certificate real-name authentication manual (Chinese)",
+          "url": "https://web.customs.gov.tw/download/45461384fba646728446967a13ab71e5",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "MI52 NHI card verification",
+          "url": "https://portal.sw.nat.gov.tw/APGW/MI52",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "NHI card online service registration",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/mlogin.aspx",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Instructions for NHI card online service registration",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/System/SMC/Document/健保卡網路服務註冊使用說明.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "NHI card online registration Q&A",
+          "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "NHI card reading error descriptions",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/SMC/nhicardDesc.htm",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Customs Administration: full implementation of advance customs authorization",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=e507d33802614cc18a49c9a6d73b10b2",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Leaflet on health insurance for foreign nationals",
+          "url": "https://www.nhi.gov.tw/ch/dl-72723-0ccb796ac8204cb8adb08afe40d99f22-1.pdf",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "preparation": [],
+      "steps": [],
+      "free_help": "Please contact official customer service. Need help? EZ WAY app: 02-7735-2812. Customs-Port-Trade Single Window: 0800-299-889. If you do not have a card reader, you can borrow one, ask a library, or go to the Customs Administration 1st floor (台北市大同區塔城街 13 號). If you do not have an NHI card or hold only a passport, ask customer service or the customs broker first.",
+      "sections": [
+        {
+          "id": "prepare",
+          "title": "Preparation list",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "Your own residence certificate",
+                "Your own NHI card",
+                "A Taiwan mobile number",
+                "An email inbox",
+                "A computer",
+                "A chip card reader"
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "The National Health Insurance Administration（健保署）says a「一般型晶片讀卡機」(standard chip card reader) is enough.",
+              "links": [
+                {
+                  "label": "NHI card online registration Q&A",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage1",
+          "title": "Stage 1 | Phone registration",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "01",
+              "title": "Download and register",
+              "text": "Search the phone store for「EZ WAY 易利委」, install and open the app, then tap「會員註冊」(member registration).",
+              "image": {
+                "src": "/assets/images/ezway/step-01.webp",
+                "alt": "Older EZ WAY member registration screen, with a nationality option for not Republic of China",
+                "caption": "Image: 營養新知 (public 2021 foreign-national registration image). Older screen; follow the current app options."
+              }
+            },
+            {
+              "type": "step",
+              "no": "02",
+              "title": "Choose foreign-national status",
+              "text": "Choose「非中華民國」(not Republic of China) →「居留證」(residence certificate). For Vietnam, Thailand, Indonesia, the Philippines, and other countries, choose「其他國家」(other countries), then tap「開始」(start)."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Official app download link",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "The left image is a publicly released older foreign-national registration screen. Follow the options in the current app."
+            },
+            {
+              "type": "step",
+              "no": "03",
+              "title": "Photograph the residence certificate",
+              "text": "Photograph the front and back of the residence certificate separately. Avoid glare, cropping, or covering the text. After confirming, tap the arrow at the lower right. Use your own valid document and confirm the data matches the document.",
+              "image": {
+                "src": "/assets/images/ezway/step-03.webp",
+                "alt": "Older EZ WAY screen for photographing a residence certificate, with photos, names, and numbers masked",
+                "caption": "Image: 營養新知 (public 2021 foreign-national registration image). Older screen; follow the current app options."
+              }
+            },
+            {
+              "type": "step",
+              "no": "04",
+              "title": "Check personal details",
+              "text": "Check the English name, residence certificate number, expiry date, and date of birth. For a residence certificate from another country, the Chinese name may be left blank. Continue with the account, password, mobile number, and email. Complete other fields and consent items as the app instructs.",
+              "image": {
+                "src": "/assets/images/ezway/step-04.webp",
+                "alt": "Older EZ WAY screen for checking personal details, with the name and document number masked",
+                "caption": "Image: 營養新知 (public 2021 foreign-national registration image). Older screen; follow the current app options."
+              }
+            },
+            {
+              "type": "tip",
+              "text": "If you have permanent residence, enter 2099-12-31 as the residence period. The Customs FAQ calls this field「居留證有效日期」(residence certificate expiry date).",
+              "links": [
+                {
+                  "label": "Customs Administration FAQ",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "The image shows a public document sample. Actual fields may differ by app version."
+            },
+            {
+              "type": "step",
+              "no": "05",
+              "title": "Enter the verification code",
+              "text": "Enter the SMS verification code and tap「驗證」(verify). If no message arrives, confirm the number and resend. Enter the code received on your own phone.",
+              "image": {
+                "src": "/assets/images/ezway/step-05.webp",
+                "alt": "Older EZ WAY screen for entering the SMS code, with the phone number masked",
+                "caption": "Image: 營養新知 (public older 2021 image). Older screen; follow the current app options."
+              }
+            },
+            {
+              "type": "step",
+              "no": "06",
+              "title": "Confirm authentication status",
+              "text": "The right image is the older completed status「已認證」(authenticated). New registrants should finish the card verification in the next stage, then return to the app to confirm.",
+              "image": {
+                "src": "/assets/images/ezway/step-06.webp",
+                "alt": "Older EZ WAY home screen marking the authenticated status",
+                "caption": "Image: 營養新知 (public older 2021 image). Older screen; follow the current app options."
+              }
+            },
+            {
+              "type": "warn",
+              "text": "SMS verification does not mean authentication is complete! If the app shows「待插卡驗證」(card verification pending), continue with a computer and your NHI card. Do not give the verification code to anyone else."
+            }
+          ]
+        },
+        {
+          "id": "stage2",
+          "title": "Stage 2 | NHI card insertion",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "07",
+              "title": "Connect the card reader and NHI card",
+              "text": "Connect the chip card reader to the computer, then insert your own NHI card. If the site asks you to install a card-reading component, install it according to the official instructions."
+            },
+            {
+              "type": "step",
+              "no": "08",
+              "title": "Open NHI card online service registration",
+              "text": "Open https://gov.tw/Zr7. First use: tap「註冊」(register), follow the page to set a password and complete verification. Already registered: use the existing password. If you forgot it, tap「忘記註冊密碼」(forgot registration password).",
+              "image": {
+                "src": "/assets/images/ezway/step-08.webp",
+                "alt": "NHI card online service registration login page",
+                "caption": "Image: actual National Health Insurance Administration webpage provided by the user. The interface follows the latest official version."
+              },
+              "images": [
+                {
+                  "src": "/assets/images/ezway/step-08-register.webp",
+                  "alt": "Enlarged NHI card registration buttons; first-time users should tap Register",
+                  "caption": "Image: actual National Health Insurance Administration webpage provided by the user. The interface follows the latest official version."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "When a foreign national registers for NHI card online services, enter the chip residence certificate issue date, residence period, and serial number on the back.",
+              "links": [
+                {
+                  "label": "NHI card online registration Q&A",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "text": "The next step needs the NHI card registration password, not the EZ WAY login password."
+            },
+            {
+              "type": "step",
+              "no": "09",
+              "title": "Open the Customs-Port-Trade Single Window",
+              "text": "Open https://gov.tw/999. Choose in order「通關服務」(customs clearance services) →「免證申辦服務（簡易申辦）」(document-free application, simplified filing) →「一般進口」(general import).",
+              "image": {
+                "src": "/assets/images/ezway/step-09.webp",
+                "alt": "Single Window menu path through customs services, simplified filing, and general import",
+                "caption": "Image: actual Customs-Port-Trade Single Window webpage provided by the user. The interface follows the latest official version."
+              }
+            },
+            {
+              "type": "step",
+              "no": "10",
+              "title": "Choose MI52",
+              "text": "Tap「實名認證平臺健保卡驗證（須插卡）」(real-name platform NHI card verification, card insertion required). You can also open the MI52 verification service directly.",
+              "image": {
+                "src": "/assets/images/ezway/step-10.webp",
+                "alt": "MI52 NHI card verification item in the Single Window list",
+                "caption": "Image: actual Customs-Port-Trade Single Window webpage provided by the user. The interface follows the latest official version."
+              }
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "直接開啟 MI52 驗證服務 (open the MI52 verification service directly)",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                }
+              ]
+            },
+            {
+              "type": "step",
+              "no": "11",
+              "title": "Insert the card and finish verification",
+              "text": "Confirm the app shows that card verification is pending. Insert the NHI card, follow the MI52 page, check the mobile number and the residence-certificate unified ID number, and enter the NHI card registration password. Then return to the app and check whether it shows「已認證」(authenticated). This page uses the real site menu as the illustration; a screenshot of the verification form was not obtained."
+            },
+            {
+              "type": "tip",
+              "text": "The MI52 page field names are「通訊門號」(contact mobile number) and「身分證字號」(ID number). Foreign nationals enter the mobile number registered with EZ WAY and the residence-certificate unified ID number, respectively. After the card verification is submitted, Customs review takes about 3 working days, and an Email is sent if it passes. If the app does not yet show「已認證」(authenticated), wait for the notice first.",
+              "links": [
+                {
+                  "label": "MI52 NHI card verification",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "Real-name authentication app manual",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage3",
+          "title": "Stage 3 | Parcel customs authorization",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "12",
+              "title": "Customs real-name authorization",
+              "text": "After receiving the app authorization notice, open「海關實名委任」(customs real-name authorization) and choose a parcel that has not been answered. The screens below are the shared screens after authentication.",
+              "image": {
+                "src": "/assets/images/ezway/step-12.webp",
+                "alt": "EZ WAY customs real-name authorization entry, with the shipment number in the notice masked",
+                "caption": "Image: shared EZ WAY operation guide provided by the user. The interface follows the latest official version."
+              }
+            },
+            {
+              "type": "step",
+              "no": "13",
+              "title": "Check the declaration details",
+              "text": "Check the goods, amount, and tracking number. Tap「申報相符」(declaration matches) only if they are correct. If they are wrong, or the goods are not yours, tap「申報不符」(declaration does not match).",
+              "image": {
+                "src": "/assets/images/ezway/step-13.webp",
+                "alt": "EZ WAY declaration check screen, with declaration and bill numbers masked",
+                "caption": "Image: shared EZ WAY operation guide provided by the user. The interface follows the latest official version."
+              }
+            },
+            {
+              "type": "warn",
+              "text": "Each parcel still needs its declaration details checked against the notice. Do not confirm a parcel for a stranger. If the declaration does not match, contact the customs broker."
+            },
+            {
+              "type": "step",
+              "no": "14",
+              "title": "Check cargo clearance progress",
+              "text": "Open「查詢貨物通關進度」(check cargo clearance progress).",
+              "image": {
+                "src": "/assets/images/ezway/step-14.webp",
+                "alt": "EZ WAY button for checking cargo clearance progress, with the document number masked",
+                "caption": "Image: shared EZ WAY operation guide provided by the user. The interface follows the latest official version."
+              }
+            },
+            {
+              "type": "step",
+              "no": "15",
+              "title": "Confirm the processing status",
+              "text": "If it shows「出倉處理」(warehouse release processing), customs clearance is finished, and you still need to wait for delivery.",
+              "image": {
+                "src": "/assets/images/ezway/step-15.webp",
+                "alt": "EZ WAY clearance progress showing warehouse release processing",
+                "caption": "Image: shared EZ WAY operation guide provided by the user. The interface follows the latest official version."
+              }
+            }
+          ]
+        },
+        {
+          "id": "help",
+          "title": "Need help?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Please contact official customer service. Need help? EZ WAY app: 02-7735-2812. Customs-Port-Trade Single Window: 0800-299-889. If you do not have a card reader, you can borrow one, ask a library, or go to the Customs Administration 1st floor (台北市大同區塔城街 13 號). If you do not have an NHI card or hold only a passport, ask customer service or the customs broker first."
+            },
+            {
+              "type": "p",
+              "text": "Sources and images: the Customs Administration December 2026 card-verification notice, the public 2021 foreign-national registration images from 營養新知, and the NHI, Single Window, and shared app images provided by the user. The interface follows the latest official version."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What if I do not have an NHI card?",
+          "a": "Please contact official customer service: EZ WAY 02-7735-2812, or the NHIA at 0800-030-598 (landline) or 02-4128-678 (mobile). Card verification requires your own physical NHI card. An alternative if you do not have an NHI card was not stated in the official sources reviewed for this page.",
+          "verified": false
+        },
+        {
+          "q": "What if I do not have a card reader?",
+          "a": "You can borrow one from friends or family, use a public library or another place that provides the equipment, or go to the Customs Administration 1st-floor service center at 臺北市大同區塔城街 13 號.",
+          "verified": true
+        },
+        {
+          "q": "What if the mobile number is not registered in my name?",
+          "a": "Foreign nationals already fall under SMS verification. Mobile numbers not registered in the user's own name also use SMS verification.",
+          "verified": true
+        },
+        {
+          "q": "What if I entered the residence certificate number incorrectly?",
+          "a": "Please contact official customer service, EZ WAY 02-7735-2812.",
+          "verified": false
+        },
+        {
+          "q": "What if the NHI card cannot be read?",
+          "a": "Reinsert the card, use a rear USB port, check the driver, and if necessary try a different card reader or NHI card.",
+          "verified": true
+        },
+        {
+          "q": "What if the verification component cannot be installed on the computer?",
+          "a": "Install it with administrator privileges and restart after installation. If the component is outdated, remove the old version and install it again. If the browser is not supported, use another browser.",
+          "verified": true
+        },
+        {
+          "q": "What if the phone does not receive the text message?",
+          "a": "Check that the mobile number is correct and that promotional text messages are not blocked, then resend the verification code.",
+          "verified": true
+        },
+        {
+          "q": "What if I change my mobile number?",
+          "a": "Please contact official customer service, EZ WAY 02-7735-2812, for the current steps for foreign nationals changing a mobile number.",
+          "verified": false
+        },
+        {
+          "q": "What if I get a new residence certificate or switch to a new unified ID number?",
+          "a": "Official information states that both new and old unified ID numbers can be used to register. Whether you need to verify again after changing the document: please contact official customer service, EZ WAY 02-7735-2812.",
+          "verified": false
+        },
+        {
+          "q": "If I am already authenticated, do I need to do it again?",
+          "a": "Existing SMS verification users will receive app notifications in batches and can continue using the app after completing the additional verification as instructed.",
+          "verified": true
+        },
+        {
+          "q": "Is there a free way to borrow a card reader?",
+          "a": "Official sources mention borrowing from friends or family or going to a place that provides equipment. Whether there is a free service that lets you take a card reader home: please contact official customer service, Customs 0800-005-055.",
+          "verified": false
+        },
+        {
+          "q": "Can I do this at a government service location?",
+          "a": "Card verification can be done at the Customs Administration 1st-floor service center. NHI card online service registration can be done in person at NHIA joint service centers or liaison offices.",
+          "verified": true
+        },
+        {
+          "q": "Does a failed verification affect overseas packages?",
+          "a": "Newly registering foreign nationals must complete verification before using the app. Without real-name authentication and without an authorization document, Customs will not accept a declaration until the missing item is provided. Since 1 March 2026, advance authorization has been fully implemented. Paper authorization can still be used in accordance with the rules.",
+          "verified": true
+        }
+      ],
+      "hub_title": "EZ WAY illustrated guide for foreign nationals"
+    },
+    {
+      "article_id": "ezway-id",
+      "category": "ezway",
+      "language": "id",
+      "title": "Autentikasi nama asli EZ WAY 易利委 bagi warga asing",
+      "slug": "ezway",
+      "description": "Disusun dari panduan bahasa Mandarin Crossing Proxy yang diperbarui pada 2026-12-29: daftar persiapan, pendaftaran di ponsel, memasukkan kartu NHI, dan kuasa kepabeanan paket setelah autentikasi. Ini bukan situs pemerintah.",
+      "keywords": [
+        "Pendaftaran EZ WAY bagi warga asing di Taiwan",
+        "Autentikasi nama asli EZ WAY",
+        "Verifikasi EZ WAY dengan kartu NHI",
+        "Pembaca kartu EZ WAY",
+        "EZ WAY tanpa pembaca kartu"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-31",
+      "queried_at": "2026-12-29",
+      "review_status": "review",
+      "native_review": "待人工母語校稿",
+      "audience": "Warga asing yang memegang kartu izin tinggal berchip Taiwan yang masih berlaku.",
+      "disclaimer": "Situs ini adalah situs nonpemerintah yang dioperasikan oleh Crossing Proxy (越境代辦) dan tidak berafiliasi dengan Administrasi Kepabeanan, Kementerian Keuangan, maupun Administrasi Asuransi Kesehatan Nasional. Konten disusun berdasarkan informasi resmi pada tanggal akses 2026-12-29. Jika aturan resmi berubah, pengumuman resmi terbaru menjadi acuan.",
+      "lead": "Berlaku bagi warga asing yang memegang kartu izin tinggal berchip Taiwan yang masih berlaku. Mulai 3 Desember 2026, pendaftar baru yang memakai kartu izin tinggal berchip dan verifikasi SMS juga harus menyelesaikan verifikasi dengan memasukkan kartu NHI. Pengguna lama verifikasi SMS mengikuti petunjuk setelah menerima pemberitahuan.",
+      "dated_notice": "",
+      "related_products": [
+        "ezway-card-reader-001"
+      ],
+      "related_services": [
+        "ezway-home"
+      ],
+      "related_articles": [
+        "ezway-zh",
+        "ezway-vi",
+        "ezway-th",
+        "ezway-en"
+      ],
+      "official_sources": [
+        {
+          "name": "Siaran pers Administrasi Kepabeanan: EZ WAY APP memperluas verifikasi fisik kartu NHI mulai 3 Desember",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=ffcdaf1ecc6141d280a9308a30d18998",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "FAQ bahasa Inggris Administrasi Kepabeanan: SMS Verification",
+          "url": "https://web.customs.gov.tw/en/singlehtml/1865?cntId=2361043fe07b407c8c490df7a2e8f368",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Siaran pers Administrasi Kepabeanan: penambahan verifikasi fisik kartu NHI mulai 28 Oktober 2025",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f5a49b30c5414ee28072cc53df4ce66b",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Administrasi Kepabeanan: layanan dibuka bagi warga asing pemegang kartu izin tinggal",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=f8e93dfe1a2d4c9386af48a6975bc211",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "FAQ Badan Imigrasi Nasional: nomor identitas terpadu format baru",
+          "url": "https://www.immigration.gov.tw/5385/12162/238449/240434/",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "FAQ Administrasi Kepabeanan",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Pengenalan dan petunjuk penggunaan dari Administrasi Kepabeanan",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1471",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Hal-hal yang perlu diperhatikan masyarakat dari Administrasi Kepabeanan",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1149",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Tautan unduhan dari Administrasi Kepabeanan",
+          "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Google Play EZ WAY",
+          "url": "https://play.google.com/store/apps/details?id=com.tradevan.android.forms",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "App Store EZ WAY",
+          "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Panduan aplikasi autentikasi nama asli 114.10.21",
+          "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Panduan autentikasi nama asli dengan kartu izin tinggal (bahasa Mandarin)",
+          "url": "https://web.customs.gov.tw/download/45461384fba646728446967a13ab71e5",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "MI52 verifikasi kartu NHI",
+          "url": "https://portal.sw.nat.gov.tw/APGW/MI52",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Pendaftaran layanan online kartu NHI",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/mlogin.aspx",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Petunjuk pendaftaran layanan online kartu NHI",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/System/SMC/Document/健保卡網路服務註冊使用說明.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Tanya jawab pendaftaran online kartu NHI",
+          "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Penjelasan kesalahan pembacaan kartu NHI",
+          "url": "https://cloudicweb.nhi.gov.tw/cloudic/system/SMC/nhicardDesc.htm",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Administrasi Kepabeanan: penerapan menyeluruh kuasa kepabeanan sebelumnya",
+          "url": "https://web.customs.gov.tw/singlehtml/2222?cntId=e507d33802614cc18a49c9a6d73b10b2",
+          "accessed": "2026-12-29"
+        },
+        {
+          "name": "Leaflet kepesertaan asuransi kesehatan bagi warga asing",
+          "url": "https://www.nhi.gov.tw/ch/dl-72723-0ccb796ac8204cb8adb08afe40d99f22-1.pdf",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "preparation": [],
+      "steps": [],
+      "free_help": "Silakan hubungi layanan pelanggan resmi. Perlu bantuan? Aplikasi EZ WAY: 02-7735-2812. Single Window Kepabeanan-Pelabuhan-Perdagangan: 0800-299-889. Jika tidak memiliki pembaca kartu, Anda dapat meminjam, bertanya ke perpustakaan, atau datang ke lantai 1 Administrasi Kepabeanan（台北市大同區塔城街 13 號）. Jika tidak memiliki kartu NHI atau hanya memegang paspor, tanyakan dulu ke layanan pelanggan atau pengurus kepabeanan.",
+      "sections": [
+        {
+          "id": "prepare",
+          "title": "Daftar persiapan",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "Kartu izin tinggal milik Anda sendiri",
+                "Kartu NHI milik Anda sendiri",
+                "Nomor ponsel Taiwan",
+                "Kotak email",
+                "Komputer",
+                "Pembaca kartu chip"
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Administrasi Asuransi Kesehatan Nasional（健保署）menyatakan「一般型晶片讀卡機」(pembaca kartu chip standar) sudah cukup.",
+              "links": [
+                {
+                  "label": "Tanya jawab pendaftaran online kartu NHI",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage1",
+          "title": "Tahap 1｜Pendaftaran di ponsel",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "01",
+              "title": "Unduh dan daftar",
+              "text": "Cari「EZ WAY 易利委」di toko aplikasi ponsel, instal lalu buka aplikasinya, dan ketuk「會員註冊」(pendaftaran anggota).",
+              "image": {
+                "src": "/assets/images/ezway/step-01.webp",
+                "alt": "Layar pendaftaran anggota EZ WAY versi lama, dengan pilihan kewarganegaraan bukan Republik Tiongkok",
+                "caption": "Gambar: 營養新知 (gambar pendaftaran warga asing publik tahun 2021). Layar versi lama; ikuti pilihan aplikasi saat ini."
+              }
+            },
+            {
+              "type": "step",
+              "no": "02",
+              "title": "Pilih status warga asing",
+              "text": "Pilih「非中華民國」(bukan Republik Tiongkok) →「居留證」(kartu izin tinggal). Untuk Vietnam, Thailand, Indonesia, Filipina, dan negara lain, pilih「其他國家」(negara lain), lalu ketuk「開始」(mulai)."
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "Tautan unduhan aplikasi resmi",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1472"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Gambar di kiri adalah layar pendaftaran warga asing versi lama yang sudah dipublikasikan. Ikuti pilihan pada aplikasi saat ini."
+            },
+            {
+              "type": "step",
+              "no": "03",
+              "title": "Foto kartu izin tinggal",
+              "text": "Foto bagian depan dan belakang kartu izin tinggal secara terpisah. Hindari pantulan cahaya, terpotong, atau menutupi tulisan. Setelah memastikan, ketuk panah di kanan bawah. Gunakan dokumen milik Anda yang masih berlaku dan pastikan data sesuai dokumen.",
+              "image": {
+                "src": "/assets/images/ezway/step-03.webp",
+                "alt": "Layar versi lama untuk memotret kartu izin tinggal; foto, nama, dan nomor pada dokumen sudah disamarkan",
+                "caption": "Gambar: 營養新知 (gambar pendaftaran warga asing publik tahun 2021). Layar versi lama; ikuti pilihan aplikasi saat ini."
+              }
+            },
+            {
+              "type": "step",
+              "no": "04",
+              "title": "Periksa data pribadi",
+              "text": "Periksa nama dalam huruf Latin, nomor kartu izin tinggal, masa berlaku, dan tanggal lahir. Untuk kartu izin tinggal negara lain, nama Mandarin boleh tidak diisi. Lanjutkan dengan akun, kata sandi, nomor ponsel, dan email. Kolom lain dan persetujuan diisi sesuai petunjuk aplikasi.",
+              "image": {
+                "src": "/assets/images/ezway/step-04.webp",
+                "alt": "Layar versi lama untuk memeriksa data pribadi; nama dan nomor dokumen sudah disamarkan",
+                "caption": "Gambar: 營養新知 (gambar pendaftaran warga asing publik tahun 2021). Layar versi lama; ikuti pilihan aplikasi saat ini."
+              }
+            },
+            {
+              "type": "tip",
+              "text": "Pemegang izin tinggal permanen mengisi masa tinggal dengan 2099-12-31. FAQ Kepabeanan menyebut kolom ini「居留證有效日期」(tanggal berlaku kartu izin tinggal).",
+              "links": [
+                {
+                  "label": "FAQ Administrasi Kepabeanan",
+                  "url": "https://web.customs.gov.tw/singlehtml/3150?cntId=cus1_3150_3150_1150"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Gambar menampilkan contoh dokumen publik. Kolom sebenarnya dapat berbeda menurut versi aplikasi."
+            },
+            {
+              "type": "step",
+              "no": "05",
+              "title": "Masukkan kode verifikasi",
+              "text": "Masukkan kode verifikasi SMS, lalu ketuk「驗證」(verifikasi). Jika SMS tidak diterima, pastikan nomornya lalu kirim ulang. Masukkan kode yang diterima di ponsel Anda sendiri.",
+              "image": {
+                "src": "/assets/images/ezway/step-05.webp",
+                "alt": "Layar versi lama untuk memasukkan kode SMS; nomor ponsel sudah disamarkan",
+                "caption": "Gambar: 營養新知 (gambar publik versi lama tahun 2021). Layar versi lama; ikuti pilihan aplikasi saat ini."
+              }
+            },
+            {
+              "type": "step",
+              "no": "06",
+              "title": "Konfirmasi status autentikasi",
+              "text": "Gambar di kanan adalah status selesai「已認證」(sudah terautentikasi) pada versi lama. Pendaftar baru harus menyelesaikan verifikasi kartu pada tahap berikutnya, lalu kembali ke aplikasi untuk memastikan.",
+              "image": {
+                "src": "/assets/images/ezway/step-06.webp",
+                "alt": "Beranda EZ WAY versi lama yang menandai status sudah terautentikasi",
+                "caption": "Gambar: 營養新知 (gambar publik versi lama tahun 2021). Layar versi lama; ikuti pilihan aplikasi saat ini."
+              }
+            },
+            {
+              "type": "warn",
+              "text": "Verifikasi SMS tidak berarti autentikasi sudah selesai! Jika aplikasi menampilkan「待插卡驗證」(menunggu verifikasi kartu), lanjutkan dengan komputer dan kartu NHI. Jangan berikan kode verifikasi kepada orang lain."
+            }
+          ]
+        },
+        {
+          "id": "stage2",
+          "title": "Tahap 2｜Memasukkan kartu NHI",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "07",
+              "title": "Sambungkan pembaca kartu dan kartu NHI",
+              "text": "Sambungkan pembaca kartu chip ke komputer, lalu masukkan kartu NHI milik Anda sendiri. Jika situs meminta pemasangan komponen pembaca kartu, pasang sesuai petunjuk resmi."
+            },
+            {
+              "type": "step",
+              "no": "08",
+              "title": "Buka pendaftaran layanan online kartu NHI",
+              "text": "Buka https://gov.tw/Zr7. Penggunaan pertama: ketuk「註冊」(daftar), ikuti halaman untuk membuat kata sandi dan menyelesaikan verifikasi. Jika sudah terdaftar, gunakan kata sandi lama. Jika lupa, ketuk「忘記註冊密碼」(lupa kata sandi pendaftaran).",
+              "image": {
+                "src": "/assets/images/ezway/step-08.webp",
+                "alt": "Halaman masuk pendaftaran layanan online kartu NHI",
+                "caption": "Gambar: halaman sebenarnya Administrasi Asuransi Kesehatan Nasional yang diberikan pengguna. Antarmuka mengikuti versi resmi terbaru."
+              },
+              "images": [
+                {
+                  "src": "/assets/images/ezway/step-08-register.webp",
+                  "alt": "Tombol pendaftaran kartu NHI yang diperbesar; pengguna pertama kali mengetuk Daftar",
+                  "caption": "Gambar: halaman sebenarnya Administrasi Asuransi Kesehatan Nasional yang diberikan pengguna. Antarmuka mengikuti versi resmi terbaru."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Saat warga asing mendaftar layanan online kartu NHI, masukkan tanggal penerbitan, masa tinggal, dan nomor seri di bagian belakang kartu izin tinggal berchip.",
+              "links": [
+                {
+                  "label": "Tanya jawab pendaftaran online kartu NHI",
+                  "url": "https://www.nhi.gov.tw/ch/dl-58917-2a8b62c56a5d43e1bf539bce70f0a02f-1.pdf"
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "text": "Langkah berikutnya membutuhkan kata sandi pendaftaran kartu NHI, bukan kata sandi masuk EZ WAY."
+            },
+            {
+              "type": "step",
+              "no": "09",
+              "title": "Buka Single Window Kepabeanan-Pelabuhan-Perdagangan",
+              "text": "Buka https://gov.tw/999. Pilih berurutan「通關服務」(layanan kepabeanan) →「免證申辦服務（簡易申辦）」(layanan pengajuan tanpa dokumen, pengajuan sederhana) →「一般進口」(impor umum).",
+              "image": {
+                "src": "/assets/images/ezway/step-09.webp",
+                "alt": "Menu Single Window melalui layanan kepabeanan, pengajuan sederhana, dan impor umum",
+                "caption": "Gambar: halaman sebenarnya Single Window Kepabeanan-Pelabuhan-Perdagangan yang diberikan pengguna. Antarmuka mengikuti versi resmi terbaru."
+              }
+            },
+            {
+              "type": "step",
+              "no": "10",
+              "title": "Pilih MI52",
+              "text": "Ketuk「實名認證平臺健保卡驗證（須插卡）」(verifikasi kartu NHI pada platform autentikasi nama asli, wajib memasukkan kartu). Anda juga dapat membuka layanan verifikasi MI52 secara langsung.",
+              "image": {
+                "src": "/assets/images/ezway/step-10.webp",
+                "alt": "Item MI52 verifikasi kartu NHI pada daftar Single Window",
+                "caption": "Gambar: halaman sebenarnya Single Window Kepabeanan-Pelabuhan-Perdagangan yang diberikan pengguna. Antarmuka mengikuti versi resmi terbaru."
+              }
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "label": "直接開啟 MI52 驗證服務 (buka layanan verifikasi MI52 secara langsung)",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                }
+              ]
+            },
+            {
+              "type": "step",
+              "no": "11",
+              "title": "Masukkan kartu dan selesaikan verifikasi",
+              "text": "Pastikan aplikasi menampilkan status menunggu verifikasi kartu. Masukkan kartu NHI, ikuti halaman MI52, cocokkan nomor ponsel dan nomor identitas terpadu pada kartu izin tinggal, lalu masukkan kata sandi pendaftaran kartu NHI. Setelah selesai, kembali ke aplikasi dan lihat apakah sudah「已認證」(sudah terautentikasi). Halaman ini memakai menu situs yang sebenarnya sebagai gambar; tangkapan layar formulir verifikasi belum diperoleh."
+            },
+            {
+              "type": "tip",
+              "text": "Nama kolom di halaman MI52 adalah「通訊門號」(nomor ponsel kontak) dan「身分證字號」(nomor identitas). Warga asing masing-masing mengisi nomor ponsel yang didaftarkan di EZ WAY dan nomor identitas terpadu pada kartu izin tinggal. Setelah verifikasi kartu dikirim, pemeriksaan Kepabeanan sekitar 3 hari kerja, dan Email dikirim jika lulus. Jika aplikasi belum menampilkan「已認證」(sudah terautentikasi), tunggu pemberitahuan terlebih dahulu.",
+              "links": [
+                {
+                  "label": "Verifikasi kartu NHI MI52",
+                  "url": "https://portal.sw.nat.gov.tw/APGW/MI52"
+                },
+                {
+                  "label": "Buku panduan aplikasi autentikasi nama asli",
+                  "url": "https://web.customs.gov.tw/download/73b69a46b21040058676183fd9ba8eb7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stage3",
+          "title": "Tahap 3｜Kuasa kepabeanan paket",
+          "blocks": [
+            {
+              "type": "step",
+              "no": "12",
+              "title": "Kuasa nama asli kepabeanan",
+              "text": "Setelah menerima pemberitahuan kuasa di aplikasi, buka「海關實名委任」(kuasa nama asli kepabeanan) dan pilih paket yang belum dijawab. Layar di bawah adalah layar bersama setelah autentikasi.",
+              "image": {
+                "src": "/assets/images/ezway/step-12.webp",
+                "alt": "Pintu kuasa nama asli kepabeanan di EZ WAY; nomor kiriman pada pemberitahuan sudah disamarkan",
+                "caption": "Gambar: panduan operasi bersama EZ WAY yang diberikan pengguna. Antarmuka mengikuti versi resmi terbaru."
+              }
+            },
+            {
+              "type": "step",
+              "no": "13",
+              "title": "Periksa data deklarasi",
+              "text": "Periksa jenis barang, jumlah, dan nomor resi. Ketuk「申報相符」(deklarasi sesuai) hanya jika benar. Jika salah atau barang bukan milik Anda, ketuk「申報不符」(deklarasi tidak sesuai).",
+              "image": {
+                "src": "/assets/images/ezway/step-13.webp",
+                "alt": "Layar pemeriksaan data deklarasi; nomor deklarasi dan nomor resi sudah disamarkan",
+                "caption": "Gambar: panduan operasi bersama EZ WAY yang diberikan pengguna. Antarmuka mengikuti versi resmi terbaru."
+              }
+            },
+            {
+              "type": "warn",
+              "text": "Setiap paket tetap harus dicocokkan data deklarasinya sesuai pemberitahuan. Jangan mengonfirmasi paket untuk orang yang tidak dikenal. Jika deklarasi tidak sesuai, hubungi pengurus kepabeanan."
+            },
+            {
+              "type": "step",
+              "no": "14",
+              "title": "Cek progres kepabeanan barang",
+              "text": "Masuk ke「查詢貨物通關進度」(cek progres kepabeanan barang).",
+              "image": {
+                "src": "/assets/images/ezway/step-14.webp",
+                "alt": "Tombol cek progres kepabeanan; nomor dokumen sudah disamarkan",
+                "caption": "Gambar: panduan operasi bersama EZ WAY yang diberikan pengguna. Antarmuka mengikuti versi resmi terbaru."
+              }
+            },
+            {
+              "type": "step",
+              "no": "15",
+              "title": "Konfirmasi status proses",
+              "text": "Jika tampil「出倉處理」(proses keluar gudang), tahap kepabeanan sudah selesai, dan Anda masih perlu menunggu pengiriman.",
+              "image": {
+                "src": "/assets/images/ezway/step-15.webp",
+                "alt": "Progres kepabeanan menampilkan proses keluar gudang",
+                "caption": "Gambar: panduan operasi bersama EZ WAY yang diberikan pengguna. Antarmuka mengikuti versi resmi terbaru."
+              }
+            }
+          ]
+        },
+        {
+          "id": "help",
+          "title": "Perlu bantuan?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Silakan hubungi layanan pelanggan resmi. Perlu bantuan? Aplikasi EZ WAY: 02-7735-2812. Single Window Kepabeanan-Pelabuhan-Perdagangan: 0800-299-889. Jika tidak memiliki pembaca kartu, Anda dapat meminjam, bertanya ke perpustakaan, atau datang ke lantai 1 Administrasi Kepabeanan（台北市大同區塔城街 13 號）. Jika tidak memiliki kartu NHI atau hanya memegang paspor, tanyakan dulu ke layanan pelanggan atau pengurus kepabeanan."
+            },
+            {
+              "type": "p",
+              "text": "Sumber data dan gambar: pengumuman Administrasi Kepabeanan tentang verifikasi kartu pada Desember 2026, gambar pendaftaran warga asing publik tahun 2021 dari 營養新知, serta halaman NHI, Single Window, dan gambar aplikasi bersama yang diberikan pengguna. Antarmuka mengikuti versi resmi terbaru."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bagaimana jika saya tidak memiliki kartu NHI?",
+          "a": "Silakan hubungi layanan pelanggan resmi: EZ WAY 02-7735-2812, atau Administrasi Asuransi Kesehatan Nasional di 0800-030-598 (telepon rumah) atau 02-4128-678 (ponsel). Verifikasi kartu memerlukan kartu NHI fisik milik Anda sendiri. Cara lain jika tidak memiliki kartu NHI tidak tercantum dalam sumber resmi yang ditinjau untuk halaman ini.",
+          "verified": false
+        },
+        {
+          "q": "Bagaimana jika saya tidak memiliki pembaca kartu?",
+          "a": "Anda dapat meminjam dari teman atau keluarga, menggunakan perpustakaan umum atau tempat lain yang menyediakan perangkat tersebut, atau datang ke pusat layanan lantai 1 Administrasi Kepabeanan di 臺北市大同區塔城街 13 號.",
+          "verified": true
+        },
+        {
+          "q": "Bagaimana jika nomor ponsel tidak terdaftar atas nama saya?",
+          "a": "Warga asing memang termasuk pengguna verifikasi SMS. Nomor ponsel yang tidak terdaftar atas nama sendiri juga menggunakan verifikasi SMS.",
+          "verified": true
+        },
+        {
+          "q": "Bagaimana jika saya salah memasukkan nomor kartu izin tinggal?",
+          "a": "Silakan hubungi layanan pelanggan resmi, EZ WAY 02-7735-2812.",
+          "verified": false
+        },
+        {
+          "q": "Bagaimana jika kartu NHI tidak dapat dibaca?",
+          "a": "Masukkan ulang kartu, sambungkan pembaca ke port USB belakang, periksa driver, dan jika perlu ganti pembaca kartu atau kartu NHI.",
+          "verified": true
+        },
+        {
+          "q": "Bagaimana jika komponen verifikasi tidak dapat diinstal di komputer?",
+          "a": "Instal dengan hak administrator, lalu mulai ulang komputer. Jika komponen sudah lama, hapus versi lama dan instal kembali. Jika browser tidak didukung, gunakan browser lain.",
+          "verified": true
+        },
+        {
+          "q": "Bagaimana jika ponsel tidak menerima SMS?",
+          "a": "Pastikan nomor ponsel benar dan SMS promosi tidak diblokir, lalu kirim ulang kode verifikasi.",
+          "verified": true
+        },
+        {
+          "q": "Bagaimana jika saya mengganti nomor ponsel?",
+          "a": "Untuk langkah terbaru bagi warga asing yang mengganti nomor ponsel, silakan hubungi layanan pelanggan resmi, EZ WAY 02-7735-2812.",
+          "verified": false
+        },
+        {
+          "q": "Bagaimana jika saya mengganti kartu izin tinggal atau beralih ke nomor identitas terpadu baru?",
+          "a": "Informasi resmi menyatakan bahwa nomor identitas terpadu format baru maupun lama dapat digunakan untuk mendaftar. Apakah Anda perlu melakukan verifikasi ulang setelah mengganti dokumen: silakan hubungi layanan pelanggan resmi, EZ WAY 02-7735-2812.",
+          "verified": false
+        },
+        {
+          "q": "Jika sudah terautentikasi, apakah perlu mengulanginya?",
+          "a": "Pengguna lama verifikasi SMS akan menerima notifikasi aplikasi secara bertahap dan dapat terus menggunakan aplikasi setelah menyelesaikan verifikasi tambahan sesuai petunjuk.",
+          "verified": true
+        },
+        {
+          "q": "Apakah ada cara meminjam pembaca kartu secara gratis?",
+          "a": "Sumber resmi menyebutkan bahwa Anda dapat meminjam dari teman atau keluarga, atau datang ke tempat yang menyediakan perangkat. Apakah ada layanan peminjaman pembaca kartu gratis yang dapat dibawa pulang: silakan hubungi layanan pelanggan resmi, Bea Cukai 0800-005-055.",
+          "verified": false
+        },
+        {
+          "q": "Apakah bisa dilakukan di lokasi layanan pemerintah?",
+          "a": "Verifikasi dengan memasukkan kartu dapat dilakukan di pusat layanan lantai 1 Administrasi Kepabeanan. Pendaftaran layanan online kartu NHI dapat dilakukan secara langsung di pusat layanan bersama atau kantor penghubung Administrasi Asuransi Kesehatan Nasional.",
+          "verified": true
+        },
+        {
+          "q": "Apakah kegagalan verifikasi memengaruhi paket dari luar negeri?",
+          "a": "Warga asing pendaftar baru harus menyelesaikan verifikasi sebelum dapat menggunakan aplikasi. Tanpa autentikasi nama asli dan tanpa dokumen kuasa, bea cukai tidak akan menerima deklarasi hingga persyaratan dilengkapi. Sejak 1 Maret 2026, pemberian kuasa sebelumnya diterapkan sepenuhnya. Surat kuasa kertas masih dapat digunakan sesuai ketentuan.",
+          "verified": true
+        }
+      ],
+      "hub_title": "Panduan bergambar EZ WAY untuk warga asing"
+    }
+  ]
+}

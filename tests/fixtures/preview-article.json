@@ -1,0 +1,123 @@
+{
+  "note": "Local preview fixture only. Not published. Not government guidance.",
+  "articles": [
+    {
+      "article_id": "preview-template-zh",
+      "category": "daily-life",
+      "language": "zh",
+      "title": "模板預覽（非正式文章）",
+      "slug": "preview-template",
+      "description": "這是文章模板的本機預覽，不是已審核的生活教學，也不會公開到正式網站。",
+      "keywords": ["模板", "預覽"],
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "official_sources": [
+        {
+          "name": "預覽用來源欄位",
+          "url": "https://crossing-proxy-taiwan.github.io/",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "related_products": ["preview-reader"],
+      "related_services": ["ezway-home"],
+      "related_articles": ["preview-template-vi"],
+      "review_status": "preview",
+      "audience": "這段只示範「適用對象」欄位，不是正式教學內容。",
+      "preparation": [
+        "準備欄位示範一",
+        "準備欄位示範二"
+      ],
+      "steps": [
+        {
+          "title": "示範步驟",
+          "text": "這是步驟文字欄位。預覽圖使用網站既有圖示，不是操作截圖。",
+          "image": "/favicon.svg",
+          "image_alt": "CROSSING PROXY 圖示，用於模板預覽",
+          "caution": "注意欄位示範：正式文章才會放已查核的提醒。",
+          "error": "常見錯誤欄位示範：正式文章才會放已查核的錯誤說明。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "這是正式教學嗎？",
+          "a": "不是。這是模板預覽，不會出現在導覽或 sitemap。"
+        }
+      ],
+      "free_help": "若預覽頁的欄位足夠，之後只要填入已查核資料即可產出正式文章。"
+    },
+    {
+      "article_id": "preview-template-vi",
+      "category": "daily-life",
+      "language": "vi",
+      "title": "Xem trước mẫu bài (không phải bài chính thức)",
+      "slug": "preview-template",
+      "description": "Đây là bản xem trước mẫu bài trên máy, không phải hướng dẫn đã duyệt và không đăng lên trang chính thức.",
+      "keywords": ["mau", "xem-truoc"],
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "official_sources": [
+        {
+          "name": "Trường nguồn dùng để xem trước",
+          "url": "https://crossing-proxy-taiwan.github.io/",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "related_products": ["preview-reader"],
+      "related_services": ["ezway-home"],
+      "related_articles": ["preview-template-zh"],
+      "review_status": "preview",
+      "audience": "Đoạn này chỉ minh họa trường đối tượng, không phải nội dung hướng dẫn chính thức.",
+      "preparation": [
+        "Minh họa mục chuẩn bị một",
+        "Minh họa mục chuẩn bị hai"
+      ],
+      "steps": [
+        {
+          "title": "Bước minh họa",
+          "text": "Đây là trường nội dung bước. Ảnh xem trước dùng biểu tượng sẵn có của trang, không phải ảnh thao tác.",
+          "image": "/favicon.svg",
+          "image_alt": "Biểu tượng CROSSING PROXY dùng để xem trước mẫu",
+          "caution": "Minh họa trường lưu ý: bài chính thức mới đưa nhắc đã kiểm tra.",
+          "error": "Minh họa lỗi thường gặp: bài chính thức mới đưa giải thích đã kiểm tra."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Đây có phải hướng dẫn chính thức không?",
+          "a": "Không. Đây là bản xem trước mẫu, không xuất hiện trên menu hay sitemap."
+        }
+      ],
+      "free_help": "Khi các trường đã đủ, chỉ cần điền dữ liệu đã kiểm tra để tạo bài chính thức."
+    }
+  ],
+  "products": [
+    {
+      "product_id": "preview-reader",
+      "category": "ezway",
+      "title_zh": "預覽用讀卡機欄位",
+      "title_vi": "Trường đầu đọc xem trước",
+      "description_zh": "這是商品欄位預覽，沒有售價，也沒有可開啟的商品連結。",
+      "description_vi": "Đây là xem trước trường sản phẩm, không có giá và không có liên kết tiếp thị hợp lệ.",
+      "image_url": "/favicon.svg",
+      "affiliate_url": "",
+      "compatibility": "pending",
+      "related_articles": ["preview-template-zh", "preview-template-vi"],
+      "status": "pending",
+      "last_verified": null
+    },
+    {
+      "product_id": "preview-active-empty",
+      "category": "ezway",
+      "title_zh": "狀態 active 但沒有連結",
+      "title_vi": "Trạng thái active nhưng không có liên kết",
+      "description_zh": "不應顯示。",
+      "description_vi": "Không được hiện.",
+      "image_url": "/favicon.svg",
+      "affiliate_url": "",
+      "compatibility": "pending",
+      "related_articles": ["preview-template-zh"],
+      "status": "active",
+      "last_verified": null
+    }
+  ]
+}
