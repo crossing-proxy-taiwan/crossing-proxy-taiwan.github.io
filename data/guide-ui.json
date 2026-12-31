@@ -79,7 +79,9 @@
     "lineFriendDiscount": "加入 LINE 好友可折 NT${line}",
     "priceQuote": "私訊報價",
     "imageZoom": "點圖可放大",
-    "imageClose": "關閉放大圖片"
+    "imageClose": "關閉放大圖片",
+    "priceApproved": "單人 NT$350，兩人以上每人 NT$300，加 LINE 好友折 NT$50",
+    "affiliateDisclosure": "這是蝦皮推廣連結。若透過此連結購買，本站可能獲得分潤。"
   },
   "vi": {
     "hubName": "Cẩm nang cuộc sống",
@@ -161,7 +163,9 @@
     "lineFriendDiscount": "Kết bạn LINE được giảm NT${line}",
     "priceQuote": "Báo giá qua tin nhắn",
     "imageZoom": "Chạm vào hình để phóng to",
-    "imageClose": "Đóng ảnh phóng to"
+    "imageClose": "Đóng ảnh phóng to",
+    "priceApproved": "Một người NT$350, từ hai người trở lên mỗi người NT$300, kết bạn LINE giảm NT$50",
+    "affiliateDisclosure": "Đây là liên kết tiếp thị liên kết của Shopee. Nếu mua qua liên kết này, trang có thể nhận hoa hồng."
   },
   "en": {
     "hubName": "Life Guide",
@@ -243,7 +247,9 @@
     "lineFriendDiscount": "Add LINE as a friend to get NT${line} off",
     "priceQuote": "Ask for the price in a message",
     "imageZoom": "Tap the image to enlarge",
-    "imageClose": "Close enlarged image"
+    "imageClose": "Close enlarged image",
+    "priceApproved": "One person NT$350, two or more people NT$300 each, add LINE as a friend for NT$50 off",
+    "affiliateDisclosure": "This is a Shopee affiliate link. If you buy through it, this site may earn a commission."
   },
   "id": {
     "hubName": "Panduan Kehidupan",
@@ -324,7 +330,9 @@
     "lineFriendDiscount": "Tambah teman LINE bisa dapat potongan NT${line}",
     "priceQuote": "Tanya harga lewat pesan",
     "imageZoom": "Ketuk gambar untuk memperbesar",
-    "imageClose": "Tutup gambar yang diperbesar"
+    "imageClose": "Tutup gambar yang diperbesar",
+    "priceApproved": "Satu orang NT$350, dua orang atau lebih masing-masing NT$300, tambah teman LINE potongan NT$50",
+    "affiliateDisclosure": "Ini tautan afiliasi Shopee. Jika Anda membeli melalui tautan ini, situs ini mungkin mendapat komisi."
   },
   "th": {
     "hubName": "คู่มือการใช้ชีวิต",
@@ -405,7 +413,9 @@
     "lineFriendDiscount": "เพิ่มเพื่อน LINE ลดได้ NT${line}",
     "priceQuote": "สอบถามราคาทางข้อความ",
     "imageZoom": "แตะรูปเพื่อขยาย",
-    "imageClose": "ปิดรูปที่ขยาย"
+    "imageClose": "ปิดรูปที่ขยาย",
+    "priceApproved": "คนเดียว NT$350 สองคนขึ้นไปคนละ NT$300 เพิ่มเพื่อน LINE ลด NT$50",
+    "affiliateDisclosure": "นี่คือลิงก์พันธมิตรของ Shopee หากซื้อผ่านลิงก์นี้ เว็บนี้อาจได้รับค่าคอมมิชชัน"
   },
   "fil": {
     "hubName": "Gabay sa Pamumuhay",
@@ -486,6 +496,8 @@
     "lineFriendDiscount": "Mag-add ng LINE friend para makakuha ng NT${line} off",
     "priceQuote": "Magtanong ng presyo sa mensahe",
     "imageZoom": "I-tap ang larawan para palakihin",
-    "imageClose": "Isara ang pinalaking larawan"
+    "imageClose": "Isara ang pinalaking larawan",
+    "priceApproved": "Isang tao NT$350, dalawa o higit pa NT$300 bawat isa, mag-add ng LINE friend para sa NT$50 off",
+    "affiliateDisclosure": "Isa itong affiliate link ng Shopee. Kung bibili ka sa link na ito, maaaring makakuha ang site ng komisyon."
   }
 }

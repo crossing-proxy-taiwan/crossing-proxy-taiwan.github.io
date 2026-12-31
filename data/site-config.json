@@ -9,7 +9,7 @@
   "homepage_line_official_url": "https://lin.ee/SQbAREU",
   "customer_service_phone": "0923870421",
   "ga4_measurement_id": "",
-  "affiliate_enabled": false,
+  "affiliate_enabled": true,
   "ezway_service_enabled": true,
   "service_areas": [
     "雙北",
@@ -65,5 +65,5 @@
       "url": "https://www.youtube.com/channel/UCC0W0egZj1RLAWIOV0upZcA"
     }
   ],
-  "service_price_published": false
+  "service_price_published": true
 }

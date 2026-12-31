@@ -111,25 +111,12 @@ function serviceTitle(service, lang) {
 function serviceFactsHtml(lang) {
   const ui = uiAll[lang] || uiAll.en;
   if (site.ezway_service_enabled !== true) return "";
-  const price = site.service_price || {};
-  const areas = (site.service_areas || []).join(lang === "zh" ? "、" : ", ");
-  const pay = (site.service_payment_methods || []).join(lang === "zh" ? "、" : ", ");
   const phone = site.customer_service_phone || "";
-  const quote = site.service_price_published === true
-    ? ""
+  const priceLine = site.service_price_published === true
+    ? `<p class="price-quote">${esc(ui.priceApproved || "")}</p>`
     : `<p class="price-quote">${esc(ui.priceQuote || "私訊報價")}</p>`;
-  const publishedPrices = site.service_price_published === true
-    ? `<p>${esc(String(ui.priceOne || "").replaceAll("{one}", String(price.one_person ?? "")))}</p>
-    <p>${esc(String(ui.priceGroup || "").replaceAll("{discount}", String(price.two_or_more_discount ?? "")).replaceAll("{group}", String(price.two_or_more ?? "")))}</p>
-    <p class="line-discount">${esc(String(ui.lineFriendDiscount || "").replaceAll("{line}", String(price.line_friend_discount ?? "")))} <a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="line-discount" target="_blank" rel="noopener noreferrer">LINE</a></p>`
-    : `<p class="line-discount"><a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="line-discount" target="_blank" rel="noopener noreferrer">LINE</a></p>`;
-  return `${quote}
-    ${publishedPrices}
-    <p>${esc(ui.areasLabel)}：${esc(areas)}</p>
-    <p>${esc(ui.hoursLabel)}：${esc(site.service_hours || "")}</p>
-    <p>${esc(ui.travelLabel)}：${esc(site.service_travel_fee_outside_taipei_metro || "")}</p>
-    <p>${esc(ui.failLabel)}：${esc(ui.failValue)}</p>
-    <p>${esc(ui.payLabel)}：${esc(pay)}</p>
+  return `${priceLine}
+    <p class="line-discount"><a class="button button-line" href="${esc(hubLineUrl())}" data-line-click="line-discount" target="_blank" rel="noopener noreferrer">LINE</a></p>
     <p>${esc(ui.privacyService)}</p>
     ${phone ? `<p>${esc(ui.phoneLabel)}：<a href="tel:${esc(phone)}">${esc(phone)}</a></p>` : ""}`;
 }
@@ -322,6 +309,7 @@ function productBlocks(lang, article, products, placement) {
         <h3>${esc(label)}：${esc(title)}</h3>
         <p>${esc(description)}</p>
         <p><a class="button" href="${esc(product.affiliate_url)}" data-affiliate="${esc(product.product_id)}" data-placement="${esc(placement)}" target="_blank" rel="sponsored nofollow noopener">${esc(button)}</a></p>
+        <p class="affiliate-note">${esc(ui.affiliateDisclosure || "")}</p>
       </article>`;
     })
     .join("");
